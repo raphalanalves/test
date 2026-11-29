@@ -29,6 +29,9 @@ Padrões que valem para toda peça. Mudança só com aprovação do Raphael.
 
 ## 3. Tom
 
+- Corações da marca nas legendas: sempre os dois, 💚💜 (verde e roxo), nunca só o verde (Rapha, 29/11/2026).
+
+
 Empresa séria, que fala como gente. Uma "gracinha" (meme, humor) no máximo a cada 5 ou 6 posts, sempre ligada à
 rotina de quem trabalha com agenda, nunca rindo do cliente do cliente.
 

@@ -64,3 +64,8 @@ Lista viva. Cada item aponta para o documento com os detalhes.
 - [ ] **Mapa de procedimentos para clínicas** (planejador de injetáveis ligado ao retorno pelo WhatsApp) →
   `../produto/ideia-mapa-de-procedimentos-clinicas.md`.
 - [ ] Renovar o token do Instagram antes de expirar (60 dias).
+
+## SharePoint (30/11)
+
+- [ ] T1 rodar `conteudo/prompt-t1-sharepoint-dez.md` (38 pastas, 109 arquivos + Entrevista VIP Ep. 01 achada no PC).
+- [ ] Regra daqui pra frente: todo post novo entra no script de cópia para o SharePoint no mesmo dia em que é agendado.

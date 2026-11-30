@@ -1,6 +1,6 @@
 # Campanha de dezembro · Malvora Social + 1 mês de WhatsApp grátis (rascunho, 30/11)
 
-Status: **aguardando respostas do Rapha** (preço, oferta, nicho) antes de produzir o vídeo. Nada no ar.
+Status (30/11): oferta definida: **1º mês R$ 89,90, depois R$ 259/mês, até 31/12, sem bônus**. Nicho: estética e beleza. Venda conduzida pelo time (valor negociado R$ 89,90 na contratação e troca para R$ 259 depois do 1º pagamento). Portal com valor fixo no 1º mês fica em backlog. Nada no ar.
 
 ## Por que este público (tese com dados)
 1. **Sebrae, Pulso dos Pequenos Negócios (12ª ed., mar/2026):** WhatsApp é o principal canal de vendas de 82% dos pequenos
@@ -27,9 +27,9 @@ Status: **aguardando respostas do Rapha** (preço, oferta, nicho) antes de produ
 0–3 s · gancho (testar 3): "Comentário sem resposta é cliente indo embora." / "Seu Instagram responde sozinho?" / "Dona de salão: seu direct tá lotado?"
 3–10 s · telas reais do @malvora_hub: comentário → resposta pública em segundos → direct → "te chamo no WhatsApp" → agendado ✓
 10–15 s · "Automatize o Instagram da sua empresa em menos de uma hora, com tudo no seu controle e um especialista do seu lado."
-15–21 s · "Só em dezembro: contratou a Malvora Social, ganha um mês grátis da IA no seu WhatsApp."
+15–21 s · "Só em dezembro: o primeiro mês da Malvora Social sai por oitenta e nove e noventa." (na tela: "1º mês R$ 89,90 · depois R$ 259/mês")
 21–25 s · "Pare de perder clientes. Comenta QUERO ou manda no direct, e o nosso time te passa tudo, inclusive o preço."
-25–28 s · "Aproveite o preço de 2026 e comece 2027 na frente." + logo · @malvora_hub
+25–28 s · "Comece 2027 na frente." + logo · @malvora_hub · cores da Malvora Social: laranja (#C2410C com texto branco) e roxo
 
 ## Bloqueios antes de gastar
 - Preço da Malvora Social e regra do mês grátis (como é aplicado no portal).

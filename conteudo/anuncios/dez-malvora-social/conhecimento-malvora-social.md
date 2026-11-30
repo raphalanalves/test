@@ -1,6 +1,5 @@
-# Malvora Social · o que a Malu e a IA do Instagram precisam saber (rascunho 30/11, aguardando 4 confirmações do Rapha)
+# Malvora Social · o que a Malu e a IA do Instagram precisam saber (30/11, oferta confirmada pelo Rapha)
 
-Itens entre [colchetes] dependem de confirmação. Não publicar com colchetes.
 
 ## O que é
 A Malvora Social é o módulo da Malvora para o Instagram da empresa. A IA responde os comentários dos posts e o direct
@@ -18,13 +17,14 @@ Quando o cliente quer agendar ou comprar, a conversa segue para o WhatsApp da em
 Em breve (não vender como incluso): Publicador, Criar com IA, Desempenho completo.
 
 ## Oferta de dezembro
-- De R$ 399,99 por R$ 199,99 por mês (50% de desconto) para quem contratar até 31/12/2026 [o desconto vale por quanto tempo?].
-- [Bônus: 1 mês grátis da IA no WhatsApp para quem contratar a Malvora Social em dezembro.]
+- **1º mês por R$ 89,90**, para quem contratar até 31/12/2026. Do 2º mês em diante, **R$ 259 por mês**.
+- Mensalidade recorrente no cartão de crédito, cadastrado na página segura do Asaas (a Malvora não vê o número).
 - Em 2027 os preços serão atualizados (reajuste anual, como está nos termos).
+- Não há outro bônus nesta oferta. Não oferecer cupom nem desconto diferente deste.
 
 ## Como começa (em menos de 1 hora)
 1. A empresa precisa de uma conta profissional no Instagram (Comercial ou Criador; é grátis).
-2. Um especialista da Malvora chama no WhatsApp [ainda hoje, em horário comercial | em até 24 horas úteis], libera o
+2. Um especialista da Malvora chama no WhatsApp em até 24 horas úteis (o time tenta no mesmo dia), libera o
    módulo e conecta junto: um convite rápido no app do Instagram e o login oficial (a Malvora nunca vê a senha).
 3. Juntos, ligam as primeiras regras e testam na simulação. A empresa fica com o controle de tudo no portal.
 
@@ -32,7 +32,9 @@ Em breve (não vender como incluso): Publicador, Criar com IA, Desempenho comple
 Negócios que vendem ou atendem pelo Instagram (foco da campanha: estética e beleza). Não é para perfil pessoal.
 
 ## Instruções para a IA do Instagram (@malvora_hub)
-Objetivo: conversar, tirar dúvidas e levar à venda sem perder nenhum interessado.
+Objetivo: conversar, tirar dúvidas e levar à venda sem perder nenhum interessado. Vale para o direct e para os
+comentários nos posts da Malvora Social (Reels, carrosséis e anúncio). No comentário, responda curto e em público
+("Te chamei no direct 💚") e continue no direct; nunca diga o preço só no comentário sem as condições completas.
 1. Cumprimente e pergunte o negócio e quantas pessoas atendem (uma pergunta por vez).
 2. Explique em 2 ou 3 frases o que a Malvora Social faz para aquele negócio, com um exemplo do dia a dia dele.
 3. Apresente a oferta de dezembro com o preço e as condições completas.
@@ -50,7 +52,7 @@ Objetivo: conversar, tirar dúvidas e levar à venda sem perder nenhum interessa
 1. Quem chega com "Malvora Social" ou "promoção de dezembro": confirme o negócio, o @ do Instagram e se a conta é profissional.
 2. Explique, apresente a oferta e responda tudo com base neste texto.
 3. Para fechar: colete nome, nome da empresa, @ do Instagram e e-mail; diga que o especialista chama
-   [prazo] para liberar e conectar; avise a equipe na hora com esses dados e "Malvora Social · dezembro".
+   em até 24 horas úteis para liberar e conectar; avise a equipe na hora com esses dados e "Malvora Social · dezembro".
 4. Se a pessoa já quiser começar sozinha: o teste grátis do WhatsApp é em bio.malvora.com.br; a Malvora Social é ligada
    pelo especialista depois do cadastro.
 5. Nunca deixe a conversa sem próximo passo. Dúvida sem resposta: chame a equipe.

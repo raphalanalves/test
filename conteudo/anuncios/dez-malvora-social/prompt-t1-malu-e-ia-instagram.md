@@ -12,7 +12,9 @@ Rapha antes de salvar; nada de código, banco ou n8n.
    - públicas: "Oi! 💚 Te chamei no direct." · "Opa! Te mandei os detalhes no direct 😉" · "Te respondi no direct! 💚"
    - direct: "Oi! Aqui é da Malvora 💚 Que bom que você quer conhecer a Malvora Social. Pra te mostrar do jeito
      certo: qual é o seu negócio e quantas pessoas atendem com você?" (depois a IA segue a conversa)
+3b. Regra SOCIAL que já existe: troque só a resposta do direct pelo início da conversa de venda (mesmo texto do QUERO).
+    Confira que as Respostas valem para comentários de todos os posts (Reels, carrosséis e anúncios da Malvora Social).
 4. Depois do "aprovado": salve, rode a simulação com: "QUERO" · "quanto custa?" · "tenho uma clínica de estética com
-   4 pessoas" · "e se a IA responder errado?" · "como faço pra contratar?" · "quero falar com alguém". Na Malu, mande de
+   4 pessoas" · "e se a IA responder errado?" · "como faço pra contratar?" · "quero falar com alguém" · comentário "quanto custa?" num Reel da Malvora Social (a resposta pública não pode trazer preço sem as condições). Na Malu, mande de
    outro número "Oi, Malu! Quero a Malvora Social com a promoção de dezembro" e siga até o fechamento.
 5. Me mande as respostas da simulação e da Malu (prints sem dados de clientes) e qualquer erro.

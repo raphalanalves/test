@@ -8,11 +8,11 @@ sidechain e loudnorm (-15 LUFS medidos).
 "Comentário sem resposta é cliente indo embora. Com a Malvôra Social, o Instagram da sua empresa responde na hora: no
 comentário, no direct, e ainda leva a conversa pro WhatsApp pra fechar a venda. Você configura em menos de uma hora, com
 tudo no seu controle e um especialista do seu lado. Só em dezembro, o primeiro mês sai por oitenta e nove e noventa.
-Pare de perder clientes: manda QUERO no direct, que o nosso time te passa tudo. Comece dois mil e vinte e sete na frente!"
+Pare de perder clientes: toque em cadastre-se e preencha em quinze segundos. Comece dois mil e vinte e sete na frente!" (v2, 01/12: fim trocado para o formulário)
 
 ## Narração do Story
 "Comentário sem resposta é cliente indo embora. A Malvôra Social responde no comentário e no direct, e leva a conversa
-pro WhatsApp. Só em dezembro, o primeiro mês sai por oitenta e nove e noventa. Manda QUERO no direct!"
+pro WhatsApp. Só em dezembro, o primeiro mês sai por oitenta e nove e noventa. Toque em cadastre-se!" (v2)
 
 Na tela (oferta): "1º mês da Malvora Social R$ 89,90 · depois, R$ 259 por mês · Para quem contratar até 31/12/2026.
 Mensalidade recorrente no cartão." Telas de conversa marcadas como "Exemplo ilustrativo".
@@ -29,6 +29,6 @@ Manda QUERO no direct que o nosso time te passa tudo. 💚💜
 Primeiro comentário: #instagramparanegocios #atendimentoaocliente #inteligenciaartificial #pequenasempresas
 
 ## Textos do anúncio (Gerenciador)
-- Texto principal: Comentário sem resposta é cliente indo embora. A Malvora Social responde comentários e direct na hora e leva a conversa pro WhatsApp. Só em dezembro: 1º mês por R$ 89,90 (depois R$ 259/mês). Manda QUERO no direct. 💚💜
+- Texto principal: Comentário sem resposta é cliente indo embora. A Malvora Social responde comentários e direct na hora e leva a conversa pro WhatsApp. Só em dezembro: 1º mês por R$ 89,90 (depois R$ 259/mês). Toque em Cadastre-se e preencha em 15 segundos. 💚💜
 - Título: 1º mês por R$ 89,90
-- Botão: Enviar mensagem (Instagram Direct), mensagem pronta "QUERO" com os botões de filtro do plano.
+- Botão: Cadastre-se (formulário instantâneo de maior intenção, prompt-t1-rascunho-campanha.md). O post orgânico mantém "comenta QUERO" como segunda porta.

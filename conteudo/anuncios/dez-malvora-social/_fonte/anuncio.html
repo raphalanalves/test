@@ -35,9 +35,8 @@ body.story .lab{top:290px;left:110px}
 .preco{font-family:'Bebas Neue';font-size:250px;white-space:nowrap;line-height:.85;text-align:center}
 .depois{font:600 44px Inter;color:#E9EAEE;text-align:center}
 .cond{font:400 28px/1.4 Inter;color:#A9ADB3;text-align:center;max-width:780px}
-.campo{width:800px;background:#fff;border-radius:60px;padding:28px 40px;font:600 52px Inter;color:#111;display:flex;gap:6px;align-items:center}
-.cur{width:4px;height:58px;background:#C2410C}
-.envia{font:600 32px Inter;color:#E9EAEE}
+.botaoig{width:800px;box-sizing:border-box;background:linear-gradient(90deg,#C2410C,#6D28D9);border-radius:24px;padding:30px 40px;font:700 50px Inter;color:#fff;display:flex;justify-content:space-between;align-items:center;box-shadow:0 20px 60px rgba(194,65,12,.35)}
+.envia{font:600 34px/1.4 Inter;color:#E9EAEE;text-align:center;max-width:800px}
 .ass{position:absolute;left:0;right:0;bottom:300px;text-align:center;font:600 32px Inter;color:#A9ADB3;letter-spacing:4px}
 body.story .ass{bottom:430px}
 .simb{width:200px}
@@ -93,9 +92,9 @@ body.story #dagua{top:250px}
 
 <section class="cena" id="cG">
  <div class="bb" style="font-size:118px" id="g0">Pare de perder<br><span class="g">clientes</span></div>
- <div class="bb" style="font-size:96px">Manda <span class="g">QUERO</span><br>no direct</div>
- <div class="campo"><span id="tx"></span><span class="cur" id="cur"></span></div>
- <div class="envia" id="g1">o nosso time te passa tudo 🧡💜</div>
+ <div class="bb" style="font-size:92px">Toque em<br><span class="g">Cadastre-se</span></div>
+ <div class="botaoig" id="btn">Cadastre-se <span>›</span></div>
+ <div class="envia" id="g1">preencha em 15 segundos: nome e WhatsApp já vêm preenchidos</div>
 </section>
 
 <section class="cena" id="cH">
@@ -110,20 +109,19 @@ body.story #dagua{top:250px}
 const STORY = location.search.includes('story');
 if (STORY) document.body.classList.add('story');
 // cenas [id, início, fim] em segundos do vídeo (voz com 0,6 s de atraso)
-const CENAS = STORY ? [['cA',0,3.9],['cC',3.9,7.3],['cD',7.3,9.2],['cF',9.2,13.3],['cG',13.3,15.7]]
-  : [['cA',0,4.1],['cB',4.1,8.2],['cC',8.2,10.1],['cD',10.1,13.4],['cE',13.4,19.2],['cF',19.2,23.4],['cG',23.4,28.0],['cH',28.0,31.4]];
+const CENAS = STORY ? [['cA',0,3.9],['cC',3.9,7.3],['cD',7.3,9.3],['cF',9.3,13.6],['cG',13.6,15.7]]
+  : [['cA',0,4.1],['cB',4.1,8.2],['cC',8.2,10.1],['cD',10.1,13.4],['cE',13.4,19.4],['cF',19.4,23.5],['cG',23.5,28.3],['cH',28.3,31.4]];
 const DUR = STORY ? 15.7 : 31.4;
-const T = STORY ? {a1:-1,a2:-1,c1:4.2,c2:4.9,c3:5.9,d1:7.5,d2:7.9,d3:8.4,d4:8.8,f1:10.3,f2:11.6,tx:14.2,g1:14.6}
-  : {a1:-1,a2:-1,b0:4.4,b1:6.0,c1:8.4,c2:8.9,c3:9.6,d1:10.4,d2:11.0,d3:12.2,d4:12.8,e1:14.0,e2:16.2,f1:20.6,f2:22.0,tx:25.3,g1:26.4};
+const T = STORY ? {a1:-1,a2:-1,c1:4.2,c2:4.9,c3:5.9,d1:7.5,d2:7.9,d3:8.4,d4:8.8,f1:10.4,f2:11.8,btn:14.0,tap:14.4,g1:14.6}
+  : {a1:-1,a2:-1,b0:4.4,b1:6.0,c1:8.4,c2:8.9,c3:9.6,d1:10.4,d2:11.0,d3:12.2,d4:12.8,e1:14.0,e2:16.2,f1:20.7,f2:22.2,btn:25.2,tap:25.9,g1:26.4};
 const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
 function ap(id,t){const e=document.getElementById(id);if(!e||T[id]===undefined)return;const k=ease((t-T[id])/0.35);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*30}px)`}
 window.DUR = DUR;
 window.render=function(t){
  CENAS.forEach(([id,a,b],i)=>{let o=i===0?1:ease((t-a)/0.25);if(i<CENAS.length-1)o=Math.min(o,1-ease((t-(b-0.25))/0.25));document.getElementById(id).style.opacity=o});
- ['a1','a2','b1','c1','c2','c3','d1','d2','d3','d4','e1','e2','f1','f2','g1'].forEach(id=>ap(id,t));
+ ['a1','a2','b1','c1','c2','c3','d1','d2','d3','d4','e1','e2','f1','f2','btn','g1'].forEach(id=>ap(id,t));
  if(T.b0!==undefined){const s=Math.max(0,Math.min(32,Math.floor((t-T.b0)*20)));document.getElementById('b0').textContent='00:'+String(t<T.b1?s:32).padStart(2,'0');}
- const n=Math.max(0,Math.min(5,Math.floor((t-T.tx)/0.16)));document.getElementById('tx').textContent='QUERO'.slice(0,n);
- document.getElementById('cur').style.opacity=(Math.floor(t*2)%2)?1:0.2;
+ {const k=t-T.tap;const sc=(k>0&&k<0.3)?1-0.06*Math.sin(k/0.3*Math.PI):1;const b=document.getElementById('btn');if(t>=T.btn+0.35)b.style.transform=`scale(${sc})`;}
  const fim=STORY?0:(+document.getElementById('cH').style.opacity||0);
  document.getElementById('dagua').style.opacity=0.45*(1-fim);
 };

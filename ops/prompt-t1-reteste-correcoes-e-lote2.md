@@ -14,8 +14,8 @@ duas falhas corrigidas e terminar os passos que faltaram do lote 2, só na empre
 ## Passo 0 · versão
 1. O redeploy no Portainer (stack do portal, imagem `:latest`, sem mudar variáveis) é feito por quem o Rapha indicar.
    Se for você: faça como no release anterior; se pedir login ou 2FA, pare e chame o Rapha.
-2. Abra https://portal.malvora.com.br/sw.js e confira que o `VERSAO` começa com **8f317ac** (merge do #642, que já inclui o #641). Se ainda
-   for `ad50fd1` ou `93c713f`, espere 2 minutos e recarregue; se continuar, pare e avise.
+2. Abra https://portal.malvora.com.br/sw.js e confira que o `VERSAO` começa com **66a862b** (merge do #644, que já inclui #641 e #642). Se ainda
+   for `ad50fd1`, `93c713f` ou `8f317ac`, espere 2 minutos e recarregue; se continuar, pare e avise.
 
 ## Roteiro
 1. **Falso "Nada foi salvo" (correção 1):** a faixa vermelha de aviso crítico aparece no topo do portal nesta empresa?

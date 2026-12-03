@@ -9,6 +9,14 @@ lote 1. Não há homologação acessível: o teste é em produção, sem alterar
 - Nos prints, borre nome, telefone, e-mail e valores de clientes reais.
 - Meça e anote números (px, sim/não), não "parece ok".
 
+## Passo 0 · redeploy e conferência da versão (vale para os lotes 1 e 2)
+O release já está na `main` (merge `ad50fd1`, imagem gerada). A produção só recebe no redeploy:
+1. No Portainer, faça o redeploy da stack do portal puxando a imagem `:latest`, como nos releases anteriores. Não mude
+   variáveis nem nada da stack. Se pedir login ou 2FA, pare e chame o Rapha.
+2. Abra https://portal.malvora.com.br/sw.js e confira que a linha `const VERSAO = "...` começa com **ad50fd1**.
+   Se ainda mostrar `56de318`, espere 2 minutos e recarregue; se continuar, pare e avise.
+3. Abra https://portal.malvora.com.br/static/postar.js: deve abrir um código (não "404").
+
 ## Roteiro
 ### A. Versão nova entra sem "Atualizar agora" (PR #626)
 Faça este bloco **o quanto antes depois do deploy**, de preferência numa janela que ainda tinha o portal aberto antes.

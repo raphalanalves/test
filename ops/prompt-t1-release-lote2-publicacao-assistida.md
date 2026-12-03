@@ -11,7 +11,10 @@ aviso no sino e no WhatsApp, cartão "Para postar agora" no Calendário e tela d
 - Use uma imagem neutra de teste (sem pessoas nem dados de cliente). Legenda: "Teste T1 publicação assistida".
 - Meça e anote números (px, sim/não), não "parece ok". Borre dados de cliente nos prints.
 
-## Antes de começar (o Rapha confirma)
+## Antes de começar
+- O passo 0 do prompt do lote 1 (redeploy e versão `ad50fd1`) já foi feito.
+
+### O Rapha confirma
 - A empresa de teste está com o **Publicador** ligado e **sem** Instagram conectado.
 - Quem recebe os Avisos do Instagram nessa empresa é um número da equipe (o aviso sai pelo número de avisos da
   Malvora, não pela Malu).

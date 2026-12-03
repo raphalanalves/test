@@ -23,11 +23,12 @@ Faça este bloco **o quanto antes depois do deploy**, de preferência numa janel
 1. No computador: com a sessão do portal aberta de antes do deploy, saia (Sair) e entre de novo.
 2. Anote se aparece o cartão "Nova versão" / "Atualizar agora" depois do login (sim/não). Navegue por 3 telas (Início,
    Conversas, Calendário do Instagram) e anote de novo.
-3. Repita no modo celular do navegador (DevTools, 390 × 844): sair, entrar, 3 telas.
+3. Repita no modo celular do navegador (DevTools, 390 × 844), **sem sair de novo** (o login é do Rapha): recarregue e
+   navegue pelas 3 telas. Anote na tabela que o celular foi testado sem sair e entrar.
 4. Abra o console (F12) e anote erros em vermelho, se houver (texto da mensagem, sem dados de cliente).
 
 ### B. Equipe › Empresas › Plano (PR #629) · só olhar
-1. Equipe › Empresas › abra a **empresa interna de teste da Malvora** (não abra empresa de cliente) › Plano.
+1. Equipe › Empresas › abra a empresa de teste **TESTE Banco de Horas 26/11** (não abra empresa de cliente) › Plano.
 2. Se ela já tiver assinatura no Asaas, confirme que a tela explica que **mudar o valor também muda no Asaas** (copie a
    frase). Se não tiver assinatura, anote "sem assinatura" e siga.
 3. Não clique em Salvar.

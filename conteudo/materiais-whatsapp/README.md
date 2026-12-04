@@ -37,8 +37,9 @@ Antes: 2,6 MB e ~2,5 s para desenhar cada página (medido no servidor a 150 dpi)
 por página, com o mesmo visual (fundo pronto em JPEG, telas em JPEG reduzido, fontes uma vez só).
 
 ## Medidas
-Contraste no fundo #0E0E16: título 17,3:1; texto de apoio 9,6:1; legendas 6,0:1; etiqueta violeta 7,0:1;
-etiqueta água 10,1:1. Nenhuma peça tem conteúdo encostando no rodapé (menor folga: 11 px na peça do WhatsApp, 30 px no Instagram no portal) nem rolagem lateral.
+Cores do produto mais presentes desde 04/12 (verde nas páginas do WhatsApp, violeta nas do Instagram, verde e
+violeta juntos na jornada). Contraste medido no ponto mais claro do fundo: texto pequeno (rodapé, legendas,
+"Integrado com") no mínimo 5,7:1; título acima de 12:1. Nenhuma peça tem conteúdo encostando no rodapé (menor folga: 11 px na peça do WhatsApp, 30 px no Instagram no portal) nem rolagem lateral.
 
 ## Pendente
 - Logo oficial do AppBarber em alta resolução (hoje é a do portal, convertida para branco).

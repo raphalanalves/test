@@ -117,3 +117,26 @@ h1{font-family:Manrope;font-weight:800;font-size:106px;line-height:1.0;letter-sp
 .grade2 li{padding:38px 34px 40px;min-height:236px}.grade2{margin-top:50px}
 .esp{grid-template-columns:1fr;margin-top:46px}.esp li{font-size:30px;padding:23px 0}.esp .ponto{width:14px;height:14px}
 .passos{gap:48px;margin-top:58px}.contato{margin-top:72px}
+/* ---- 04/12: cor do produto mais presente (transição visível entre WhatsApp e Instagram) ---- */
+.p-whatsapp::before,.p-wa-portal::before,.p-resultados::before{background:
+  radial-gradient(1500px 1250px at 108% 108%,rgba(0,212,170,.40),rgba(0,212,170,.13) 46%,transparent 76%),
+  radial-gradient(1000px 900px at -12% 112%,rgba(0,212,170,.16),transparent 70%),
+  linear-gradient(165deg,rgba(0,212,170,.03),rgba(0,212,170,.12))}
+.p-instagram::before,.p-ig-portal::before{background:
+  radial-gradient(1500px 1250px at 108% 108%,rgba(123,104,238,.46),rgba(123,104,238,.15) 46%,transparent 76%),
+  radial-gradient(1000px 900px at -12% 112%,rgba(123,104,238,.18),transparent 70%),
+  linear-gradient(165deg,rgba(123,104,238,.04),rgba(123,104,238,.14))}
+.p-juntos::before{background:
+  radial-gradient(1200px 1000px at -10% -8%,rgba(123,104,238,.40),rgba(123,104,238,.10) 48%,transparent 72%),
+  radial-gradient(1300px 1100px at 110% 108%,rgba(0,212,170,.38),rgba(0,212,170,.10) 48%,transparent 72%),
+  linear-gradient(140deg,rgba(123,104,238,.12),rgba(14,14,22,0) 45%,rgba(14,14,22,0) 55%,rgba(0,212,170,.12))}
+.p-capa::before,.p-malvora::before,.p-comecar::before{background:
+  radial-gradient(1250px 1050px at 112% -8%,rgba(123,104,238,.38),rgba(123,104,238,.10) 48%,transparent 72%),
+  radial-gradient(1250px 1050px at -12% 108%,rgba(0,212,170,.34),rgba(0,212,170,.09) 48%,transparent 72%),
+  linear-gradient(135deg,rgba(0,212,170,.05),rgba(123,104,238,.06))}
+.p-time::before{background:
+  radial-gradient(1400px 1150px at 50% 115%,rgba(201,204,224,.18),rgba(201,204,224,.05) 50%,transparent 74%),
+  radial-gradient(800px 700px at -8% -6%,rgba(123,104,238,.16),transparent 66%),
+  radial-gradient(800px 700px at 108% -6%,rgba(0,212,170,.13),transparent 66%)}
+.integra ul{color:rgba(242,243,247,.85)}.integra .logo-img{opacity:.85}
+.integra-tit,.cap-dados,.tela figcaption,.site{color:#D0D3E0}

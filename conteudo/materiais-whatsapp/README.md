@@ -42,6 +42,5 @@ violeta juntos na jornada). Contraste medido no ponto mais claro do fundo: texto
 "Integrado com") no mínimo 5,7:1; título acima de 12:1. Nenhuma peça tem conteúdo encostando no rodapé (menor folga: 11 px na peça do WhatsApp, 30 px no Instagram no portal) nem rolagem lateral.
 
 ## Pendente
-- Logo oficial do AppBarber em alta resolução (hoje é a do portal, convertida para branco).
 - Catálogo da Malu alinhado em 04/12 (Calendário e Desempenho disponíveis, sem preço próprio). Falta aplicar no
   portal pelo T1: `conteudo/anuncios/dez-malvora-social/prompt-t1-malu-alinhar-calendario-e-desempenho.md`.

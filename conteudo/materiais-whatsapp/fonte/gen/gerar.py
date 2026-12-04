@@ -39,7 +39,7 @@ whatsapp = pagina("WhatsApp · Malvora", "p-whatsapp", TOPO.format(direita=wa_ta
     <figcaption>Tela real do portal, com dados ilustrativos</figcaption></figure>
 </section>''' + INTEG)
 
-capa = pagina("Malvora", "p-capa", TOPO.format(direita='<p class="site">malvora.com.br</p>') + f'''
+capa = pagina("Malvora", "p-capa", TOPO.format(direita='<p class="site"><a href="https://malvora.com.br">malvora.com.br</a></p>') + f'''
 <h1 class="h-capa">Atende, agenda<br>e responde<br>por você.</h1>
 <p class="sub">No WhatsApp e no Instagram da sua empresa, com IA e um time especializado por trás.</p>
 <ul class="produtos">
@@ -112,7 +112,7 @@ passos_j = [("Instagram", "Alguém comenta no seu post."), ("Direct", "A IA resp
             ("WhatsApp", "Tira as dúvidas e mostra os horários."), ("Agenda", "O horário fica marcado no portal."),
             ("Lembrete", "Na véspera, o cliente recebe o aviso."), ("Volta", "Depois, a Malvora chama de novo.")]
 jornada = "".join(f'<li><span class="n" style="background:{cor(i)}">{i+1}</span><strong>{t}</strong><span>{d}</span></li>' for i, (t, d) in enumerate(passos_j))
-juntos = pagina("WhatsApp e Instagram · Malvora", "p-juntos", TOPO.format(direita=f'<p class="produto duo">{svg("instagram", "ico")}Instagram + WhatsApp</p>') + f'''
+juntos = pagina("WhatsApp e Instagram · Malvora", "p-juntos", TOPO.format(direita=f'<p class="produto duo">{svg("instagram", "ico")}<span class="c-roxo">Instagram</span>&nbsp;+&nbsp;<span class="c-verde">WhatsApp</span></p>') + f'''
 <h1 class="h-m">Do comentário<br>à agenda.</h1>
 <p class="sub-m">O link com código mostra de qual post veio cada cliente.</p>
 <ol class="jornada">{jornada}</ol>''' + INTEG)
@@ -129,19 +129,19 @@ time_ = pagina("Time especializado · Malvora", "p-time", TOPO.format(direita=f'
 
 esp = [("Atendimento com IA no WhatsApp", "var(--agua)"), ("Agenda e lembretes", "var(--agua)"), ("Cobrança na conversa", "var(--agua)"),
        ("Respostas no Instagram", "#9D8FF5"), ("Calendário de publicações", "#9D8FF5"), ("Desempenho e relatórios", "#C9CCE0")]
-malvora = pagina("O que a Malvora faz", "p-malvora", TOPO.format(direita='<p class="site">malvora.com.br</p>') + '''
-<h1 class="h-m">O que a<br>Malvora faz.</h1>
+malvora = pagina("O que a Malvora faz", "p-malvora", TOPO.format(direita='<p class="site"><a href="https://malvora.com.br">malvora.com.br</a></p>') + '''
+<h1 class="h-m">O que a<br>Malvora faz?</h1>
 <p class="sub-m">Atende os clientes da sua empresa no WhatsApp e no Instagram com IA, organiza tudo num portal e tem um time especializado acompanhando.</p>
 <ul class="esp">''' + "".join(f'<li><span class="ponto" style="background:{c}"></span>{t}</li>' for t, c in esp) + '''</ul>''' + INTEG)
 
-comecar = pagina("Como começar · Malvora", "p-comecar", TOPO.format(direita='<p class="site">malvora.com.br</p>') + '''
-<h1 class="h-m">Como<br>começar.</h1>
+comecar = pagina("Como começar · Malvora", "p-comecar", TOPO.format(direita='<p class="site"><a href="https://malvora.com.br">malvora.com.br</a></p>') + '''
+<h1 class="h-m">Como<br>começar?</h1>
 <ol class="passos">
-  <li><span class="n">1</span><div><strong>Teste grátis</strong><span>Conecte o WhatsApp e veja a IA atendendo, sem cartão.</span></div></li>
-  <li><span class="n">2</span><div><strong>Configuração com o time</strong><span>A gente ajusta a IA ao jeito da sua empresa.</span></div></li>
-  <li><span class="n">3</span><div><strong>Consultorias</strong><span>Para tirar dúvidas e melhorar os resultados.</span></div></li>
+  <li><span class="n" style="color:#9D8FF5">1</span><div><strong>Teste grátis</strong><span>Conecte o WhatsApp e veja a IA atendendo, sem cartão.</span></div></li>
+  <li><span class="n" style="color:#4FB1CF">2</span><div><strong>Configuração com o time</strong><span>A gente ajusta a IA ao jeito da sua empresa.</span></div></li>
+  <li><span class="n" style="color:var(--agua)">3</span><div><strong>Consultorias</strong><span>Para tirar dúvidas e melhorar os resultados.</span></div></li>
 </ol>
-<div class="contato"><div><p>Site</p><strong>malvora.com.br</strong></div><div class="dir"><p>Instagram</p><strong>@malvora_hub</strong></div></div>''' + INTEG)
+<div class="contato"><div><p>Site</p><a href="https://malvora.com.br"><strong>malvora.com.br</strong></a></div><div class="dir"><p>Instagram</p><a href="https://www.instagram.com/malvora_hub/"><strong>@malvora_hub</strong></a></div></div>''' + INTEG)
 
 for nome, html in (("wa-portal", wa_portal), ("resultados", resultados), ("instagram", instagram), ("ig-portal", ig_portal),
                    ("juntos", juntos), ("time", time_), ("malvora", malvora), ("comecar", comecar)):

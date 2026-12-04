@@ -71,7 +71,7 @@ h1{font-family:Manrope;font-weight:800;font-size:106px;line-height:1.0;letter-sp
 .p-comecar::before{background:radial-gradient(1000px 850px at 0% 108%,rgba(123,104,238,.22),transparent 68%),
   radial-gradient(1000px 850px at 100% 108%,rgba(0,212,170,.22),transparent 68%)}
 .produto.ig{color:#9D8FF5}.produto.neutro{color:#C9CCE0}
-.produto.duo{background:linear-gradient(90deg,#9D8FF5,var(--agua));-webkit-background-clip:text;background-clip:text;color:transparent}
+.produto.duo{color:var(--agua)}
 .produto.duo .ico{color:#9D8FF5}
 .h-m{font-size:94px;margin-top:72px}
 .sub-m{font-size:30px;line-height:1.4;color:var(--apoio);margin-top:26px;max-width:860px}
@@ -104,7 +104,7 @@ h1{font-family:Manrope;font-weight:800;font-size:106px;line-height:1.0;letter-sp
 .esp .ponto{width:12px;height:12px;border-radius:50%;flex:none}
 .passos{list-style:none;counter-reset:p;margin-top:50px;display:flex;flex-direction:column;gap:34px}
 .passos li{display:grid;grid-template-columns:70px 1fr;gap:20px;align-items:start}
-.passos .n{font-family:Manrope;font-weight:800;font-size:56px;line-height:.9;background:linear-gradient(180deg,#9D8FF5,var(--agua));-webkit-background-clip:text;background-clip:text;color:transparent}
+.passos .n{font-family:Manrope;font-weight:800;font-size:56px;line-height:.9}
 .passos strong{display:block;font-family:Manrope;font-weight:700;font-size:34px;letter-spacing:-.01em;margin-bottom:6px}
 .passos span{font-size:25px;line-height:1.38;color:var(--apoio)}
 .contato{margin-top:56px;padding:30px 34px;border-radius:24px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);display:flex;justify-content:space-between;align-items:center}
@@ -140,3 +140,8 @@ h1{font-family:Manrope;font-weight:800;font-size:106px;line-height:1.0;letter-sp
   radial-gradient(800px 700px at 108% -6%,rgba(0,212,170,.13),transparent 66%)}
 .integra ul{color:rgba(242,243,247,.85)}.integra .logo-img{opacity:.85}
 .integra-tit,.cap-dados,.tela figcaption,.site{color:#D0D3E0}
+
+/* 04/12: sem texto com degradê (background-clip:text sai como bloco no leitor de PDF do iPhone) */
+.produto.duo .c-roxo{color:#9D8FF5}.produto.duo .c-verde{color:var(--agua)}
+a{color:inherit;text-decoration:none}
+.contato a strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:rgba(242,243,247,.35)}

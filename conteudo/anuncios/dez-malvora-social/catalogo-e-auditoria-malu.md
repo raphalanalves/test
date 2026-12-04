@@ -1,4 +1,4 @@
-# Catálogo de referência da Malvora e auditoria da Malu (30/11)
+# Catálogo de referência da Malvora e auditoria da Malu (30/11, Instagram alinhado em 04/12)
 
 Fonte: portal (código em `main`: catálogo de módulos, pacotes do /assinar, perguntas do site) e oferta de dezembro.
 Preços abaixo são os **padrões das migrações**; a produção pode ter mudado em Equipe › Preços (o T1 confirma).
@@ -24,7 +24,9 @@ Preços abaixo são os **padrões das migrações**; a produção pode ter mudad
 | **Malvora Social** (Respostas automáticas do Instagram) | IA em comentários e direct, regras por palavra-chave, simulação, links do WhatsApp com código | tabela: R$ 249,90/mês · **oferta dez: 1º mês R$ 89,90, depois R$ 259/mês** (venda pelo time) |
 | Créditos extras da IA | 500 respostas | R$ 39,90 avulso |
 | Consultoria | 2 primeiras gratuitas (até 1h30); depois R$ 120 cada (cobrança manual até o portal ter a função) | — |
-| Em breve (não vender) | Publicador, Criar com IA (IA de Criativos), Desempenho do Instagram | — |
+| Instagram · Calendário e Desempenho | calendário de publicações com aprovação; números do perfil e dos posts | condições com o especialista (sem preço próprio; não prometer como incluso na oferta) |
+| Criar com IA (textos) | legenda, roteiro de Reel, carrossel e stories; vem com as Respostas | usa créditos da IA |
+| Em breve (não vender) | imagem e vídeo criados pela IA | — |
 
 Regras que a Malu precisa saber: especialista em até 24 h úteis; cancelamento pelo Suporte do portal; reajuste anual;
 cobrança recorrente no cartão (Asaas da Malvora); dados separados por empresa e acesso por papel; IA passa para a equipe.
@@ -33,7 +35,8 @@ cobrança recorrente no cartão (Asaas da Malvora); dados separados por empresa 
 1. O que é a Malvora e para quem (WhatsApp **e** Instagram).
 2. Teste grátis: como funciona, limite de 150 respostas/24 h, sem cartão.
 3. Preço do plano por tipo e tamanho (ou mandar para o /assinar com o cálculo), pacotes e adicionais.
-4. Malvora Social: o que faz, o que ainda não faz (Publicador/Criar com IA em breve), oferta de dezembro e como contratar.
+4. Malvora Social: o que faz, Calendário e Desempenho disponíveis (condições com o especialista), textos com IA, o que
+   ainda não faz (imagem e vídeo com IA), oferta de dezembro e como contratar.
 5. Como contratar, pagar, trocar o cartão e cancelar.
 6. Especialista em até 24 h úteis; consultorias (2 gratuitas, depois R$ 120).
 7. Segmentos atendidos e AppBarber.

@@ -36,5 +36,5 @@ etiqueta água 10,1:1. Nenhuma peça tem conteúdo encostando no rodapé (menor 
 
 ## Pendente
 - Logo oficial do AppBarber em alta resolução (hoje é a do portal, convertida para branco).
-- Conferir com o time se "Calendário" e "Desempenho" do Instagram já podem ser vendidos (o Rapha liberou mostrar
-  como disponíveis em 03/12; o catálogo de 30/11 ainda os listava como "em breve").
+- Catálogo da Malu alinhado em 04/12 (Calendário e Desempenho disponíveis, sem preço próprio). Falta aplicar no
+  portal pelo T1: `conteudo/anuncios/dez-malvora-social/prompt-t1-malu-alinhar-calendario-e-desempenho.md`.

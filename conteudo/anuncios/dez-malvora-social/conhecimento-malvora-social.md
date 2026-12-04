@@ -14,7 +14,15 @@ Quando o cliente quer agendar ou comprar, a conversa segue para o WhatsApp da em
 - A IA pausa quando alguém da equipe responde.
 - Links do WhatsApp com código, para saber de qual post ou conversa veio cada cliente.
 - Cada resposta da IA usa 1 crédito; resposta por palavra-chave não usa crédito.
-Em breve (não vender como incluso): Publicador, Criar com IA, Desempenho completo.
+Também disponível no portal (alinhado em 04/12 com o Rapha e com as telas do portal):
+- **Calendário do Instagram:** a empresa envia a foto ou o vídeo, escolhe o dia e aprova; a Malvora publica na hora
+  marcada (ou avisa a empresa para postar pelo celular, quando ela prefere).
+- **Desempenho do Instagram:** seguidores, alcance, visualizações, visitas ao perfil e os números de cada post.
+- **Criar com IA (textos):** legenda com hashtags, roteiro de Reel, carrossel e stories, com o jeito da empresa; vem
+  junto das Respostas e usa os créditos da IA.
+Calendário e Desempenho são liberados pelo especialista da Malvora, que confirma as condições: **não informe preço
+separado para eles** nem diga que estão inclusos na oferta de dezembro sem o especialista confirmar.
+Em breve (não vender): imagem e vídeo criados pela IA.
 
 ## Oferta de dezembro
 - **1º mês por R$ 89,90**, para quem contratar até 31/12/2026. Do 2º mês em diante, **R$ 259 por mês**.

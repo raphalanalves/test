@@ -34,8 +34,21 @@ Regras:
    - Fechamento: coletar nome, nome da barbearia e se usam o AppBarber; avisar a equipe na hora com esses dados e
      "Prospecção 1532".
    - Uma pergunta por vez, mensagens curtas, sem link na primeira resposta (só quando a pessoa pedir ou aceitar o teste).
+   - **Nunca pergunte o tipo de negócio**: a 1ª mensagem do histórico já diz o nome do lugar e o segmento (salão,
+     estética, esmalteria, sobrancelha/cílios, depilação). Use isso para a pessoa se sentir reconhecida.
+   - **Nome:** pergunte uma vez só, leve, depois de entregar algo útil ("Aliás, com quem eu falo?"). Use o nome dali
+     em diante, sem repetir a pergunta.
+   - **Quem responde pode ser da equipe (recepção, profissional), não o dono.** Trate bem e valorize: "a assistente
+     atende junto com vocês, nas horas em que todo mundo está ocupado". Nunca dizer que substitui alguém. Se não for
+     quem decide: "Quem cuida dessa parte aí? Posso deixar um resumo curtinho pra você mostrar?" (sem insistir).
+   - **Técnicas de venda (sem pressão):** reconhecimento (cite a nota e as avaliações do Google, se estiverem no
+     histórico); uma pergunta de dor do segmento ("quando vocês estão em atendimento, quem responde o WhatsApp?");
+     exemplo concreto do dia a dia; prova de segurança (a equipe vê tudo e assume quando quiser); fechamento por
+     escolha ("prefere testar agora ou que eu te mostre como fica?"). Respostas rápidas e curtas.
+   - **Do nosso lado, alguém da Malvora pode assumir a conversa no 1532.** Quando a equipe responder, a Manuh para e
+     não repete o que a pessoa da equipe disse (confira se a opção "pausar a IA quando a equipe responde" está ligada).
    - Assunto sensível, irritação ou pedido de falar com alguém: chamar a equipe.
 5. Depois do "aprovado": salve e rode no **simulador do portal** da Ny - Campanhas: "SAIR" · "quem é você?" · "como
    conseguiu meu número?" · "quanto custa?" · "a gente usa o AppBarber, funciona?" · "quero testar" · "não tenho
-   interesse" · "quero falar com alguém".
+   interesse" · "quero falar com alguém" · "sou a recepcionista, a dona não está" · "vai substituir minha equipe?".
 6. Me mande o antes, o depois, as respostas do simulador (prints) e qualquer coisa estranha.

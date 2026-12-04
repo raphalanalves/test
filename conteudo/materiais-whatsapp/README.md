@@ -1,0 +1,40 @@
+# Materiais da Malvora para o time compartilhar no WhatsApp (04/12/2026)
+
+Fundo escuro com transições leves entre as cores de cada produto (água no WhatsApp, violeta no Instagram,
+neutro no Time), logos oficiais e rodapé "Integrado com". **Sem preços.** Resultados são **ilustrativos** e
+estão marcados assim em cada peça.
+
+## Imagens (1080×1350, exportadas em 2160×2700)
+| Arquivo | Assunto |
+|---|---|
+| `imagens/01-malvora.png` | Capa: o que a Malvora faz e os 3 produtos |
+| `imagens/02-whatsapp.png` | WhatsApp com IA: responde, agenda e lembra, chama a equipe |
+| `imagens/03-whatsapp-no-portal.png` | Conversas, Agenda e Clientes no portal |
+| `imagens/04-instagram.png` | Instagram com IA: comentário vira conversa |
+| `imagens/05-instagram-no-portal.png` | Calendário, Desempenho e Respostas da semana |
+| `imagens/06-instagram-e-whatsapp.png` | Jornada: Instagram → Direct → WhatsApp → Agenda → Lembrete → Volta |
+| `imagens/07-time-especializado.png` | Time especializado e consultorias (sem valores) |
+
+## PDF (`malvora-apresentacao.pdf`, 10 páginas, fontes embutidas)
+Capa · O que a Malvora faz · WhatsApp · WhatsApp no portal · Resultados (funil, dados ilustrativos) · Instagram ·
+Instagram no portal · Instagram + WhatsApp · Time especializado · Como começar (teste grátis, configuração,
+consultorias, site e @malvora_hub).
+
+## Telas
+Todas as telas são **reais do portal** (tema escuro), da empresa fictícia "Studio Aurora", criada só no banco de
+testes por `fonte/empresa-demo-seed.py` (não vai para o portal). Nenhum dado de cliente real.
+
+## Como regenerar
+1. Rodar o seed no banco de testes do portal e transformar os dumps em HTML local.
+2. `node fonte/capel.js <scratchpad> fonte/jobs.json` (recortes `t-*.png`).
+3. `python3 fonte/gen/gerar.py fonte/src` e `node fonte/render.js fonte/src <páginas>`.
+4. PDF: `node fonte/pdf.js fonte/src saida.pdf capa malvora whatsapp wa-portal resultados instagram ig-portal juntos time comecar`.
+
+## Medidas
+Contraste no fundo #0E0E16: título 17,3:1; texto de apoio 9,6:1; legendas 6,0:1; etiqueta violeta 7,0:1;
+etiqueta água 10,1:1. Nenhuma peça tem conteúdo encostando no rodapé (menor folga: 11 px na peça do WhatsApp, 30 px no Instagram no portal) nem rolagem lateral.
+
+## Pendente
+- Logo oficial do AppBarber em alta resolução (hoje é a do portal, convertida para branco).
+- Conferir com o time se "Calendário" e "Desempenho" do Instagram já podem ser vendidos (o Rapha liberou mostrar
+  como disponíveis em 03/12; o catálogo de 30/11 ainda os listava como "em breve").

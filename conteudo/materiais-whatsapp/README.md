@@ -15,7 +15,7 @@ estão marcados assim em cada peça.
 | `imagens/06-instagram-e-whatsapp.png` | Jornada: Instagram → Direct → WhatsApp → Agenda → Lembrete → Volta |
 | `imagens/07-time-especializado.png` | Time especializado e consultorias (sem valores) |
 
-## PDF (`malvora-apresentacao.pdf`, 10 páginas, fontes embutidas)
+## PDF (`malvora-apresentacao.pdf`, 10 páginas, 1,2 MB, fontes embutidas)
 Capa · O que a Malvora faz · WhatsApp · WhatsApp no portal · Resultados (funil, dados ilustrativos) · Instagram ·
 Instagram no portal · Instagram + WhatsApp · Time especializado · Como começar (teste grátis, configuração,
 consultorias, site e @malvora_hub).
@@ -28,7 +28,13 @@ testes por `fonte/empresa-demo-seed.py` (não vai para o portal). Nenhum dado de
 1. Rodar o seed no banco de testes do portal e transformar os dumps em HTML local.
 2. `node fonte/capel.js <scratchpad> fonte/jobs.json` (recortes `t-*.png`).
 3. `python3 fonte/gen/gerar.py fonte/src` e `node fonte/render.js fonte/src <páginas>`.
-4. PDF: `node fonte/pdf.js fonte/src saida.pdf capa malvora whatsapp wa-portal resultados instagram ig-portal juntos time comecar`.
+4. PDF leve (04/12): `node fonte/fundos.js fonte/src <páginas>` (fundo de cada página em JPEG),
+   `python3 fonte/gen/montar_pdf.py fonte/src` e `node fonte/pdf1.js fonte/src/apresentacao-pdf.html saida.pdf`.
+   Não use mais o `pdf.js` antigo: os degradês com transparência deixavam o PDF lento no celular.
+
+## Peso do PDF (04/12)
+Antes: 2,6 MB e ~2,5 s para desenhar cada página (medido no servidor a 150 dpi). Depois: 1,2 MB e 0,4 a 0,7 s
+por página, com o mesmo visual (fundo pronto em JPEG, telas em JPEG reduzido, fontes uma vez só).
 
 ## Medidas
 Contraste no fundo #0E0E16: título 17,3:1; texto de apoio 9,6:1; legendas 6,0:1; etiqueta violeta 7,0:1;

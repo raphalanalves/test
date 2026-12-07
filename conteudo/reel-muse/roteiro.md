@@ -1,14 +1,14 @@
-# Reel Qui 11/12 12h · A Meta lançou uma IA que escreve posts. Isso te traz mais clientes? (31,3 s)
+# Reel Qui 11/12 12h · A Meta lançou uma IA que escreve posts. Isso te traz mais clientes? (33,3 s, v2)
 
 Formato: Reels (repost nos Stories no dia seguinte) · Objetivo: alcance e compartilhamentos · CTA: link na bio (teste
 grátis sem cartão) · Quem responde: Malvora Social nos comentários e direct; o time acompanha as 2 primeiras horas.
 Estrutura: curiosidade → princípio → ponte → teste grátis (`.claude/references/gancho-curiosidade-ponte.md`).
-Fontes: Meta Newsroom e Instagram Creators ("Introducing Muse", 2026); Muse nas DMs do Instagram desde 24/11 nos EUA,
-Canadá, México, Japão e Singapura ("lá fora" na fala; não dizer que já está no Brasil). Pauta inspirada no Reel da
+Fontes: Meta Newsroom e Instagram Creators ("Introducing Muse", 2026); Muse no Brasil desde 03/12/2026, em
+português, pelo app, site e WhatsApp (Meta Brasil, citada pela imprensa). No Brasil ainda não está nas DMs do Instagram. Pauta inspirada no Reel da
 @lucureau de 04/12 (só a ideia).
 
-Narração (Carla, eleven_v4, take A, sem marcações): "A Meta lançou o Muse, uma IA que já escreve posts pra você lá
-fora. Mas isso vai te trazer mais clientes? Pensa comigo. Se criar post fica fácil pra todo mundo, vai ter muito mais
+Narração (Carla, eleven_v4, sem marcações; v2 de 07/12: a 1ª frase foi regravada porque o Muse chegou ao Brasil): "A Meta lançou o Muse, uma IA que já escreve posts pra você, e
+ela já chegou ao Brasil. Mas isso vai te trazer mais clientes? Pensa comigo. Se criar post fica fácil pra todo mundo, vai ter muito mais
 post disputando a mesma atenção. E quem ganha é quem responde quem chegou. Foi pensando nisso que a Malvôra responde
 os comentários e o direct na hora, do jeito da sua empresa, e leva a conversa pro WhatsApp, onde a IA marca o horário.
 Teste grátis, sem cartão. Link na bio."

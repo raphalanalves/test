@@ -23,7 +23,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0E16
 #dagua{position:absolute;top:84px;right:56px;width:84px;opacity:.45;z-index:9}
 .glow{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.16),transparent 65%);right:-450px;top:-400px}
 </style></head><body><div class="glow"></div>
-<section class="cena" id="c1"><div class="tag">✨ Muse · a IA da Meta</div><div class="bb" style="font-size:150px">A Meta lançou<br><span class="g">uma IA que<br>escreve posts</span></div></section>
+<section class="cena" id="c1"><div class="tag">✨ Muse · já no Brasil</div><div class="bb" style="font-size:150px">A Meta lançou<br><span class="g">uma IA que<br>escreve posts</span></div></section>
 <section class="cena" id="c2"><div class="bb" style="font-size:150px">Isso te traz<br><span class="g">mais clientes?</span></div></section>
 <section class="cena" id="c3"><div class="bb" style="font-size:120px">Mais posts.<br><span class="g">Mesma atenção.</span></div><div class="grid" id="gr"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></section>
 <section class="cena" id="c4"><div class="bb" style="font-size:120px">Quem ganha?<br><span class="g">Quem responde<br>quem chegou</span></div><div class="chip" id="q1">“Quanto custa? Tem horário?”</div></section>
@@ -35,15 +35,15 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0E16
 <section class="cena" id="c7"><img class="logo" src="file:///home/user/test/conteudo/marca/simbolo-principal.png"><div class="bb" style="font-size:150px">Teste grátis<br><span class="g">sem cartão</span></div><div class="cta">Link na bio</div><div class="ass">@MALVORA_HUB</div></section>
 <img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
 <script>
-const S=[[0,5.1],[5.1,7.95],[7.95,15.15],[15.15,17.8],[17.8,23.6],[23.6,27.35],[27.35,31.3]];
+const S=[[0,7.1],[7.1,9.95],[9.95,17.15],[17.15,19.8],[19.8,25.6],[25.6,29.35],[29.35,33.3]];
 const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
 function ap(id,t0,t){const e=document.getElementById(id);const k=ease((t-t0)/0.35);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*30}px)`}
 window.render=function(t){
  S.forEach(([a,b],i)=>{const c=document.getElementById('c'+(i+1));let o=i===0?1:ease((t-a)/0.25);if(i<S.length-1)o=Math.min(o,1-ease((t-(b-0.25))/0.25));c.style.opacity=o});
- [...document.querySelectorAll('#gr div')].forEach((d,i)=>{const k=ease((t-(9.2+i*0.42))/0.3);d.style.opacity=k;d.style.transform=`scale(${0.8+0.2*k})`});
- ap('q1',16.0,t);
- ap('i1',18.0,t);ap('i2',20.0,t);ap('dm',21.3,t);const sec=Math.max(0,Math.min(38,Math.floor((t-18.0)*19)));document.getElementById('tm').textContent='00:'+String(t<20.0?sec:38).padStart(2,'0');
- ap('w1',23.9,t);ap('w2',24.6,t);ap('w3',25.4,t);ap('w4',26.1,t);
+ [...document.querySelectorAll('#gr div')].forEach((d,i)=>{const k=ease((t-(11.2+i*0.42))/0.3);d.style.opacity=k;d.style.transform=`scale(${0.8+0.2*k})`});
+ ap('q1',18.0,t);
+ ap('i1',20.0,t);ap('i2',22.0,t);ap('dm',23.3,t);const sec=Math.max(0,Math.min(38,Math.floor((t-20.0)*19)));document.getElementById('tm').textContent='00:'+String(t<22.0?sec:38).padStart(2,'0');
+ ap('w1',25.9,t);ap('w2',26.6,t);ap('w3',27.4,t);ap('w4',28.1,t);
  const f=document.getElementById('c7').style.opacity*1;document.getElementById('dagua').style.opacity=0.45*(1-f);
 };render(0);
 </script></body></html>

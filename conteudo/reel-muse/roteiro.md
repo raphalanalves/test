@@ -1,4 +1,4 @@
-# Reel Qui 11/12 12h · A Meta lançou uma IA que escreve posts. Isso te traz mais clientes? (33,3 s, v2)
+# Reel Qui 10/12 12h · aprovado pelo Rapha em 07/12 · A Meta lançou uma IA que escreve posts. Isso te traz mais clientes? (33,3 s, v2)
 
 Formato: Reels (repost nos Stories no dia seguinte) · Objetivo: alcance e compartilhamentos · CTA: link na bio (teste
 grátis sem cartão) · Quem responde: Malvora Social nos comentários e direct; o time acompanha as 2 primeiras horas.

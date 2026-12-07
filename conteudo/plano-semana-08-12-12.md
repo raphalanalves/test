@@ -9,14 +9,16 @@ estudo: não reutilizar vídeo, áudio nem frases).
 
 | Dia | Hora | Formato | Pilar | Tema | Objetivo | CTA | Precisa de |
 |---|---|---|---|---|---|---|---|
-| Seg 08/12 | 12h | Reel (~25 s, Carla) | Transformação | "3 respostas que todo Instagram de empresa precisa ter" (preço, horário/agenda, falar com alguém) | alcance + salvamentos | Comente SOCIAL | regra "social" ativa |
-| Ter 09/12 | 12h | **Carrossel (7) · novo** | Análise | **"A IA do Instagram já escreve o seu post. O que ainda vale?"** (Muse) | compartilhamentos + salvamentos | salvar e mandar para quem cuida do Instagram | eu produzo |
-| Ter 09/12 | 9h | Stories (3) | Engajamento | Enquete "Quem responde o Instagram da sua empresa hoje?" + resultado + "a Malvora Social faz isso" | engajamento | enquete / link | adesivos no app (Rapha posta) |
-| Qua 10/12 | 12h | Carrossel (6) | Transformação | "Comentário ou direct? Onde responder cada pergunta" (guia prático) | salvamentos | link na bio | eu produzo |
-| Qui 11/12 | 12h | **Reel (~35 s, Carla) · novo** | Análise | **"A Meta lançou uma IA que escreve posts. Isso te dá mais clientes?"** (curiosidade → ponte → teste grátis) | alcance + compartilhamentos | link na bio | eu produzo |
-| Qui 11/12 | 9h | Stories (2) | Engajamento | Caixinha "Pergunte o que quiser sobre IA no atendimento" | perguntas reais p/ o destaque Dúvidas | caixinha | adesivo no app |
-| Sex 12/12 | 12h | Foto real (feed) | Prova | Bastidores da equipe (quem está por trás da Malvora) | confiança + seguidores | — | fotos reais do Rapha |
-| Sáb 13/12 | 10h | Story | — | Repost do carrossel do Muse | alcance | — | — |
+| Ter 08/12 | 12h | **Carrossel (7) · novo** | Análise | **"O Muse cria. A Malvora atende."** (Muse no Brasil + Malvora) | compartilhamentos + salvamentos | salvar e mandar para quem cuida do Instagram | aguarda "aprovado" do v2 |
+| Ter 08/12 | 9h | Stories (3) | Engajamento | Enquete "Quem responde o Instagram da sua empresa hoje?" + resultado + "a Malvora Social faz isso" | engajamento | enquete / link | adesivos no app (Rapha posta) |
+| Qua 09/12 | 12h | Reel (~30 s, Carla) | Transformação | "3 respostas que todo Instagram de empresa precisa ter" (preço, horário/agenda, falar com alguém) | alcance + salvamentos | Comente SOCIAL | regra "social" ativa |
+| Qui 10/12 | 12h | **Reel (33 s, Carla) · aprovado 07/12** | Análise | **"A Meta lançou uma IA que escreve posts. Isso te dá mais clientes?"** (Muse já no Brasil) | alcance + compartilhamentos | link na bio | pronto |
+| Qui 10/12 | 9h | Stories (2) | Engajamento | Caixinha "Pergunte o que quiser sobre IA no atendimento" | perguntas reais p/ o destaque Dúvidas | caixinha | adesivo no app |
+| Sex 11/12 | 12h | Carrossel (6) | Transformação | "Comentário ou direct? Onde responder cada pergunta" (guia prático) | salvamentos | link na bio | pronto |
+| Sáb 12/12 | 12h | Foto real (feed) | Prova | Bastidores da equipe (quem está por trás da Malvora) | confiança + seguidores | — | fotos reais do Rapha |
+| Dom 13/12 | 10h | Story | — | Repost do carrossel do Muse | alcance | — | — |
+
+Correção de 07/12: os dias da semana estavam errados (08/12 é terça). Datas refeitas com o Rapha.
 
 **Stories todo dia (2 a 4):** um bastidor, uma enquete ou caixinha e o repost do post do dia anterior.
 

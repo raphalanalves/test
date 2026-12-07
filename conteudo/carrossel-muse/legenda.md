@@ -1,4 +1,4 @@
-# Carrossel Ter 08/12 12h · O Muse cria, a Malvora atende (v2, 07/12)
+# Carrossel Ter 08/12 12h · O Muse cria, a Malvora atende (v2 · aprovado pelo Rapha em 07/12)
 
 Formato: Feed (carrossel, 7) · Objetivo: compartilhamentos e salvamentos · CTA: salvar e mandar · Quem responde: Malvora
 Social nos comentários e direct; o time acompanha as 2 primeiras horas.

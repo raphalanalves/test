@@ -9,7 +9,7 @@ estudo: não reutilizar vídeo, áudio nem frases).
 
 | Dia | Hora | Formato | Pilar | Tema | Objetivo | CTA | Precisa de |
 |---|---|---|---|---|---|---|---|
-| Ter 08/12 | 12h | **Carrossel (7) · novo** | Análise | **"O Muse cria. A Malvora atende."** (Muse no Brasil + Malvora) | compartilhamentos + salvamentos | salvar e mandar para quem cuida do Instagram | aguarda "aprovado" do v2 |
+| Ter 08/12 | 12h | **Carrossel (7) · novo** | Análise | **"O Muse cria. A Malvora atende."** (Muse no Brasil + Malvora) | compartilhamentos + salvamentos | salvar e mandar para quem cuida do Instagram | aprovado 07/12 |
 | Ter 08/12 | 9h | Stories (3) | Engajamento | Enquete "Quem responde o Instagram da sua empresa hoje?" + resultado + "a Malvora Social faz isso" | engajamento | enquete / link | adesivos no app (Rapha posta) |
 | Qua 09/12 | 12h | Reel (~30 s, Carla) | Transformação | "3 respostas que todo Instagram de empresa precisa ter" (preço, horário/agenda, falar com alguém) | alcance + salvamentos | Comente SOCIAL | regra "social" ativa |
 | Qui 10/12 | 12h | **Reel (33 s, Carla) · aprovado 07/12** | Análise | **"A Meta lançou uma IA que escreve posts. Isso te dá mais clientes?"** (Muse já no Brasil) | alcance + compartilhamentos | link na bio | pronto |

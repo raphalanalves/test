@@ -20,6 +20,11 @@ estudo: não reutilizar vídeo, áudio nem frases).
 
 Correção de 07/12: os dias da semana estavam errados (08/12 é terça). Datas refeitas com o Rapha.
 
+**Calendário real (empresa "Malvora" no portal, Instagram conectado, lido pelo T1 em 08/12):** 08/12 12h Reel 3 respostas ·
+10/12 12h carrossel Comentário ou direct · 12/12 12h carrossel Visão 2027 dúvida 2 · 13/12 10h story. Os posts do Muse
+entram nos dias livres: **carrossel Qua 09/12 12h** e **Reel Sex 11/12 12h** (proposta de 08/12). Atenção: a empresa
+"Malvora Hub" no portal é a da Manuh (prospecção 1532), não a do perfil @malvora_hub; não agendar posts lá.
+
 **Stories todo dia (2 a 4):** um bastidor, uma enquete ou caixinha e o repost do post do dia anterior.
 
 **Meta da semana (inicial, ajustar com os números do perfil):** salvamentos + compartilhamentos somando 60 ou mais;

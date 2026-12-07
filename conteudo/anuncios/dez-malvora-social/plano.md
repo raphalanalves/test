@@ -37,3 +37,15 @@ Status (30/11): oferta definida: **1º mês R$ 89,90, depois R$ 259/mês, até 3
 - "Preço de 2026" só se houver reajuste em 2027 (senão é propaganda enganosa).
 - Regra QUERO no Instagram (T1) e alguém do time respondendo o direct em até 1 hora no horário comercial.
 - Texto de preço/oferta passa pela skill `conformidade-consumidor-assinatura`.
+
+## Resultado (leitura do T1 em 07/12/2026, só leitura)
+- Rodou de 02/12 (18:36) a 06/12; a Meta parou de entregar a partir de 05/12, sem pausa, reprovação nem falta de saldo
+  (saldo pré-pago R$ 195,98). Termina em 09/12.
+- Total: R$ 73,83 · 955 impressões · 764 de alcance · CPM R$ 77,31 · 9 cliques no link (CTR 0,94%) · 3 cadastros.
+- Reel fez quase tudo (R$ 72,37); qualidade média, engajamento entre os 10% piores. O Story quase não rodou (R$ 1,46).
+- 3 cadastros = 1 teste do Rapha + 2 fora do perfil ("Outro", atende sozinho). **Nenhum lead qualificado**: regra dos
+  R$ 50 atingida.
+- Nenhuma conversa nova no direct vinda do botão do formulário v2.
+- Lições: formulário atrai curioso de madrugada; o criativo não segura atenção; para a próxima rodada, anúncio feito a
+  partir de post orgânico com mais salvamentos/compartilhamentos e objetivo de mensagens (direct ou WhatsApp da Malu),
+  com o nicho dito nos 3 primeiros segundos. Idade: amostra pequena demais para concluir.

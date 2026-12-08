@@ -9,6 +9,8 @@ body.story .cena{padding:270px 110px 420px}
 .selo{background:linear-gradient(90deg,#C2410C,#6D28D9);color:#fff;border-radius:60px;padding:16px 36px;font:700 34px Inter;letter-spacing:1px}
 .glow1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.16),transparent 62%);right:-520px;top:-420px}
 .glow2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.16),transparent 62%);left:-500px;bottom:-380px}
+.tagmuse{font:700 46px Inter;color:#fff;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);border-radius:60px;padding:22px 40px}
+.aviso-muse{position:absolute;bottom:300px;left:0;right:0;text-align:center;font:500 26px Inter;color:#9a9db0}
 .lab{position:absolute;top:258px;left:140px;font:500 26px Inter;color:#7d8090}
 body.story .lab{top:290px;left:110px}
 .post{width:800px;background:#fff;color:#111;border-radius:36px;padding:30px 34px;display:flex;flex-direction:column;gap:22px;font:400 36px/1.35 Inter;box-shadow:0 30px 80px rgba(0,0,0,.5)}
@@ -76,6 +78,14 @@ body.story #dagua{top:250px}
  <div class="bb" style="font-size:112px" id="h5a">O Muse já te mostra<br><span class="g">quem não te segue<br>de volta</span></div>
  <div class="bb" style="font-size:120px" id="h5c">Mas quem<br><span class="g">responde a cliente?</span></div>
  <div class="post" id="h5b"><div><span class="av c"></span><b>cliente</b> Quanto custa? 👀</div><div class="tempo">sem resposta há 2 dias</div></div>
+<div class="aviso-muse">Muse é marca da Meta. A Malvora não é afiliada à Meta.</div>
+</section>
+
+<section class="cena" id="h6">
+ <div class="tagmuse" id="h6a">✨ Já usa o Muse no seu salão?</div>
+ <div class="bb" style="font-size:118px" id="h6b">Deixa ele<br><span class="g">criar os posts</span></div>
+ <div class="bb" style="font-size:104px" id="h6c">Pra responder<br>a cliente <span class="g">na hora,</span><br>tem a Malvora</div>
+<div class="aviso-muse">Muse é marca da Meta. A Malvora não é afiliada à Meta.</div>
 </section>
 
 <section class="cena" id="b1"><div class="lab">Exemplo ilustrativo</div>
@@ -93,12 +103,35 @@ body.story #dagua{top:250px}
   <div class="ok" id="w3"><b>✓</b>Horário reservado</div></div>
 </section>
 
+<section class="cena" id="h7">
+ <div class="tagmuse" id="h7t">✨ Muse + Malvora</div>
+ <div class="bb" style="font-size:130px" id="h7a">O Muse<br><span class="g">cria o post</span></div>
+ <div class="bb" style="font-size:112px" id="h7b">A Malvora<br><span class="g">conversa com<br>a sua cliente</span></div>
+<div class="aviso-muse">Muse é marca da Meta. A Malvora não é afiliada à Meta.</div>
+</section>
+
+<section class="cena" id="b5"><div class="lab">Exemplo ilustrativo</div>
+ <div class="bb" style="font-size:118px">Na véspera,<br><span class="g">lembra</span></div>
+ <div class="wa"><div class="top"><i>✆</i>seu.salao</div>
+  <div class="wi" id="l1">Oi! Passando pra lembrar: amanhã, sábado, 10h, escova. Confirma? 💜</div>
+  <div class="wo" id="l2">Confirmado! 😊</div></div>
+</section>
+
+<section class="cena" id="b6"><div class="lab">Exemplo ilustrativo</div>
+ <div class="bb" style="font-size:112px">Cliente sumiu?<br><span class="g">Chama de volta</span></div>
+ <div class="wa"><div class="top"><i>✆</i>seu.salao</div>
+  <div class="tempo" style="align-self:center;color:#A9ADB3">última visita há 2 meses</div>
+  <div class="wi" id="r1">Oi! Faz um tempinho que você não vem 💜 Tenho quinta às 15h. Quer?</div>
+  <div class="wo" id="r2">Quero! Reserva pra mim 😍</div></div>
+</section>
+
 <section class="cena" id="b3">
  <div class="selo" id="o0">ATÉ 15/12</div>
  <div class="depois" style="font-size:52px">1º mês da Malvora Social</div>
  <div class="preco g" id="o1">R$ 89,90</div>
  <div class="depois" id="o2">depois, R$ 259 por mês</div>
  <div class="cond">Para quem contratar até 15/12/2026. Mensalidade recorrente no cartão.</div>
+ <div class="cond" id="eco" style="opacity:0;color:#E9EAEE">Malvora Social = Instagram. Agenda, lembretes e reativação ficam na IA do WhatsApp da Malvora, módulo à parte com teste grátis.</div>
 </section>
 
 <section class="cena" id="b4">
@@ -112,13 +145,18 @@ body.story #dagua{top:250px}
 <img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
 <script>
 const G = +(new URLSearchParams(location.search).get('g')||1);
-const HL = {1:4.911,2:5.407,3:3.788,4:4.833,5:7.314}[G];
+const HL = {1:4.911,2:5.407,3:3.788,4:4.833,5:7.314,6:8.046,7:0}[G];
 const V = 0.3;                 // atraso da voz
-const b = V + HL + 0.25;       // início do corpo
-const DUR = +(b + 18.913 + 1.2).toFixed(2);
-const CENAS = [['h'+G,0,b],['b1',b,b+5.0],['b2',b+5.0,b+8.2],['b3',b+8.2,b+15.75],['b4',b+15.75,DUR]];
-const HT = {1:{h1a:0,h1b:V+2.0},2:{h2a:0,h2b:V+1.5,h2c:V+4.35},3:{h3a:0,h3b:V+2.4},4:{h4a:0,h4b:V+1.0,h4c:V+1.84},5:{h5a:0,h5c:V+3.5,h5b:V+5.4}}[G];
-const T = Object.assign({}, HT, {p1:b+0.2,p2:b+1.7,p3:b+2.6,w1:b+5.3,w2:b+5.9,w3:b+7.0,o0:b+8.3,o1:b+10.9,o2:b+12.85,btn:b+16.0,tap:b+16.9,c1:b+17.4});
+let b = V + HL + 0.25;         // início do corpo
+let DUR = +(b + 18.913 + 1.2).toFixed(2);
+let CENAS = [['h'+G,0,b],['b1',b,b+5.0],['b2',b+5.0,b+8.2],['b3',b+8.2,b+15.75],['b4',b+15.75,DUR]];
+const HT = {1:{h1a:0,h1b:V+2.0},2:{h2a:0,h2b:V+1.5,h2c:V+4.35},3:{h3a:0,h3b:V+2.4},4:{h4a:0,h4b:V+1.0,h4c:V+1.84},5:{h5a:0,h5c:V+3.5,h5b:V+5.4},6:{h6a:0,h6b:V+2.1,h6c:V+4.85},7:{}}[G];
+let T = Object.assign({}, HT, {p1:b+0.2,p2:b+1.7,p3:b+2.6,w1:b+5.3,w2:b+5.9,w3:b+7.0,o0:b+8.3,o1:b+10.9,o2:b+12.85,btn:b+16.0,tap:b+16.9,c1:b+17.4});
+if (G===7) {   // G7: voz única (g7-full.mp3), jornada completa
+  b = 4.6; DUR = 29.75;
+  CENAS = [['h7',0,4.6],['b1',4.6,9.2],['b2',9.2,11.95],['b5',11.95,13.95],['b6',13.95,16.75],['b3',16.75,26.25],['b4',26.25,DUR]];
+  T = {h7t:0,h7a:0.3,h7b:2.2,p1:4.8,p2:5.7,p3:6.6,w1:9.3,w2:9.9,w3:10.9,l1:12.1,l2:12.9,r1:14.1,r2:15.4,o0:16.9,eco:18.0,o1:21.5,o2:23.4,btn:26.4,tap:27.3,c1:27.7};
+}
 const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
 function ap(id,t){const e=document.getElementById(id);if(!e||T[id]===undefined)return;const k=ease((t-T[id])/0.35);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*30}px)`}
 window.DUR = DUR;

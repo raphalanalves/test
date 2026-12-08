@@ -54,3 +54,29 @@ reservado) · oferta "Até 15/12 · 1º mês R$ 89,90 · depois, R$ 259 por mês
 - Por quê: os posts do Muse no Brasil foram os mais engajados da semana (@portalg1 "quem não te segue de volta": 52 mil curtidas; @rony: 63 mil curtidas e 21 mil comentários).
 - Arquivo: `anuncio-g5.mp4` (28 s, -14,6 LUFS) e `capa-g5.jpg`. Mesmo corpo, oferta e texto do anúncio.
 - Risco: o anúncio cita "Muse", produto da Meta. A Meta pode reprovar por uso de marca dela. Por isso o G5 entra como 5º anúncio, sem tirar G1–G4: se for reprovado, a campanha segue. Não dizer parceria nem integração com o Muse.
+
+## Ajuste 08/12 · tema Muse (pedido do Rapha) — estrutura final proposta
+Base: pesquisa `conteudo/pesquisa/2026-12-08-*` (Muse só ajuda o dono e envia após aprovação; checa 1–2x/dia; não atende WhatsApp do salão; sem lembretes/reativação; concorrentes não alcançam dono de salão; prova real e hora exata funcionam).
+
+| Anúncio | Gancho | Papel |
+|---|---|---|
+| **G7** jornada (29,8 s) | "O Muse cria o seu post. A Malvora conversa com a sua cliente." → comentário, direct, WhatsApp, horário, lembrete, reativação | diferencial completo |
+| **G6** (28,7 s) | "Já usa o Muse no seu salão? Ótimo: deixa ele criar os posts. Pra responder a sua cliente na hora, tem a Malvora." | complemento ("como otimizar o Muse") |
+| **G5** (28 s) | "O Muse já te mostra quem não te segue de volta. Mas quem responde a cliente que comentou 'quanto custa?'" | carona no viral |
+| **G2** | "A cliente comentou 'quanto custa?' às dez da noite. Quem respondeu?" | hora exata (padrão que mais funciona no nicho) |
+| **G4** | "Você posta pra engajar, mas não responde o direct nem os comentários?" | ideia do Rapha |
+Saem G1 e G3 (ganchos genéricos; o Muse apontou gancho vago como o que mais derruba). 5 anúncios, 1 conjunto, R$ 27/dia, SP + Grande SP, Advantage+. Em 11/12: pausar o de CTR < 0,8%.
+
+### Texto principal (anúncios com Muse: G5, G6, G7)
+"Já usa o Muse pra criar seus posts? Ótimo. Quando a cliente comentar ou chamar no direct, a Malvora Social responde na hora, do jeito que vocês escrevem, e leva pro WhatsApp, sem você precisar aprovar cada resposta. Até 15/12: 1º mês por R$ 89,90 (depois, R$ 259 por mês; mensalidade recorrente no cartão). Toque em Enviar mensagem. Muse é marca da Meta; a Malvora não é afiliada à Meta."
+Título: "O Muse cria. A Malvora atende." · Descrição: "1º mês por R$ 89,90 até 15/12".
+### Texto principal (G2, G4): mantém o original.
+
+### Regras
+- Nunca dizer parceria/integração com o Muse; nunca falar mal; afirmações só as que o próprio Muse confirmou (08/12).
+- Aviso "Muse é marca da Meta. A Malvora não é afiliada à Meta." no vídeo (G5, G6, G7) e no texto.
+- Risco: a Meta pode reprovar G5/G6/G7 por uso de marca dela; G2 e G4 seguram a campanha.
+- G7 mostra lembrete e reativação (IA do WhatsApp, módulo à parte). A tela da oferta diz: "Malvora Social = Instagram. Agenda, lembretes e reativação ficam na IA do WhatsApp da Malvora, módulo à parte com teste grátis." Confirmar com o Rapha antes de subir.
+
+### Mensagem pré-preenchida no WhatsApp (G5–G7)
+"Oi! Tenho salão ou estética, uso (ou quero usar) o Muse e quero saber da Malvora Social."

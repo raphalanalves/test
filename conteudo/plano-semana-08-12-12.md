@@ -57,3 +57,12 @@ Estrutura curiosidade → princípio → ponte → teste grátis (`gancho-curios
 por semana quando a produção acompanhar, porque cada Reel alcança gente nova. Promoção no máximo 1 a 2 por semana.
 
 Pendentes de antes: post de bastidores de 05/12 (fotos) e destaque Bastidores.
+
+## Proposta 08/12 · surfar o tema Muse no orgânico (aguarda "aprovado")
+| Dia | Hora | Formato | Tema | CTA |
+|---|---|---|---|---|
+| Qua 09/12 | 9h | Stories (2) | Enquete "Você já testou o Muse?" + resultado | link do carrossel |
+| Qua 09/12 | 20h | **Carrossel (7) · novo** | **"Guia do Muse para salão: 5 pedidos que funcionam (e o que ele não faz)"**: capa · 1 analise seus posts · 2 ideias da semana · 3 legenda no seu jeito · 4 roteiro de Reel · 5 melhores horários · "o que ele não faz: responder sozinho a cliente, WhatsApp, agenda, lembrete" → "isso é a Malvora" | **Comente MUSE** (regra por palavra-chave manda o guia no direct) |
+| Qui 10/12 | 12h | Reel Muse (já agendado) | — | — |
+| Seg 14/12 | 12h | **Reel = G7** (jornada Muse + Malvora) | véspera do fim da oferta | Enviar mensagem / link na bio |
+Horários: o Muse apontou 20h–23h e 11h–14h como melhores. Comentar (Rapha, manualmente) em posts virais do Muse (ex.: g1) com comentário útil, sem link, ex.: "Ótimo pra criar post. Pra responder a cliente na hora, aí é outra ferramenta 😉".

@@ -1,6 +1,6 @@
 # Procedimento · cobrança da oferta de dezembro (1º mês R$ 89,90, depois R$ 259)
 
-Vale para a venda da Malvora Social conduzida pelo time até 31/12/2026, enquanto o portal não tem "1º mês por valor
+Vale para a venda da Malvora Social conduzida pelo time até 15/12/2026 (prazo encurtado pelo Rapha em 08/12; antes era 31/12), enquanto o portal não tem "1º mês por valor
 fixo" para venda com valor negociado.
 
 ## Por que assim
@@ -28,5 +28,5 @@ fixo" para venda com valor negociado.
 - A 2ª mensalidade em diante sai em R$ 259, sem ação de ninguém.
 
 ## Quando acabar
-- Depois de 31/12/2026, não ajustar mais a 1ª cobrança.
+- Depois de 15/12/2026, não ajustar mais a 1ª cobrança, salvo quem comprovar que viu a oferta antiga "até 31/12" (honrar).
 - Se a branch "1º mês por valor fixo" subir, rever este procedimento (ela também não cobre venda com valor negociado).

@@ -49,3 +49,14 @@ Status (30/11): oferta definida: **1º mês R$ 89,90, depois R$ 259/mês, até 3
 - Lições: formulário atrai curioso de madrugada; o criativo não segura atenção; para a próxima rodada, anúncio feito a
   partir de post orgânico com mais salvamentos/compartilhamentos e objetivo de mensagens (direct ou WhatsApp da Malu),
   com o nicho dito nos 3 primeiros segundos. Idade: amostra pequena demais para concluir.
+
+## Configuração real lida pelo T1 (07/12/2026, só leitura)
+- Lance: "Meta de custo por resultado" (com limite de custo; valor não visível no painel). Orçamento Advantage+ de
+  campanha R$ 30/dia. Objetivo Leads com formulário, "Maximizar o número de leads".
+- Um conjunto só (A). Público: SP cidade +40 km e estado de SP, 25–54 (sugestão), Advantage+ de público desligado,
+  interesses **Cosmetologia, Salões de beleza, Sobrancelha, Extensão de cílios** (perfil de consumidora, não de dona).
+  O filtro "administradores de página comercial" do nome **não estava aplicado**. Sem exclusões. Público estimado
+  251–295 mil.
+- Diagnóstico: entrega travada pelo limite de custo (custo real ~R$ 24/lead) + criativo com engajamento entre os 10%
+  piores + público de clientes de salão. Próxima campanha: mensagens com filtro, sem limite de custo, público amplo com
+  o criativo chamando "dona de salão", 3 ganchos em teste.

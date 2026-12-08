@@ -72,6 +72,12 @@ body.story #dagua{top:250px}
  <div class="bb" style="font-size:104px" id="h4c">Mas não responde<br>o direct nem<br><span class="g">os comentários?</span></div>
 </section>
 
+<section class="cena" id="h5"><div class="lab">Exemplo ilustrativo</div>
+ <div class="bb" style="font-size:112px" id="h5a">O Muse já te mostra<br><span class="g">quem não te segue<br>de volta</span></div>
+ <div class="bb" style="font-size:120px" id="h5c">Mas quem<br><span class="g">responde a cliente?</span></div>
+ <div class="post" id="h5b"><div><span class="av c"></span><b>cliente</b> Quanto custa? 👀</div><div class="tempo">sem resposta há 2 dias</div></div>
+</section>
+
 <section class="cena" id="b1"><div class="lab">Exemplo ilustrativo</div>
  <div class="bb" style="font-size:118px">Responde<br><span class="g">na hora</span></div>
  <div class="timer" id="tm">00:00</div>
@@ -106,12 +112,12 @@ body.story #dagua{top:250px}
 <img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
 <script>
 const G = +(new URLSearchParams(location.search).get('g')||1);
-const HL = {1:4.911,2:5.407,3:3.788,4:4.833}[G];
+const HL = {1:4.911,2:5.407,3:3.788,4:4.833,5:7.314}[G];
 const V = 0.3;                 // atraso da voz
 const b = V + HL + 0.25;       // início do corpo
 const DUR = +(b + 18.913 + 1.2).toFixed(2);
 const CENAS = [['h'+G,0,b],['b1',b,b+5.0],['b2',b+5.0,b+8.2],['b3',b+8.2,b+15.75],['b4',b+15.75,DUR]];
-const HT = {1:{h1a:0,h1b:V+2.0},2:{h2a:0,h2b:V+1.5,h2c:V+4.35},3:{h3a:0,h3b:V+2.4},4:{h4a:0,h4b:V+1.0,h4c:V+1.84}}[G];
+const HT = {1:{h1a:0,h1b:V+2.0},2:{h2a:0,h2b:V+1.5,h2c:V+4.35},3:{h3a:0,h3b:V+2.4},4:{h4a:0,h4b:V+1.0,h4c:V+1.84},5:{h5a:0,h5c:V+3.5,h5b:V+5.4}}[G];
 const T = Object.assign({}, HT, {p1:b+0.2,p2:b+1.7,p3:b+2.6,w1:b+5.3,w2:b+5.9,w3:b+7.0,o0:b+8.3,o1:b+10.9,o2:b+12.85,btn:b+16.0,tap:b+16.9,c1:b+17.4});
 const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
 function ap(id,t){const e=document.getElementById(id);if(!e||T[id]===undefined)return;const k=ease((t-T[id])/0.35);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*30}px)`}

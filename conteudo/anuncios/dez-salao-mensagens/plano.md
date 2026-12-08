@@ -12,7 +12,7 @@ para quem contratar **até 15/12/2026** (antes era 31/12). Base: diagnóstico da
 | Orçamento | R$ 27/dia na campanha, 09/12 a 15/12 23:59 (~R$ 190; saldo pré-pago R$ 195,98). Não mexer nos 3 primeiros dias |
 | Conjunto | 1 conjunto amplo: SP cidade + Grande SP, 25–55 anos, Advantage+ de público **ligado** sem interesses (quem filtra é o vídeo). Excluir: seguidores atuais não, só clientes atuais se houver lista |
 | Posicionamentos | Advantage+ (automáticos) |
-| Anúncios | 4, mesmo corpo, gancho diferente: **G1** "Tem salão ou estética? Quem responde o seu Instagram enquanto você atende?" · **G2** "A cliente comentou 'quanto custa?' às dez da noite. Quem respondeu?" · **G3** "Salão que demora a responder no Instagram perde cliente." · **G4** (ideia do Rapha) "Você posta pra engajar, mas não responde o direct nem os comentários?" |
+| Anúncios | 4, mesmo corpo, gancho diferente: **G1** "Tem salão ou estética? Quem responde o seu Instagram enquanto você atende?" · **G2** "A cliente comentou 'quanto custa?' às dez da noite. Quem respondeu?" · **G3** "Salão que demora a responder no Instagram perde cliente." · **G4** (ideia do Rapha) "Você posta pra engajar, mas não responde o direct nem os comentários?" · **G5** (08/12, carona no viral do Muse) "O Muse já te mostra quem não te segue de volta. Mas quem responde a cliente que comentou 'quanto custa?'" |
 | Mensagem pronta (WhatsApp) | "Oi! Tenho salão ou estética e quero saber da Malvora Social." |
 | Quem atende | Malu (empresa Malvora): confirma o tipo de negócio e se tem equipe, explica, e passa para o time fechar |
 
@@ -39,7 +39,7 @@ para quem contratar **até 15/12/2026** (antes era 31/12). Base: diagnóstico da
 - Sem promessa de resultado, sem atributo pessoal.
 
 ## Arquivos
-`anuncio-g1.mp4` a `anuncio-g4.mp4` (1080×1920, ~25 s, voz Carla, -14 LUFS) e capas. Fonte em `_fonte/`
+`anuncio-g1.mp4` a `anuncio-g5.mp4` (1080×1920, ~25 s, voz Carla, -14 LUFS) e capas. Fonte em `_fonte/`
 (`anuncio.html?g=N`, `render.js N`).
 
 ## Narração (Carla, eleven_v4, sem acelerar)
@@ -49,3 +49,8 @@ Depois, duzentos e cinquenta e nove por mês. Toque em enviar mensagem e fale co
 Cenas: gancho · "Responde na hora" (comentário respondido em 38 s + direct) · "E leva a cliente pro WhatsApp" (horário
 reservado) · oferta "Até 15/12 · 1º mês R$ 89,90 · depois, R$ 259 por mês" + condições · "Fale com a gente" com o botão
 "Enviar mensagem". Cores da Malvora Social (laranja e roxo), marca d'água, -14 LUFS.
+
+## G5 · gancho do Muse (08/12)
+- Por quê: os posts do Muse no Brasil foram os mais engajados da semana (@portalg1 "quem não te segue de volta": 52 mil curtidas; @rony: 63 mil curtidas e 21 mil comentários).
+- Arquivo: `anuncio-g5.mp4` (28 s, -14,6 LUFS) e `capa-g5.jpg`. Mesmo corpo, oferta e texto do anúncio.
+- Risco: o anúncio cita "Muse", produto da Meta. A Meta pode reprovar por uso de marca dela. Por isso o G5 entra como 5º anúncio, sem tirar G1–G4: se for reprovado, a campanha segue. Não dizer parceria nem integração com o Muse.

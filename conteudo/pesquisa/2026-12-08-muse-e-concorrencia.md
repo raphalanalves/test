@@ -23,3 +23,16 @@
 | Portal (agenda, profissionais, catálogo, time humano) | não | não |
 
 Fontes: about.fb.com/br (03/12), TechCrunch 24/11 e 03/06, MacRumors 24/11, Inman 30/10, Exame, chatguru, mixvale.
+
+## Entrevista com o próprio Muse (T1, 08/12, conta do Rapha, plano grátis)
+- Trabalha para o DONO, nunca para a cliente: rascunha e envia só depois da aprovação de cada texto (ou em lote). Sem modo automático, sem painel de automação, sem palavra-chave automática.
+- Comentários: lê, classifica, rascunha, responde após aprovação, oculta. Não vigia em tempo real (checa 1–2x por dia). Não curte nem fixa.
+- Direct: ler/buscar/enviar só após conectar as mensagens do Instagram, e com aprovação. Muse dentro do Direct: não disponível no Brasil.
+- WhatsApp Business do salão: não atende. Só conversa com o dono.
+- Agenda: Google Agenda (se conectado), sem Trinks/Avec; não escolhe profissional/serviço sozinho.
+- Lembretes e reativação: não envia à cliente; escreve para o dono enviar (precisa da lista).
+- Cobrança/sinal: não gera Pix/boleto/link; Stripe só se conectado e com aprovação.
+- Equipe: conta pessoal, sem perfis de equipe.
+- Humano: passa só para o dono, sem transferência ao vivo.
+- Preço (segundo o Muse): grátis com limite semanal; Power R$ 109/mês; Maximum R$ 539/mês; sem plano empresarial.
+- Cuidado: o Muse já tem "público ideal Malvora" na memória; quando ele diz que atendimento automático é "o papel da Malvora", pode ser viés dessa memória.

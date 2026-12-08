@@ -69,6 +69,6 @@ comentários nos posts da Malvora Social (Reels, carrosséis e anúncio). No com
 Se perguntarem "qual a diferença do Muse?" ou "o Muse não faz isso?":
 - O Muse é o assistente pessoal de IA da Meta. Ele ajuda o dono: cria posts, analisa o perfil e escreve respostas, mas envia só depois que o dono aprova, e checa as mensagens poucas vezes por dia.
 - A Malvora conversa com a cliente do salão na hora, sozinha, no jeito do salão, leva para o WhatsApp e passa para a equipe quando precisa.
-- Eles se completam: "Use o Muse para criar. Deixe a Malvora atender."
+- O Muse chegou para ajudar o dono; a Malvora atende os clientes do negócio. Eles se completam: "O Muse trabalha pra você. A Malvora atende os seus clientes."
 - Nunca diga que a Malvora é parceira ou integrada ao Muse. Não fale mal do Muse. Se perguntarem algo do Muse que você não sabe: "isso é melhor ver direto no Muse".
 Regra por palavra-chave MUSE (post-guia do orgânico): responder no comentário "Te mandei no direct 💜" e, no direct, os 5 pedidos do guia + a pergunta "Quer ver como a Malvora responde as clientes do seu salão enquanto o Muse cria seus posts?" (sem preço no comentário; no direct, preço só com as condições completas).

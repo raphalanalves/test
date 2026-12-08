@@ -68,8 +68,8 @@ Base: pesquisa `conteudo/pesquisa/2026-12-08-*` (Muse só ajuda o dono e envia a
 Saem G1 e G3 (ganchos genéricos; o Muse apontou gancho vago como o que mais derruba). 5 anúncios, 1 conjunto, R$ 27/dia, SP + Grande SP, Advantage+. Em 11/12: pausar o de CTR < 0,8%.
 
 ### Texto principal (anúncios com Muse: G5, G6, G7)
-"Já usa o Muse pra criar seus posts? Ótimo. Quando a cliente comentar ou chamar no direct, a Malvora Social responde na hora, do jeito que vocês escrevem, e leva pro WhatsApp, sem você precisar aprovar cada resposta. Até 15/12: 1º mês por R$ 89,90 (depois, R$ 259 por mês; mensalidade recorrente no cartão). Toque em Enviar mensagem. Muse é marca da Meta; a Malvora não é afiliada à Meta."
-Título: "O Muse cria. A Malvora atende." · Descrição: "1º mês por R$ 89,90 até 15/12".
+"O Muse chegou pra ajudar você, o dono. Pros seus clientes, tem a Malvora. Já usa o Muse pra criar seus posts? Ótimo. Quando a cliente comentar ou chamar no direct, a Malvora Social responde na hora, do jeito que vocês escrevem, e leva pro WhatsApp, sem você precisar aprovar cada resposta. Até 15/12: 1º mês por R$ 89,90 (depois, R$ 259 por mês; mensalidade recorrente no cartão). Toque em Enviar mensagem. Muse é marca da Meta; a Malvora não é afiliada à Meta."
+Título: "O Muse trabalha pra você. A Malvora atende seus clientes." · Descrição: "1º mês por R$ 89,90 até 15/12".
 ### Texto principal (G2, G4): mantém o original.
 
 ### Regras

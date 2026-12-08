@@ -1,15 +1,15 @@
 # Reel Ter 08/12 9h · "Muse cria, Malvora atende" (todos os segmentos) · aguarda "aprovado"
 
-Arquivo: `reel-muse-malvora.mp4` (34,6 s, voz Carla, -14,5 LUFS). Capa sugerida: `capa.jpg`.
+Arquivo: `reel-muse-malvora.mp4` (38,8 s, voz Carla, -14,6 LUFS · v2: "o Muse é do dono, a Malvora é do cliente"). Capa sugerida: `capa.jpg`.
 
 ## Legenda
-Todo mundo tá testando o Muse, a nova IA da Meta. E ele é ótimo pra criar post e analisar o seu perfil. ✨
+Todo mundo tá testando o Muse, a nova IA da Meta. E ele é ótimo pra quem é dono: cria post, analisa o perfil, escreve respostas. ✨
 
-Mas, segundo o próprio Muse, ele escreve a resposta e espera você aprovar cada uma. Enquanto isso, o cliente que comentou "quanto custa?" fica esperando.
+Mas ele chegou pra ajudar você, não o seu cliente. Segundo o próprio Muse, ele escreve a resposta e espera você aprovar cada uma. Enquanto isso, o cliente que comentou "quanto custa?" fica esperando.
 
-A Malvora responde na hora, sozinha, do jeito da sua empresa. Leva pro WhatsApp, agenda, lembra na véspera e chama de volta quem sumiu.
+Pro seu cliente, tem a Malvora. Ela responde na hora, sozinha, do jeito da sua empresa. Leva pro WhatsApp, agenda, lembra na véspera e chama de volta quem sumiu.
 
-Use o Muse pra criar. Deixe a Malvora atender. 💜
+O Muse trabalha pra você. A Malvora atende os seus clientes. 💜
 
 👇 E você, já testou o Muse? Conta aqui o que achou.
 📲 Manda pra quem ainda responde cliente na mão.

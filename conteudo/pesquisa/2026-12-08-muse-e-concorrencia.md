@@ -36,3 +36,7 @@ Fontes: about.fb.com/br (03/12), TechCrunch 24/11 e 03/06, MacRumors 24/11, Inma
 - Humano: passa só para o dono, sem transferência ao vivo.
 - Preço (segundo o Muse): grátis com limite semanal; Power R$ 109/mês; Maximum R$ 539/mês; sem plano empresarial.
 - Cuidado: o Muse já tem "público ideal Malvora" na memória; quando ele diz que atendimento automático é "o papel da Malvora", pode ser viés dessa memória.
+
+## Conclusão (08/12, aprovada pelo Rapha como posicionamento)
+O Muse chegou para o DONO da empresa, não para os clientes da empresa: agente pessoal (18+), conta individual, envia só com aprovação, sem WhatsApp do negócio, sem equipe, sem transferência ao vivo.
+Posicionamento: **"O Muse trabalha pra você. A Malvora atende os seus clientes."**

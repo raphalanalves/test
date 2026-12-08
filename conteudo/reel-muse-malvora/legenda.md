@@ -1,4 +1,4 @@
-# Reel Ter 08/12 9h · "Muse cria, Malvora atende" (todos os segmentos) · aguarda "aprovado"
+# Reel Ter 08/12 9h · "Muse cria, Malvora atende" (todos os segmentos) · aprovado pelo Rapha em 08/12 (Reel, mover carrossel p/ 20h, bloco Muse na IA do Instagram)
 
 Arquivo: `reel-muse-malvora.mp4` (38,8 s, voz Carla, -14,6 LUFS · v2: "o Muse é do dono, a Malvora é do cliente"). Capa sugerida: `capa.jpg`.
 

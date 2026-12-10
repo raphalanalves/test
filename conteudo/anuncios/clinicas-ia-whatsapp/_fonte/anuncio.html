@@ -1,13 +1,13 @@
 <!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
 <style>
-html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0E16;font-family:Inter}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B0B13;font-family:Inter}
 .cena{position:absolute;inset:0;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:46px;padding:240px 140px 400px}
 body.story .cena{padding:270px 110px 420px}
 .bb{font-family:'Bebas Neue';text-transform:uppercase;line-height:.95;text-align:center;color:#fff}
-.g{background:linear-gradient(90deg,#FB923C,#A78BFA);-webkit-background-clip:text;background-clip:text;color:transparent}
-.selo{background:linear-gradient(90deg,#C2410C,#6D28D9);color:#fff;border-radius:60px;padding:16px 36px;font:700 34px Inter;letter-spacing:1px}
-.glow1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.16),transparent 62%);right:-520px;top:-420px}
+.g{background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.selo{background:linear-gradient(90deg,#00806A,#5B4BD6);color:#fff;border-radius:60px;padding:16px 36px;font:700 34px Inter;letter-spacing:1px}
+.glow1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,170,.13),transparent 62%);right:-520px;top:-420px}
 .glow2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.16),transparent 62%);left:-500px;bottom:-380px}
 .tagmuse{font:700 46px Inter;color:#fff;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);border-radius:60px;padding:22px 40px}
 .aviso-muse{position:absolute;bottom:300px;left:0;right:0;text-align:center;font:500 26px Inter;color:#9a9db0}
@@ -15,10 +15,10 @@ body.story .cena{padding:270px 110px 420px}
 body.story .lab{top:290px;left:110px}
 .post{width:800px;background:#fff;color:#111;border-radius:36px;padding:30px 34px;display:flex;flex-direction:column;gap:22px;font:400 36px/1.35 Inter;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .post b{font-weight:700}.post .r{margin-left:64px}.post .meta{font:500 26px Inter;color:#8e8e8e}
-.av{display:inline-block;width:44px;height:44px;border-radius:50%;vertical-align:middle;margin-right:14px;background:linear-gradient(135deg,#FB923C,#A78BFA)}
+.av{display:inline-block;width:44px;height:44px;border-radius:50%;vertical-align:middle;margin-right:14px;background:linear-gradient(135deg,#00D4AA,#7B68EE)}
 .av.c{background:#d9d9de}
 .tempo{font:600 30px Inter;color:#E5484D}
-.timer{font-family:'Bebas Neue';font-size:190px;line-height:.9;color:#FB923C}
+.timer{font-family:'Bebas Neue';font-size:190px;line-height:.9;color:#00D4AA}
 .dmbox{width:800px;background:#fff;border-radius:40px;padding:30px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .dmbox .top{font:700 30px Inter;color:#111;border-bottom:1px solid #eee;padding-bottom:14px}
 .bi{align-self:flex-start;background:#efefef;color:#111;border-radius:30px;padding:20px 26px;font:500 34px/1.35 Inter;max-width:82%}
@@ -32,7 +32,7 @@ body.story .lab{top:290px;left:110px}
 .ok b{width:52px;height:52px;border-radius:50%;background:#00D4AA;color:#0E0E16;display:grid;place-items:center;font-size:30px;flex:none}
 .cards{width:800px;display:flex;flex-direction:column;gap:24px}
 .card{background:#1A1B27;border:2px solid #2E2F40;border-radius:30px;padding:28px 32px;display:flex;gap:24px;align-items:center;color:#F2F3F7;font:600 40px/1.25 Inter}
-.card i{font-style:normal;flex:none;width:84px;height:84px;border-radius:24px;background:linear-gradient(135deg,#C2410C,#6D28D9);display:grid;place-items:center;font-size:44px}
+.card i{font-style:normal;flex:none;width:84px;height:84px;border-radius:24px;background:linear-gradient(135deg,#00806A,#5B4BD6);display:grid;place-items:center;font-size:44px}
 .card small{display:block;font:400 28px/1.35 Inter;color:#A9ADB3;margin-top:6px}
 .preco{font-family:'Bebas Neue';font-size:250px;white-space:nowrap;line-height:.85;text-align:center}
 .depois{font:600 44px Inter;color:#E9EAEE;text-align:center}
@@ -55,6 +55,12 @@ body.story #dagua{top:250px}
 .btns{display:flex;gap:14px;align-self:flex-start}
 .btns span{background:#202C33;border:2px solid #2A3942;color:#53BDEB;border-radius:18px;padding:12px 26px;font:600 30px Inter}
 .hora{font:500 24px Inter;color:#8696A0;margin-left:14px}
+.seta{position:absolute;left:0;right:0;top:1330px;display:flex;flex-direction:column;align-items:center;gap:6px;opacity:0}
+.seta p{margin:0;font:700 42px Inter;color:#F2F3F7}
+.seta svg{width:170px;height:170px;filter:drop-shadow(0 0 24px rgba(0,212,170,.6))}
+.alvo{position:absolute;left:-10%;right:-10%;bottom:-260px;height:520px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,212,170,.45),rgba(123,104,238,.16) 45%,transparent 70%);opacity:0}
+.campo{position:absolute;left:140px;right:140px;top:1590px;height:120px;border:3px dashed rgba(0,212,170,.7);border-radius:24px;opacity:0}
+.ass2{font:600 30px Inter;color:#A9ADB3;letter-spacing:4px}
 .teste{font-family:'Bebas Neue';font-size:180px;line-height:1.05;padding-top:10px;text-align:center;white-space:nowrap}
 .conta .tot.g{color:transparent}
 </style></head><body>
@@ -144,13 +150,16 @@ body.story #dagua{top:250px}
 </section>
 
 <!-- tela final (A, B, C) -->
-<section class="cena" id="fim">
+<section class="cena" id="fim" style="padding-bottom:640px">
  <div class="bb" style="font-size:96px" id="f0">Chama no WhatsApp</div>
  <div class="teste g" id="f1">e testa grátis</div>
  <div class="depois" id="f2" style="font-size:40px">Depois, a partir de R$ 249,90 por mês</div>
  <div class="cond" id="f3">Depois do teste, mensalidade recorrente no cartão. Cancela sem multa. Condições do teste na conversa.</div>
- <div class="botaoig" id="btn">Enviar mensagem <span>➜</span></div>
- <div class="ass">@MALVORA_HUB</div>
+ <div class="ass2" id="f4">@MALVORA_HUB</div>
+ <div class="alvo" id="alvo"></div>
+ <div class="campo" id="campo"></div>
+ <div class="seta" id="seta"><p>Toque no botão aqui embaixo</p>
+  <svg viewBox="0 0 24 24" fill="none" stroke="#00D4AA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5 12l7 7 7-7"/></svg></div>
 </section>
 
 <img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
@@ -158,11 +167,11 @@ body.story #dagua{top:250px}
 const AD = (new URLSearchParams(location.search).get('ad')||'a').toLowerCase();
 const CFG = {
  a:{DUR:28, CENAS:[['a1',0,5.7],['a2',5.7,11.1],['lb',11.1,13.9],['rv',13.9,15.65],['a5',15.65,20.3],['fim',20.3,28]],
-    T:{a1s:-0.4,a1a:-0.4,a1b:1.0,a1c:3.85,a2a:6.9,a2b:8.9,l1:11.2,l2:13.1,r1:13.95,r2:14.85,a5a:15.7,a5b:17.4,a5c:18.3,f0:20.35,f1:20.55,f2:21.9,f3:22.6,btn:23.4,tap:24.5}},
+    T:{a1s:-0.4,a1a:-0.4,a1b:1.0,a1c:3.85,a2a:6.9,a2b:8.9,l1:11.2,l2:13.1,r1:13.95,r2:14.85,a5a:15.7,a5b:17.4,a5c:18.3,f0:20.35,f1:20.55,f2:21.9,f3:22.6,f4:23.0,seta:23.4}},
  b:{DUR:25, CENAS:[['k1',0,4.25],['k2',4.25,10.2],['k3',10.2,16.35],['fim',16.35,25]],
-    T:{k1s:-0.4,k1a:-0.4,k1b:1.65,k1c:2.9,k2a:4.4,k2b:5.3,k2c:6.0,k2d:7.75,k2e:8.6,m1:10.3,m2:11.1,m3:13.9,m4:14.6,m5:15.4,f0:16.4,f1:17.55,f2:18.8,f3:19.5,btn:20.3,tap:21.4}},
+    T:{k1s:-0.4,k1a:-0.4,k1b:1.65,k1c:2.9,k2a:4.4,k2b:5.3,k2c:6.0,k2d:7.75,k2e:8.6,m1:10.3,m2:11.1,m3:13.9,m4:14.6,m5:15.4,f0:16.4,f1:17.55,f2:18.8,f3:19.5,f4:19.9,seta:20.3}},
  c:{DUR:23, CENAS:[['c1',0,2.75],['c2',2.75,8.9],['rv',8.9,11.7],['c4',11.7,14.4],['fim',14.4,23]],
-    T:{c1s:-0.4,c1a:-0.4,n1:3.1,n2:6.6,n3:7.45,n4:7.95,r1:9.2,r2:10.6,q1:12.0,q2:12.6,q3:13.2,f0:14.45,f1:15.6,f2:16.9,f3:17.6,btn:18.4,tap:19.5}}
+    T:{c1s:-0.4,c1a:-0.4,n1:3.1,n2:6.6,n3:7.45,n4:7.95,r1:9.2,r2:10.6,q1:12.0,q2:12.6,q3:13.2,f0:14.45,f1:15.6,f2:16.9,f3:17.6,f4:18.0,seta:18.4}}
 }[AD];
 const T=CFG.T, CENAS=CFG.CENAS;
 const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
@@ -171,8 +180,9 @@ window.DUR = CFG.DUR;
 window.render=function(t){
  document.querySelectorAll('.cena').forEach(s=>s.style.opacity=0);
  CENAS.forEach(([id,a,e],i)=>{let o=i===0?1:ease((t-a)/0.25);if(i<CENAS.length-1)o=Math.min(o,1-ease((t-(e-0.25))/0.25));document.getElementById(id).style.opacity=o});
- Object.keys(T).forEach(id=>{if(id!=='tap')ap(id,t)});
- {const k=t-T.tap;const sc=(k>0&&k<0.3)?1-0.06*Math.sin(k/0.3*Math.PI):1;const el=document.getElementById('btn');if(t>=T.btn+0.35)el.style.transform=`scale(${sc})`;}
+ Object.keys(T).forEach(id=>{if(id!=='seta')ap(id,t)});
+ {const k=ease((t-T.seta)/0.4),sa=document.getElementById('seta');sa.style.opacity=k;sa.style.transform=`translateY(${(1-k)*-30+Math.max(0,Math.sin((t-T.seta)*2*Math.PI*0.9))*22*k}px)`;
+  const pu=0.75+0.25*Math.sin((t-T.seta)*2*Math.PI*0.9);document.getElementById('alvo').style.opacity=k*pu;document.getElementById('campo').style.opacity=k*pu;}
  const fim=+document.getElementById('fim').style.opacity||0;document.getElementById('dagua').style.opacity=0.45*(1-fim);
 };
 render(0);

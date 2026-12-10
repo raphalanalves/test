@@ -1,0 +1,73 @@
+# Campanha "Clínicas · IA do WhatsApp · teste grátis" (rascunho, 10/12/2026)
+
+**Decisão do Rapha (10/12):** a campanha paga deixa de vender o Malvora Social e passa a vender a **IA do WhatsApp com
+teste grátis**. O Malvora Social (R$ 89,90 até 15/12) fica só como 2º produto, oferecido na conversa. Os anúncios
+G2 a G7 de `dez-salao-mensagens/` não vão para a campanha. Base: consulta ao Muse em 10/12 (vault:
+`marketing/2026-12-10-muse-opiniao-campanha-clinicas-30-por-dia.md`).
+
+**Nada aprovado para subir.** Falta: roteiros, dados do teste grátis e a atualização da Malu (antes/depois).
+
+## Estrutura
+- 1 campanha, objetivo **Leads**, destino WhatsApp da Malu, CBO **R$ 30/dia**, sem limite de custo.
+- 1 conjunto: **onda 1 (dias 1–14)** SP, Grande SP e Campinas; **onda 2 (dias 15–30)**, se o custo por conversa
+  qualificada segurar: RJ, BH, Curitiba, Porto Alegre, Florianópolis e Brasília. 28 a 55 anos, Advantage+ com
+  sugestões (estética, beleza, gestão de salão, empreendedorismo). Instagram e Facebook (Feed, Stories, Reels).
+- 3 anúncios (A, B, C). 7 dias sem mexer; decidir com 10 a 14 dias ou R$ 60 a R$ 90 por anúncio.
+- **Meta de 30 dias (validação):** 30 a 45 conversas, 10 a 16 qualificadas, 6 a 9 testes, 1 a 2 pagantes.
+  Meta de verdade: pagantes ativos depois de 90 dias.
+
+## Anúncios (vertical 1080×1920, voz Carla, "Exemplo ilustrativo" nas cenas de conversa)
+Selo de abertura: "PARA CLÍNICAS DE ESTÉTICA E BELEZA". Só cenas de WhatsApp (nada de Instagram: é outro módulo).
+
+**A · Demonstração (principal, ~32 s)**
+| Cena | Tela | Voz |
+|---|---|---|
+| 0–3 s | WhatsApp 23:47, cliente: "Oi! Tem horário amanhã pra limpeza de pele?" | Onze e quarenta e sete da noite. Cliente pedindo horário. E você, dormindo. |
+| 3–12 s | IA: "Tenho amanhã às 14h. Reservo pra você?" → ✓ Horário reservado | A IA da Malvora responde, oferece o horário e marca, no WhatsApp da sua clínica. |
+| 12–17 s | Lembrete da véspera → "Confirmado!" (b5) | Na véspera, ela lembra e confirma. |
+| 17–22 s | Reativação (b6) | E chama de volta quem sumiu. |
+| 22–32 s | Tela final | Quer ver funcionando? Chama no WhatsApp: quem te atende é a nossa IA. E testa grátis na sua clínica. |
+
+**B · A conta da falta (~30 s)**
+| Cena | Tela | Voz |
+|---|---|---|
+| 0–3 s | "1 falta por semana" / "faz a conta comigo" | Uma falta por semana parece pouco. Faz a conta comigo. |
+| 3–11 s | Exemplo: R$ 220 × 1 por semana × 52 = **R$ 11.440 por ano** | Num procedimento de duzentos e vinte reais, são mais de onze mil reais por ano. |
+| 11–20 s | Lembrete com Confirmar / Remarcar → Remarcado | A IA da Malvora lembra na véspera, confirma e, se a cliente não puder, já remarca. |
+| 20–30 s | Tela final | Chama no WhatsApp e testa grátis. |
+
+**C · Conversa de verdade (~30 s)**
+| Cena | Tela | Voz |
+|---|---|---|
+| 0–3 s | "Mandar lembrete é o básico." | Mandar lembrete é o básico. |
+| 3–12 s | Cliente: "Não vou conseguir amanhã 😕" → IA: "Sem problema! Quinta 15h ou sexta 10h?" → ✓ Remarcado | A IA da Malvora conversa: se a cliente não pode, ela oferece outro horário e remarca. |
+| 12–18 s | Reativação (b6) | Se a cliente sumiu, ela chama de volta. |
+| 18–24 s | "Sua IA": nome, tom, regras | Com o nome e o jeito da sua clínica. |
+| 24–30 s | Tela final | Chama no WhatsApp e testa grátis. |
+
+**Tela final (A, B, C):** "Teste grátis" · "Depois, a partir de R$ 249,90 por mês" · letra miúda: "Mensalidade
+recorrente no cartão. Cancela sem multa. [teste de __ dias; pede/não pede cartão]" · botão "Enviar mensagem" ·
+@MALVORA_HUB no fim.
+
+## Textos
+- **Texto principal:** "Cliente que pede horário e não tem resposta vai para outra clínica. A IA da Malvora atende
+  no WhatsApp 24 h: responde, agenda, lembra na véspera e chama de volta quem sumiu, com o nome e o tom da sua
+  clínica. Toque em Enviar mensagem: quem te atende é a nossa IA, e você testa grátis. Depois do teste, a partir de
+  R$ 249,90 por mês (mensalidade recorrente no cartão). Cancela sem multa."
+- **Título:** "Teste grátis a IA do WhatsApp" · **Descrição:** "Atende, agenda e lembra, 24 h".
+- **Mensagem pré-preenchida:** "Oi! Tenho clínica de estética ou beleza e quero testar a IA do WhatsApp."
+
+## Regras e cuidados
+- Sem citar concorrentes e sem dizer o que os outros não fazem (C fala do que a Malvora faz).
+- B: a conta é **exemplo** e não há promessa de zerar faltas ("lembra, confirma e remarca").
+- Preço sempre com "depois, a partir de R$ 249,90", "mensalidade recorrente no cartão" e as condições do teste.
+- A Malu precisa: apresentar-se como IA logo no início, qualificar ("é a dona ou responsável pela agenda?",
+  "quantos atendimentos por semana?"), explicar o teste e oferecer o Social como 2º produto. Mudança na config da
+  Malu só com antes/depois e o ok do Rapha.
+
+## Pendências
+- [ ] Rapha: aprovar os roteiros A, B e C.
+- [ ] Rapha: teste grátis (dias, cartão, tempo até a IA funcionar); atendimento humano (quem, horário).
+- [ ] Rapha: ok no antes/depois da Malu.
+- [ ] Produzir os 3 vídeos depois da aprovação; revisar com a skill de conformidade.
+- [ ] Ver com os donos do portal se a origem "anúncio" do contato já é guardada (medir teste e pagante por anúncio).

@@ -83,6 +83,17 @@ recorrente no cartão. Cancela sem multa. [teste de __ dias; pede/não pede cart
 - O anúncio A mostra a Malu dizendo "Eu sou a Malu, a IA da Malvora. Você já está falando comigo.": a Malu precisa
   se apresentar assim antes de a campanha subir.
 
+## v3 (10/12, aprovada pelo Rapha): só o que o plano Essencial entrega
+- Leitura do T1 no portal (10/12): o Essencial (R$ 249,90, estética e salão até 2 profissionais) tem atendimento,
+  agenda e lembrete na véspera; a remarcação pela IA está nas Regras de agendamento. **"Clientes que sumiram voltando"
+  é do Crescimento (a partir de R$ 407,90).** Por isso a reativação saiu de A e C, cortando a fala já gravada
+  (`voz-a-orig.mp3` e `voz-c-orig.mp3` guardam a original). A: 26 s; B: 25 s; C: 20 s.
+- Letra miúda final: "Teste sem cartão: 150 mensagens da IA ou 24 h, o que vier primeiro. Valor do plano Essencial,
+  até 2 profissionais. Mensalidade recorrente no cartão. Cancela sem multa." (textos do próprio portal).
+- A Malu no anúncio A fala sem 💜 (a config dela é "Emojis: Não usar").
+- **A confirmar com o Jão ou a Ny:** o lembrete do portal pede confirmação ("Confirma?")? Se não, trocar "lembra e
+  confirma" (A) e "confirma" (B).
+
 ## Pendências
 - [x] Rapha: aprovar os roteiros A, B e C (10/12).
 - [ ] Rapha: teste grátis (dias, cartão, tempo até a IA funcionar); atendimento humano (quem, horário).

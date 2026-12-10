@@ -65,9 +65,27 @@ recorrente no cartão. Cancela sem multa. [teste de __ dias; pede/não pede cart
   "quantos atendimentos por semana?"), explicar o teste e oferecer o Social como 2º produto. Mudança na config da
   Malu só com antes/depois e o ok do Rapha.
 
+## Produção (10/12, aprovada pelo Rapha)
+| Anúncio | Arquivo | Duração | Volume |
+|---|---|---|---|
+| A · Demonstração | `anuncio-a.mp4` | 28 s | -14,9 LUFS |
+| B · A conta da falta | `anuncio-b.mp4` | 25 s | -15,1 LUFS |
+| C · Conversa de verdade | `anuncio-c.mp4` | 23 s | -15,5 LUFS |
+
+- Voz Carla, Eleven v4, uma tomada cada (flow `bgxj4QPVtCCKgR3IJTyU`); trilha e sino como nos anúncios de dezembro.
+- Fonte: `_fonte/anuncio.html?ad=a|b|c`, `./mix.sh a|b|c`.
+- O 1º quadro já mostra o gancho (capa = quadro 45). Medido: nenhum texto passa de 952 px na horizontal nem de
+  1.371 px na vertical (área segura: 140 px da direita e 250 px de baixo).
+- Letra miúda **provisória**: "Condições do teste na conversa." Trocar pelos dias e pela exigência (ou não) de cartão
+  quando o Rapha informar: só a tela final é refeita, a voz não muda.
+- O anúncio A mostra a Malu dizendo "Eu sou a Malu, a IA da Malvora. Você já está falando comigo.": a Malu precisa
+  se apresentar assim antes de a campanha subir.
+
 ## Pendências
-- [ ] Rapha: aprovar os roteiros A, B e C.
+- [x] Rapha: aprovar os roteiros A, B e C (10/12).
 - [ ] Rapha: teste grátis (dias, cartão, tempo até a IA funcionar); atendimento humano (quem, horário).
 - [ ] Rapha: ok no antes/depois da Malu.
-- [ ] Produzir os 3 vídeos depois da aprovação; revisar com a skill de conformidade.
+- [x] Produzir os 3 vídeos (10/12). Conformidade: preço com "a partir de" e mensalidade recorrente, cancelamento,
+      "Exemplo ilustrativo"; **falta** a condição do teste.
+- [ ] Rapha: aprovar os vídeos.
 - [ ] Ver com os donos do portal se a origem "anúncio" do contato já é guardada (medir teste e pagante por anúncio).

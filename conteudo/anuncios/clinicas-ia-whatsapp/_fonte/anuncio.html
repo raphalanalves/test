@@ -1,0 +1,179 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0E16;font-family:Inter}
+.cena{position:absolute;inset:0;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:46px;padding:240px 140px 400px}
+body.story .cena{padding:270px 110px 420px}
+.bb{font-family:'Bebas Neue';text-transform:uppercase;line-height:.95;text-align:center;color:#fff}
+.g{background:linear-gradient(90deg,#FB923C,#A78BFA);-webkit-background-clip:text;background-clip:text;color:transparent}
+.selo{background:linear-gradient(90deg,#C2410C,#6D28D9);color:#fff;border-radius:60px;padding:16px 36px;font:700 34px Inter;letter-spacing:1px}
+.glow1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.16),transparent 62%);right:-520px;top:-420px}
+.glow2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.16),transparent 62%);left:-500px;bottom:-380px}
+.tagmuse{font:700 46px Inter;color:#fff;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);border-radius:60px;padding:22px 40px}
+.aviso-muse{position:absolute;bottom:300px;left:0;right:0;text-align:center;font:500 26px Inter;color:#9a9db0}
+.lab{position:absolute;top:258px;left:140px;font:500 26px Inter;color:#7d8090}
+body.story .lab{top:290px;left:110px}
+.post{width:800px;background:#fff;color:#111;border-radius:36px;padding:30px 34px;display:flex;flex-direction:column;gap:22px;font:400 36px/1.35 Inter;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.post b{font-weight:700}.post .r{margin-left:64px}.post .meta{font:500 26px Inter;color:#8e8e8e}
+.av{display:inline-block;width:44px;height:44px;border-radius:50%;vertical-align:middle;margin-right:14px;background:linear-gradient(135deg,#FB923C,#A78BFA)}
+.av.c{background:#d9d9de}
+.tempo{font:600 30px Inter;color:#E5484D}
+.timer{font-family:'Bebas Neue';font-size:190px;line-height:.9;color:#FB923C}
+.dmbox{width:800px;background:#fff;border-radius:40px;padding:30px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.dmbox .top{font:700 30px Inter;color:#111;border-bottom:1px solid #eee;padding-bottom:14px}
+.bi{align-self:flex-start;background:#efefef;color:#111;border-radius:30px;padding:20px 26px;font:500 34px/1.35 Inter;max-width:82%}
+.bo{align-self:flex-end;background:linear-gradient(135deg,#C2410C,#6D28D9);color:#fff;border-radius:30px;padding:20px 26px;font:500 34px/1.35 Inter;max-width:82%}
+.wa{width:800px;background:#0B141A;border-radius:40px;padding:26px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.wa .top{display:flex;gap:16px;align-items:center;font:700 30px Inter;color:#E9EDEF;border-bottom:1px solid #222D34;padding-bottom:14px}
+.wa .top i{width:52px;height:52px;border-radius:50%;background:#25D366;display:grid;place-items:center;font-style:normal;font-size:30px}
+.wi{align-self:flex-start;background:#202C33;color:#E9EDEF;border-radius:22px;padding:18px 24px;font:400 33px/1.35 Inter;max-width:84%}
+.wo{align-self:flex-end;background:#005C4B;color:#E9EDEF;border-radius:22px;padding:18px 24px;font:400 33px/1.35 Inter;max-width:84%}
+.ok{display:flex;gap:18px;align-items:center;background:#11261F;border:2px solid #1F6F57;color:#C9F5E6;border-radius:24px;padding:18px 26px;font:600 32px Inter;align-self:stretch}
+.ok b{width:52px;height:52px;border-radius:50%;background:#00D4AA;color:#0E0E16;display:grid;place-items:center;font-size:30px;flex:none}
+.cards{width:800px;display:flex;flex-direction:column;gap:24px}
+.card{background:#1A1B27;border:2px solid #2E2F40;border-radius:30px;padding:28px 32px;display:flex;gap:24px;align-items:center;color:#F2F3F7;font:600 40px/1.25 Inter}
+.card i{font-style:normal;flex:none;width:84px;height:84px;border-radius:24px;background:linear-gradient(135deg,#C2410C,#6D28D9);display:grid;place-items:center;font-size:44px}
+.card small{display:block;font:400 28px/1.35 Inter;color:#A9ADB3;margin-top:6px}
+.preco{font-family:'Bebas Neue';font-size:250px;white-space:nowrap;line-height:.85;text-align:center}
+.depois{font:600 44px Inter;color:#E9EAEE;text-align:center}
+.cond{font:400 28px/1.4 Inter;color:#A9ADB3;text-align:center;max-width:780px}
+.botaoig{width:800px;box-sizing:border-box;background:linear-gradient(90deg,#C2410C,#6D28D9);border-radius:24px;padding:30px 40px;font:700 42px Inter;color:#fff;display:flex;justify-content:space-between;align-items:center;box-shadow:0 20px 60px rgba(194,65,12,.35)}
+.envia{font:600 34px/1.4 Inter;color:#E9EAEE;text-align:center;max-width:800px}
+.ass{position:absolute;left:0;right:0;bottom:300px;text-align:center;font:600 32px Inter;color:#A9ADB3;letter-spacing:4px}
+body.story .ass{bottom:430px}
+.simb{width:200px}
+#dagua{position:absolute;top:84px;right:56px;width:84px;opacity:.45;z-index:9}
+body.story #dagua{top:250px}
+
+.hk{display:flex;flex-direction:column;align-items:center;gap:40px}
+.sm{font:400 26px/1.4 Inter;color:#A9ADB3;text-align:center}
+.cur{position:absolute;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.85);box-shadow:0 0 0 10px rgba(255,255,255,.25);opacity:0}
+.conta{width:800px;display:flex;flex-direction:column;gap:18px}
+.conta div{display:flex;justify-content:space-between;align-items:baseline;font:600 48px Inter;color:#E9EAEE;border-bottom:2px solid #2E2F40;padding-bottom:16px}
+.conta div small{font:400 32px Inter;color:#A9ADB3}
+.conta .tot{border:0;font-family:'Bebas Neue';font-size:150px;justify-content:center}
+.btns{display:flex;gap:14px;align-self:flex-start}
+.btns span{background:#202C33;border:2px solid #2A3942;color:#53BDEB;border-radius:18px;padding:12px 26px;font:600 30px Inter}
+.hora{font:500 24px Inter;color:#8696A0;margin-left:14px}
+.teste{font-family:'Bebas Neue';font-size:180px;line-height:1.05;padding-top:10px;text-align:center;white-space:nowrap}
+.conta .tot.g{color:transparent}
+</style></head><body>
+<div class="glow1"></div><div class="glow2"></div>
+
+<!-- A · demonstração -->
+<section class="cena" id="a1"><div class="lab">Exemplo ilustrativo</div>
+ <div class="selo" id="a1s">PARA CLÍNICAS DE ESTÉTICA E BELEZA</div>
+ <div class="bb g" style="font-size:230px" id="a1a">23h47</div>
+ <div class="wa" id="a1b"><div class="top"><i>✆</i>sua.clinica</div>
+  <div class="wo">Oi! Tem horário amanhã pra limpeza de pele? <span class="hora">23:47</span></div></div>
+ <div class="bb" style="font-size:120px" id="a1c">E você,<br><span class="g">dormindo</span></div>
+</section>
+<section class="cena" id="a2"><div class="lab">Exemplo ilustrativo</div>
+ <div class="bb" style="font-size:118px">A IA responde<br><span class="g">e marca</span></div>
+ <div class="wa"><div class="top"><i>✆</i>sua.clinica</div>
+  <div class="wo">Oi! Tem horário amanhã pra limpeza de pele? <span class="hora">23:47</span></div>
+  <div class="wi" id="a2a">Tenho amanhã às 14h. Reservo pra você? 💜 <span class="hora">23:47</span></div>
+  <div class="ok" id="a2b"><b>✓</b>Horário reservado · amanhã, 14h</div></div>
+</section>
+<section class="cena" id="lb"><div class="lab">Exemplo ilustrativo</div>
+ <div class="bb" style="font-size:118px">Na véspera,<br><span class="g">lembra</span></div>
+ <div class="wa"><div class="top"><i>✆</i>sua.clinica</div>
+  <div class="wi" id="l1">Oi! Passando pra lembrar: amanhã, 14h, limpeza de pele. Confirma? 💜</div>
+  <div class="wo" id="l2">Confirmado! 😊</div></div>
+</section>
+<section class="cena" id="rv"><div class="lab">Exemplo ilustrativo</div>
+ <div class="bb" style="font-size:112px">Cliente sumiu?<br><span class="g">Chama de volta</span></div>
+ <div class="wa"><div class="top"><i>✆</i>sua.clinica</div>
+  <div class="tempo" style="align-self:center;color:#A9ADB3">última visita há 2 meses</div>
+  <div class="wi" id="r1">Oi! Faz um tempinho que você não vem 💜 Tenho quinta às 15h. Quer?</div>
+  <div class="wo" id="r2">Quero! Reserva pra mim 😍</div></div>
+</section>
+<section class="cena" id="a5"><div class="lab">Exemplo ilustrativo</div>
+ <div class="bb" style="font-size:118px" id="a5a">Quer ver<br><span class="g">funcionando?</span></div>
+ <div class="wa" id="a5b"><div class="top"><i>✆</i>Malvora</div>
+  <div class="wi">Oi! Eu sou a Malu, a IA da Malvora 💜 Você já está falando comigo.</div></div>
+ <div class="bb" style="font-size:96px" id="a5c">Quem te atende<br>é a <span class="g">nossa IA</span></div>
+</section>
+
+<!-- B · a conta da falta -->
+<section class="cena" id="k1">
+ <div class="selo" id="k1s">PARA CLÍNICAS DE ESTÉTICA E BELEZA</div>
+ <div class="bb" style="font-size:170px" id="k1a">1 falta<br><span class="g">por semana</span></div>
+ <div class="bb" style="font-size:110px" id="k1b">parece pouco?</div>
+ <div class="tagmuse" id="k1c">Faz a conta comigo</div>
+</section>
+<section class="cena" id="k2"><div class="lab">Exemplo ilustrativo</div>
+ <div class="conta">
+  <div id="k2a">Procedimento <span>R$ 220</span></div>
+  <div id="k2b">× 1 falta <small>por semana</small></div>
+  <div id="k2c">× 52 <small>semanas</small></div>
+  <div class="tot g" id="k2d">R$ 11.440</div>
+ </div>
+ <div class="depois" id="k2e">por ano, em horários vazios</div>
+</section>
+<section class="cena" id="k3"><div class="lab">Exemplo ilustrativo</div>
+ <div class="bb" style="font-size:104px">Lembra, confirma<br><span class="g">e remarca</span></div>
+ <div class="wa"><div class="top"><i>✆</i>sua.clinica</div>
+  <div class="wi" id="m1">Amanhã, 14h, limpeza de pele. Confirma? 💜</div>
+  <div class="btns" id="m2"><span>Confirmar</span><span>Remarcar</span></div>
+  <div class="wo" id="m3">Não vou conseguir 😕</div>
+  <div class="wi" id="m4">Sem problema! Quinta 15h ou sexta 10h?</div>
+  <div class="ok" id="m5"><b>✓</b>Remarcado · sexta, 10h</div></div>
+</section>
+
+<!-- C · conversa de verdade -->
+<section class="cena" id="c1">
+ <div class="selo" id="c1s">PARA CLÍNICAS DE ESTÉTICA E BELEZA</div>
+ <div class="bb" style="font-size:150px" id="c1a">Mandar lembrete<br>é o <span class="g">básico</span></div>
+</section>
+<section class="cena" id="c2"><div class="lab">Exemplo ilustrativo</div>
+ <div class="bb" style="font-size:118px">A IA<br><span class="g">conversa</span></div>
+ <div class="wa"><div class="top"><i>✆</i>sua.clinica</div>
+  <div class="wo" id="n1">Não vou conseguir amanhã 😕</div>
+  <div class="wi" id="n2">Sem problema! Tenho quinta 15h ou sexta 10h. Qual fica melhor?</div>
+  <div class="wo" id="n3">Sexta 10h!</div>
+  <div class="ok" id="n4"><b>✓</b>Remarcado · sexta, 10h</div></div>
+</section>
+<section class="cena" id="c4">
+ <div class="bb" style="font-size:104px">Com o nome e o jeito<br><span class="g">da sua clínica</span></div>
+ <div class="cards">
+  <div class="card" id="q1"><i>💬</i><div>Nome da IA<small>Ana</small></div></div>
+  <div class="card" id="q2"><i>🎨</i><div>Tom de voz<small>Leve e acolhedor</small></div></div>
+  <div class="card" id="q3"><i>📋</i><div>Regras<small>Passa pra equipe quando a cliente pedir</small></div></div>
+ </div>
+</section>
+
+<!-- tela final (A, B, C) -->
+<section class="cena" id="fim">
+ <div class="bb" style="font-size:96px" id="f0">Chama no WhatsApp</div>
+ <div class="teste g" id="f1">e testa grátis</div>
+ <div class="depois" id="f2" style="font-size:40px">Depois, a partir de R$ 249,90 por mês</div>
+ <div class="cond" id="f3">Depois do teste, mensalidade recorrente no cartão. Cancela sem multa. Condições do teste na conversa.</div>
+ <div class="botaoig" id="btn">Enviar mensagem <span>➜</span></div>
+ <div class="ass">@MALVORA_HUB</div>
+</section>
+
+<img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
+<script>
+const AD = (new URLSearchParams(location.search).get('ad')||'a').toLowerCase();
+const CFG = {
+ a:{DUR:28, CENAS:[['a1',0,5.7],['a2',5.7,11.1],['lb',11.1,13.9],['rv',13.9,15.65],['a5',15.65,20.3],['fim',20.3,28]],
+    T:{a1s:-0.4,a1a:-0.4,a1b:1.0,a1c:3.85,a2a:6.9,a2b:8.9,l1:11.2,l2:13.1,r1:13.95,r2:14.85,a5a:15.7,a5b:17.4,a5c:18.3,f0:20.35,f1:20.55,f2:21.9,f3:22.6,btn:23.4,tap:24.5}},
+ b:{DUR:25, CENAS:[['k1',0,4.25],['k2',4.25,10.2],['k3',10.2,16.35],['fim',16.35,25]],
+    T:{k1s:-0.4,k1a:-0.4,k1b:1.65,k1c:2.9,k2a:4.4,k2b:5.3,k2c:6.0,k2d:7.75,k2e:8.6,m1:10.3,m2:11.1,m3:13.9,m4:14.6,m5:15.4,f0:16.4,f1:17.55,f2:18.8,f3:19.5,btn:20.3,tap:21.4}},
+ c:{DUR:23, CENAS:[['c1',0,2.75],['c2',2.75,8.9],['rv',8.9,11.7],['c4',11.7,14.4],['fim',14.4,23]],
+    T:{c1s:-0.4,c1a:-0.4,n1:3.1,n2:6.6,n3:7.45,n4:7.95,r1:9.2,r2:10.6,q1:12.0,q2:12.6,q3:13.2,f0:14.45,f1:15.6,f2:16.9,f3:17.6,btn:18.4,tap:19.5}}
+}[AD];
+const T=CFG.T, CENAS=CFG.CENAS;
+const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
+function ap(id,t){const e=document.getElementById(id);if(!e)return;const k=ease((t-T[id])/0.35);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*30}px)`}
+window.DUR = CFG.DUR;
+window.render=function(t){
+ document.querySelectorAll('.cena').forEach(s=>s.style.opacity=0);
+ CENAS.forEach(([id,a,e],i)=>{let o=i===0?1:ease((t-a)/0.25);if(i<CENAS.length-1)o=Math.min(o,1-ease((t-(e-0.25))/0.25));document.getElementById(id).style.opacity=o});
+ Object.keys(T).forEach(id=>{if(id!=='tap')ap(id,t)});
+ {const k=t-T.tap;const sc=(k>0&&k<0.3)?1-0.06*Math.sin(k/0.3*Math.PI):1;const el=document.getElementById('btn');if(t>=T.btn+0.35)el.style.transform=`scale(${sc})`;}
+ const fim=+document.getElementById('fim').style.opacity||0;document.getElementById('dagua').style.opacity=0.45*(1-fim);
+};
+render(0);
+</script></body></html>

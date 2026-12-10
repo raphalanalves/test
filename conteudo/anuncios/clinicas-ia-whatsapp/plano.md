@@ -72,6 +72,8 @@ recorrente no cartão. Cancela sem multa. [teste de __ dias; pede/não pede cart
 | B · A conta da falta | `anuncio-b.mp4` | 25 s | -15,1 LUFS |
 | C · Conversa de verdade | `anuncio-c.mp4` | 23 s | -15,5 LUFS |
 
+- **v2 (10/12, aprovada pelo Rapha):** cores da Malvora (#00D4AA, #7B68EE, fundo #0B0B13) no lugar das do Malvora
+  Social; sem a caixa "Enviar mensagem": seta e campo tracejado apontam o botão da Meta; sino com volume 0,15 (era 0,5).
 - Voz Carla, Eleven v4, uma tomada cada (flow `bgxj4QPVtCCKgR3IJTyU`); trilha e sino como nos anúncios de dezembro.
 - Fonte: `_fonte/anuncio.html?ad=a|b|c`, `./mix.sh a|b|c`.
 - O 1º quadro já mostra o gancho (capa = quadro 45). Medido: nenhum texto passa de 952 px na horizontal nem de
@@ -87,5 +89,5 @@ recorrente no cartão. Cancela sem multa. [teste de __ dias; pede/não pede cart
 - [ ] Rapha: ok no antes/depois da Malu.
 - [x] Produzir os 3 vídeos (10/12). Conformidade: preço com "a partir de" e mensalidade recorrente, cancelamento,
       "Exemplo ilustrativo"; **falta** a condição do teste.
-- [ ] Rapha: aprovar os vídeos.
+- [x] Rapha: aprovar os vídeos (v2, 10/12).
 - [ ] Ver com os donos do portal se a origem "anúncio" do contato já é guardada (medir teste e pagante por anúncio).

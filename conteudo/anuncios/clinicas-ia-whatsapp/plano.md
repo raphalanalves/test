@@ -5,7 +5,19 @@ teste grátis**. O Malvora Social (R$ 89,90 até 15/12) fica só como 2º produt
 G2 a G7 de `dez-salao-mensagens/` não vão para a campanha. Base: consulta ao Muse em 10/12 (vault:
 `marketing/2026-12-10-muse-opiniao-campanha-clinicas-30-por-dia.md`).
 
-**Nada aprovado para subir.** Falta: roteiros, dados do teste grátis e a atualização da Malu (antes/depois).
+**Estado (11/12):** rascunho montado pelo T1 no Gerenciador (campanha, conjunto e anúncios A, B e C em rascunho, nada
+publicado). Publicar só com o "aprovado" do Rapha.
+
+**Exceção à skill `meta-ads-malvora` (regra 1):** a fase é de venda, mas o evento "iniciou teste" não existe (o
+dataset "Malvora Portal" não recebe evento nenhum). Sem ele, o objetivo Vendas otimiza às cegas, então ficou Leads →
+WhatsApp, com meta "conversas" (a Meta não oferece "leads" para WhatsApp). O filtro é a mensagem pronta e a
+qualificação da Malu. Migrar para Vendas quando o pixel existir.
+
+**Como ficou no Gerenciador (11/12):** idade 28–55 só como sugestão (o controle mínimo vai até 25); "estética" não
+existe como interesse (ficaram salões de beleza, cosméticos, empreendedorismo e administradores de página comercial);
+aprimoramentos Advantage+ desligados ("comentários relevantes" não desliga); posicionamentos manuais IG Feed, Explorar,
+Stories e Reels + FB Feed, Stories e Reels. No Facebook Reels, o nome da Página cobre a seta do fim (aceito). Saldo
+pré-pago de R$ 195,98 (~6 dias a R$ 30).
 
 ## Estrutura
 - 1 campanha, objetivo **Leads**, destino WhatsApp da Malu, CBO **R$ 30/dia**, sem limite de custo.
@@ -97,8 +109,11 @@ recorrente no cartão. Cancela sem multa. [teste de __ dias; pede/não pede cart
 
 ## Pendências
 - [x] Rapha: aprovar os roteiros A, B e C (10/12).
-- [ ] Rapha: teste grátis (dias, cartão, tempo até a IA funcionar); atendimento humano (quem, horário).
-- [ ] Rapha: ok no antes/depois da Malu.
+- [x] Rapha: teste grátis e atendimento humano (10/12).
+- [x] Rapha: ok no antes/depois da Malu (v1 10/12, v2 11/12, aplicadas).
+- [x] T1: montar o rascunho (11/12).
+- [ ] Antes de publicar: saudação do modelo de conversa, alerta nos vídeos, NÃO ativar "Ativar respostas da IA" (Meta
+      Business Agent), saldo para 30 dias, resposta do Jão ou da Ny sobre "confirma", legenda do Reel fixado.
 - [x] Produzir os 3 vídeos (10/12). Conformidade: preço com "a partir de" e mensalidade recorrente, cancelamento,
       "Exemplo ilustrativo"; **falta** a condição do teste.
 - [x] Rapha: aprovar os vídeos (v2, 10/12).

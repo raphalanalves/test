@@ -123,7 +123,8 @@ conversa: "Oi! Aqui é a Malu, a IA da Malvora. Envie a mensagem abaixo que eu j
 - [x] Rapha: ok no antes/depois da Malu (v1 10/12, v2 11/12, aplicadas).
 - [x] T1: montar o rascunho (11/12).
 - [ ] Antes de publicar: saudação do modelo de conversa, alerta nos vídeos, NÃO ativar "Ativar respostas da IA" (Meta
-      Business Agent), saldo para 30 dias, resposta do Jão ou da Ny sobre "confirma", legenda do Reel fixado.
+      Business Agent), resposta do Jão ou da Ny sobre "confirma" (pedido no vault, 11/12). Legenda do Reel fixado: feita
+      (11/12). Saldo: começa com R$ 195,98 e recarrega antes de zerar.
 - [x] Produzir os 3 vídeos (10/12). Conformidade: preço com "a partir de" e mensalidade recorrente, cancelamento,
       "Exemplo ilustrativo"; **falta** a condição do teste.
 - [x] Rapha: aprovar os vídeos (v2, 10/12).

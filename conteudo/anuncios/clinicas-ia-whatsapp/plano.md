@@ -112,6 +112,11 @@ O botão da Meta muda de lugar em cada posicionamento (Feed, Stories e Reels, IG
 vazio na prévia. Saiu o campo (pedido do Rapha); ficaram a seta, "Toque no botão aqui embaixo" e uma faixa de luz
 pulsando na borda de baixo. Commit 475cd99. O T1 troca os vídeos no rascunho.
 
+## Posicionamentos (11/12, aprovado pelo Rapha)
+A Meta avisou que vídeo 9:16 é ocultado no Feed do celular (máximo 4:5). Saem Instagram Feed, Instagram Explorar e
+Facebook Feed; ficam só Stories e Reels (IG e FB). Versão 4:5 só se o Feed fizer falta depois. Saudação do modelo de
+conversa: "Oi! Aqui é a Malu, a IA da Malvora. Envie a mensagem abaixo que eu já te respondo." (A, B e C).
+
 ## Pendências
 - [x] Rapha: aprovar os roteiros A, B e C (10/12).
 - [x] Rapha: teste grátis e atendimento humano (10/12).

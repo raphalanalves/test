@@ -5,6 +5,8 @@ teste grátis**. O Malvora Social (R$ 89,90 até 15/12) fica só como 2º produt
 G2 a G7 de `dez-salao-mensagens/` não vão para a campanha. Base: consulta ao Muse em 10/12 (vault:
 `marketing/2026-12-10-muse-opiniao-campanha-clinicas-30-por-dia.md`).
 
+**Aprovado pelo Rapha (11/12): publicar com início no domingo, 13/12/2026.** 1ª leitura no dia 3 (16/12).
+
 **Estado (11/12):** rascunho montado pelo T1 no Gerenciador (campanha, conjunto e anúncios A, B e C em rascunho, nada
 publicado). Publicar só com o "aprovado" do Rapha.
 

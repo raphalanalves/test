@@ -107,6 +107,11 @@ recorrente no cartão. Cancela sem multa. [teste de __ dias; pede/não pede cart
 - **A confirmar com o Jão ou a Ny:** o lembrete do portal pede confirmação ("Confirma?")? Se não, trocar "lembra e
   confirma" (A) e "confirma" (B).
 
+## v4 (11/12, aprovada pelo Rapha): fim sem o campo tracejado
+O botão da Meta muda de lugar em cada posicionamento (Feed, Stories e Reels, IG e FB), então o campo tracejado ficava
+vazio na prévia. Saiu o campo (pedido do Rapha); ficaram a seta, "Toque no botão aqui embaixo" e uma faixa de luz
+pulsando na borda de baixo. Commit 475cd99. O T1 troca os vídeos no rascunho.
+
 ## Pendências
 - [x] Rapha: aprovar os roteiros A, B e C (10/12).
 - [x] Rapha: teste grátis e atendimento humano (10/12).

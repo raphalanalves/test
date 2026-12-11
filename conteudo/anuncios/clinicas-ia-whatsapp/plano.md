@@ -50,11 +50,12 @@ recorrente no cartão. Cancela sem multa. [teste de __ dias; pede/não pede cart
 @MALVORA_HUB no fim.
 
 ## Textos
-- **Texto principal:** "Cliente que pede horário e não tem resposta vai para outra clínica. A IA da Malvora atende
-  no WhatsApp 24 h: responde, agenda, lembra na véspera e chama de volta quem sumiu, com o nome e o tom da sua
-  clínica. Toque em Enviar mensagem: quem te atende é a nossa IA, e você testa grátis. Depois do teste, a partir de
-  R$ 249,90 por mês (mensalidade recorrente no cartão). Cancela sem multa."
-- **Título:** "Teste grátis a IA do WhatsApp" · **Descrição:** "Atende, agenda e lembra, 24 h".
+- **Texto principal (v3, 11/12, sem reativação):** "Cliente que pede horário e fica sem resposta vai para outra
+  clínica. A IA da Malvora atende no WhatsApp 24 h: responde, agenda, lembra na véspera e remarca, com o nome e o tom
+  da sua clínica. Toque em Enviar mensagem: quem te atende é a nossa IA. Teste grátis, sem cartão (150 mensagens da IA
+  ou 24 h). Depois, a partir de R$ 249,90 por mês no plano Essencial (até 2 profissionais), mensalidade recorrente no
+  cartão. Cancela sem multa."
+- **Título:** "Teste a IA do WhatsApp grátis" · **Descrição:** "Responde, agenda e lembra, 24 h".
 - **Mensagem pré-preenchida:** "Oi! Tenho clínica de estética ou beleza e quero testar a IA do WhatsApp."
 
 ## Regras e cuidados

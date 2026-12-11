@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B0B13;font-family:Inter}
+html.lab,body.lab{background:transparent}
+.glow1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,170,.13),transparent 62%);right:-520px;top:-420px}
+.glow2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.16),transparent 62%);left:-500px;bottom:-380px}
+.cena{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px;padding:240px 140px 520px;box-sizing:border-box;text-align:center}
+.bb{font-family:'Bebas Neue';text-transform:uppercase;line-height:.95;color:#fff}
+.g{background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.depois{font:600 40px Inter;color:#E9EAEE}
+.cond{font:400 28px/1.4 Inter;color:#A9ADB3;max-width:780px}
+.ass{font:600 32px Inter;color:#A9ADB3;letter-spacing:4px}
+.e{opacity:0}
+.tag{position:absolute;top:250px;left:0;right:0;display:flex;justify-content:center}
+.tag span{background:rgba(11,11,19,.78);border:2px solid rgba(0,212,170,.55);color:#F2F3F7;font:600 34px Inter;border-radius:60px;padding:16px 34px}
+.tag b{color:#00D4AA}
+</style></head><body>
+<div id="feed" style="display:none"><div class="glow1"></div><div class="glow2"></div>
+<section class="cena">
+ <div class="bb e" id="f0" style="font-size:100px">Quer uma IA assim<br>na sua clínica?</div>
+ <div class="bb g e" id="f1" style="font-size:150px">Teste grátis</div>
+ <div class="depois e" id="f2" style="font-size:46px;color:#fff">Link na bio</div>
+ <div class="depois e" id="f3">Depois, a partir de R$ 249,90 por mês</div>
+ <div class="cond e" id="f4">Teste sem cartão: 150 mensagens da IA ou 24 h, o que vier primeiro. Valor do plano Essencial, até 2 profissionais. Mensalidade recorrente no cartão. Cancela sem multa.</div>
+ <div class="ass e" id="f5">@MALVORA_HUB</div>
+</section></div>
+<div id="lab" class="tag" style="display:none"><span>Depoimento real · <b>cliente Malvora</b></span></div>
+<script>
+const V=new URLSearchParams(location.search).get('v')||'feed';
+if(V==='lab'){document.body.classList.add("lab");document.documentElement.classList.add("lab");document.getElementById('lab').style.display='flex'}
+else document.getElementById('feed').style.display='block';
+const T={f0:0.1,f1:0.5,f2:0.9,f3:1.3,f4:1.6,f5:1.9};
+const ease=x=>{x=Math.min(1,Math.max(0,x));return 1-Math.pow(1-x,3)};
+window.DUR=5.5;
+window.render=t=>{for(const id in T){const k=ease((t-T[id])/0.45),e=document.getElementById(id);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*30}px)`}};
+render(0);
+</script></body></html>

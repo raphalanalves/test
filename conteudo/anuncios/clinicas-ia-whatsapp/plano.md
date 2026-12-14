@@ -151,3 +151,9 @@ quando a faixa típica da Meta é R$ 3,23–13,64.
 - **Origem no portal:** a conversa que veio do anúncio ficou como "Não informada"; a origem "anúncio" não está sendo
   registrada.
 - **Saldo:** R$ 113,65.
+
+**Pausada em 14/12 (aprovado pelo Rapha).** Total gasto: R$ 72,57, com 1 conversa. Motivos:
+- criativo fraco (gancho e CTR baixos);
+- A e B prometem "confirma", e o lembrete não pede confirmação.
+
+O próximo criativo é o v2: narração da Carla + trechos da Villa + preço "puxado" para a tela.

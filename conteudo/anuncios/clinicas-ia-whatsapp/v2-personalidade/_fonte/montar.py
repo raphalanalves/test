@@ -5,9 +5,9 @@ import subprocess,sys
 ORIG="/root/.claude/uploads/83659f5d-752c-53ab-985c-20c71f1c8e89/fafc60b1-WhatsApp_Video_2026-12-10_at_17.11.27.mp4"
 LAB="/home/user/test/conteudo/anuncios/clinicas-ia-whatsapp/case-villa/_fonte/lab.png"
 M="/home/user/test/conteudo/visao-2027/reel-duvida-1/_fonte/trilha.mp3"
-DUR={'h1':4.3,'h3':7.4,'corpo':10.6,'ponte1':3.6,'ponte2':6.8,'cta2':3.3,'fecho':6.0}
+DUR={'h1':4.3,'h3':7.4,'corpo':4.7,'ponte1':3.6,'ponte2':6.8,'cta2':3.3,'fecho':5.0}
 # (arquivo, início, fim, atraso da fala em s)
-VOZ={'h1':(1,0.0,4.05,0),'h3':(1,4.10,11.30,0),'corpo':(1,11.30,21.78,0),'ponte1':(4,0.0,3.35,0),
+VOZ={'h1':(1,0.0,4.05,0),'h3':(1,4.10,11.30,0),'corpo':(1,11.30,15.62,0),'ponte1':(4,0.0,3.35,0),
      'ponte2':(4,3.48,9.2,0.8),'cta2':(1,25.45,28.45,0),'fecho':(1,28.45,31.71,0)}
 VILLA=[(32.5,39.05)]  # só "Até ganhou nome, é a Carol… passa informações" (frase "engessada" saiu, aprovado 14/12)
 XIN,XOUT=0.3,0.5                  # fusões na entrada e na saída do depoimento

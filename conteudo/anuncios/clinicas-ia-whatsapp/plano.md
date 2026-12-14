@@ -177,3 +177,18 @@ Texto novo:
   mês no plano Essencial (até 2 profissionais), mensalidade recorrente no cartão. Cancela sem multa."
 - **Título:** "Uma IA com o jeito da sua clínica".
 - **Descrição:** "Teste grátis no WhatsApp".
+
+## Público "beleza em geral" (14/12, pedido do Rapha)
+"Clínica" sozinho soa como dentista ou médico. A partir da v2, o anúncio fala com **salão, estética ou clínica**.
+- **Gancho da v1:** "Tem salão, estética ou clínica? A IA do seu WhatsApp parece robô?"
+- **Ponte depois da Villa:** "uma IA com o jeito do seu negócio".
+- **Conversa de exemplo:** "Studio Bella".
+- **Texto principal:** "Tá todo mundo colocando IA no WhatsApp, mas cliente não quer falar com robô. A IA da Malvora
+  atende seu salão, estética ou clínica 24 h com o nome e o jeito de vocês: responde, agenda e lembra na véspera.
+  Toque em Enviar mensagem: quem te atende é a nossa IA. Teste grátis, sem cartão (150 mensagens da IA ou 24 h).
+  Depois, a partir de R$ 249,90 por mês no plano Essencial (até 2 profissionais), mensalidade recorrente no cartão.
+  Cancela sem multa."
+- **Título:** "Uma IA com o jeito do seu negócio" · **Descrição:** "Teste grátis no WhatsApp".
+- **Mensagem pronta:** "Oi! Tenho salão, estética ou clínica e quero testar a IA do WhatsApp."
+- **Malu:** `malu/instrucoes-v3.txt`, que só troca "sua clínica" por "seu negócio" na abertura. Falta aplicar no
+  portal, com o ok do Rapha.

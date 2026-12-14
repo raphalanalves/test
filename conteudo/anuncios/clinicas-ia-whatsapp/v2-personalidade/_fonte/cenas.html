@@ -39,7 +39,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B0B13
 
 <!-- H1: chamada ao público -->
 <section class="cena" id="h1">
- <div class="bb" style="font-size:120px" id="h1a">Dona de clínica:</div>
+ <div class="bb" style="font-size:112px" id="h1a">Tem salão, estética<br>ou clínica?</div>
  <div class="bb e" style="font-size:96px" id="h1b">A IA do seu WhatsApp<br>parece <span class="red">robô?</span></div>
  <div class="wa e" id="h1c"><div class="top"><i>✆</i>Atendimento</div>
   <div class="wi robo">Olá! Digite 1 para agendar, 2 para preços, 3 para falar com atendente.<div class="risco" id="h1r"></div></div></div>
@@ -58,8 +58,8 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B0B13
 <section class="cena" id="corpo" style="gap:36px">
  <div class="sm e" id="c1" style="font-size:40px;color:#E9EAEE">A brecha que pouca gente viu:</div>
  <div class="bb g e" id="c2" style="font-size:150px">Personalidade</div>
- <div class="wa e" id="c3"><div class="top"><i class="c">✿</i>Clínica Bella</div>
-  <div class="wi">Oi, Ana! Aqui é a Lu, da Clínica Bella 💜 Tenho quinta, 15h, com a Dra. Paula. Fica bom pra você?</div>
+ <div class="wa e" id="c3"><div class="top"><i class="c">✿</i>Studio Bella</div>
+  <div class="wi">Oi, Ana! Aqui é a Lu, do Studio Bella 💜 Tenho quinta, 15h, com a Paula. Fica bom pra você?</div>
   <div class="wo e" id="c6">Perfeito, obrigada! 😍</div></div>
  <div class="chips"><span class="chip e" id="c4">nome</span><span class="chip e" id="c5">jeito</span><span class="chip e" id="c7">conexão</span></div>
  <div class="ilus e" id="c8">Exemplo ilustrativo</div>
@@ -84,7 +84,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B0B13
 <section class="cena" id="ponte2">
  <div class="bb" style="font-size:150px" id="r1">Viu só?</div>
  <div class="sm e" id="r2" style="font-size:44px;color:#E9EAEE">É isso que a gente entrega:</div>
- <div class="bb g e" id="r3" style="font-size:112px">uma IA com o jeito<br>da sua clínica</div>
+ <div class="bb g e" id="r3" style="font-size:112px">uma IA com o jeito<br>do seu negócio</div>
 </section>
 
 <!-- Chamada curta -->
@@ -112,12 +112,12 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B0B13
 const SEG=(new URLSearchParams(location.search).get('s')||'h1');
 // tempos relativos ao início de cada trecho da narração (carimbos de palavra da ElevenLabs)
 const CFG={
- h1:{DUR:4.3,T:{h1a:-0.4,h1b:1.6}},   // sem o balão do robô: a abertura já mostra
+ h1:{DUR:5.6,T:{h1a:-0.4,h1b:2.88}},   // sem o balão do robô: a abertura já mostra
  h3:{DUR:7.4,T:{h3a:-0.4,h3d:-1,h3b:3.26,h3c:5.26},R:{h3r:6.6},SWAP:[[3.26,'h3a']],SHOWD:5.26},
  corpo:{DUR:4.7,T:{c1:0.0,c2:2.54,c3:2.9,c8:3.1,c6:3.8}},   // só "A brecha… é dar personalidade pra IA"
  cta:{DUR:6.8,T:{t1:-0.4,t2:2.26,t3:3.74,t4:5.26},GLOW:3.74},
  ponte1:{DUR:3.6,T:{q1:-0.4,q2:1.0}},
- ponte2:{DUR:6.8,T:{r1:0.2,r2:1.95,r3:3.67}},
+ ponte2:{DUR:6.6,T:{r1:0.2,r2:1.75,r3:3.6}},
  cta2:{DUR:3.3,T:{u1:-0.4,u2:0.0},GLOW:0.0},
  fecho:{DUR:5.0,T:{p1:-0.4,p2:1.91},PUXA:2.3,GLOW:4.0,SETA:4.0},
 };

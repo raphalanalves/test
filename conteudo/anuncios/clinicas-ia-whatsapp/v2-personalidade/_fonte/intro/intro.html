@@ -4,41 +4,51 @@
 html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B0B13;font-family:Inter}
 .glow1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,170,.10),transparent 62%);right:-520px;top:-420px}
 .glow2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.13),transparent 62%);left:-500px;bottom:-380px}
-#chat{position:absolute;left:140px;right:140px;bottom:520px;display:flex;flex-direction:column;gap:26px}
-.b{max-width:640px;padding:24px 30px;border-radius:30px;font:500 40px/1.35 Inter;color:#E9EDEF;opacity:0;transform-origin:bottom left;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+#cena{position:absolute;inset:0;transform-origin:50% 60%}
+#chat{position:absolute;left:160px;right:160px;bottom:520px;display:flex;flex-direction:column;gap:30px}
+.vin{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,transparent 35%,rgba(0,0,0,.65) 100%);pointer-events:none}
+.b{max-width:520px;padding:24px 30px;border-radius:30px;font:500 40px/1.35 Inter;color:#E9EDEF;opacity:0;transform-origin:bottom left;box-shadow:0 18px 50px rgba(0,0,0,.45)}
 .cli{align-self:flex-end;background:#005C4B;border-bottom-right-radius:8px;transform-origin:bottom right}
 .rob{align-self:flex-start;background:#202C33;border-bottom-left-radius:8px;font:500 36px/1.4 'Courier New',monospace;color:#C3CBD0}
 .rob small{display:block;font:700 24px Inter;color:#8696A0;margin-bottom:8px;letter-spacing:1px}
-.dig{align-self:flex-start;background:#202C33;border-radius:30px;border-bottom-left-radius:8px;padding:22px 30px;display:flex;gap:10px;opacity:0}
+.dig{align-self:flex-start;transform-origin:bottom left;background:#202C33;border-radius:30px;border-bottom-left-radius:8px;padding:22px 30px;display:flex;gap:10px;opacity:0}
+.dig.cli{align-self:flex-end;background:#005C4B;border-radius:30px;border-bottom-right-radius:8px}
 .dig i{width:16px;height:16px;border-radius:50%;background:#8696A0;display:block}
 .ilus{position:absolute;left:0;right:0;bottom:300px;text-align:center;font:500 24px Inter;color:#6d7080}
 #dagua{position:absolute;top:84px;right:56px;width:84px;opacity:.45}
 </style></head><body>
 <div class="glow1"></div><div class="glow2"></div>
-<div id="chat"></div>
+<div id="cena"><div id="chat"></div></div><div class="vin"></div>
 <div class="ilus">Cena ilustrativa</div>
 <img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
 <script>
-// cada balão ~1 s depois do anterior; "digitando…" antes das respostas do robô
+// ritmo lento: "digitando…" demora, a mensagem chega, pausa. Reclamação vai ficando vermelha.
 const MSG=[
- {t:0.15,c:'cli',x:'Oi, tô tentando marcar um horário desde ontem 😕'},
- {t:1.15,c:'rob',x:'Olá! Digite 1 para Agendar, 2 para Preços, 3 para Atendente.',dig:0.75},
- {t:2.1, c:'cli',x:'3'},
- {t:3.05,c:'rob',x:'Todos os atendentes estão ocupados. Digite 1, 2 ou 3.',dig:2.65},
- {t:4.05,c:'cli',x:'Esquece. Vou marcar em outro lugar 😤'},
+ {dig:0.3, t:1.6, c:'cli',x:'Oi, tô tentando marcar um horário desde ontem 😕',red:0.45},
+ {dig:2.5, t:3.6, c:'rob',x:'Olá! Digite 1 para Agendar, 2 para Preços, 3 para Atendente.'},
+ {dig:4.5, t:5.2, c:'cli',x:'3'},
+ {dig:6.0, t:7.1, c:'rob',x:'Todos os atendentes estão ocupados. Digite 1, 2 ou 3.'},
+ {dig:8.0, t:9.5, c:'cli',x:'Esquece. Vou marcar em outro lugar 😤',red:1},
 ];
-window.DUR=5.4; window.POPS=MSG.map(m=>m.t);
-const chat=document.getElementById('chat');
+window.DUR=11.0; window.POPS=MSG.map(m=>[m.t,m.c]);
+const chat=document.getElementById('chat'),cena=document.getElementById('cena');
 const els=MSG.map(m=>{const d=document.createElement('div');d.className='b '+m.c;
  d.innerHTML=(m.c==='rob'?'<small>RESPOSTA AUTOMÁTICA</small>':'')+m.x;return d});
-const digs=MSG.map(m=>{if(m.dig===undefined)return null;const d=document.createElement('div');d.className='dig';d.innerHTML='<i></i><i></i><i></i>';return d});
+const digs=MSG.map(m=>{const d=document.createElement('div');d.className='dig'+(m.c==='cli'?' cli':'');d.innerHTML='<i></i><i></i><i></i>';return d});
 const back=x=>{x=Math.min(1,Math.max(0,x));const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const mix=(a,b,k)=>a.map((v,i)=>Math.round(v+(b[i]-v)*k));
+const VERDE=[0,92,75],VERM=[150,24,38];
 window.render=t=>{
  chat.innerHTML='';
+ cena.style.transform=`scale(${1+0.04*Math.min(1,t/DUR)})`;           // aproximação lenta
  MSG.forEach((m,i)=>{
-  if(digs[i]&&t>=m.dig&&t<m.t){const d=digs[i];d.style.opacity=1;
-   [...d.children].forEach((e,j)=>e.style.transform=`translateY(${-8*Math.max(0,Math.sin((t*6-j*0.8)))}px)`);chat.appendChild(d)}
-  if(t>=m.t){const e=els[i],k=back((t-m.t)/0.28);e.style.opacity=Math.min(1,(t-m.t)/0.12);e.style.transform=`scale(${0.6+0.4*k})`;chat.appendChild(e)}
+  if(t>=m.dig&&t<m.t){const d=digs[i],k=Math.min(1,(t-m.dig)/0.2);d.style.opacity=k;
+   [...d.children].forEach((e,j)=>{e.style.transform=`translateY(${-8*Math.max(0,Math.sin(t*6-j*0.8))}px)`;e.style.opacity=0.45+0.55*Math.max(0,Math.sin(t*6-j*0.8))});
+   chat.appendChild(d)}
+  if(t>=m.t){const e=els[i],k=back((t-m.t)/0.22);e.style.opacity=Math.min(1,(t-m.t)/0.08);e.style.transform=`scale(${0.7+0.3*k})`;
+   if(m.red){const r=Math.min(1,Math.max(0,(t-m.t-0.35)/1.4))*m.red, c=mix(VERDE,VERM,r);
+    e.style.background=`rgb(${c})`;e.style.boxShadow=`0 18px 50px rgba(0,0,0,.45),0 0 ${60*r}px rgba(255,60,80,${0.45*r})`}
+   chat.appendChild(e)}
  });
 };
 render(0);

@@ -133,3 +133,21 @@ conversa: "Oi! Aqui é a Malu, a IA da Malvora. Envie a mensagem abaixo que eu j
       "Exemplo ilustrativo"; **falta** a condição do teste.
 - [x] Rapha: aprovar os vídeos (v2, 10/12).
 - [ ] Ver com os donos do portal se a origem "anúncio" do contato já é guardada (medir teste e pagante por anúncio).
+
+## Leitura 1 (14/12, dias 1–2, T1 no Gerenciador)
+Gasto R$ 69,69, 875 impressões, 647 de alcance, CPM R$ 79,65, 1 conversa (anúncio A, FB Reels): R$ 69,69 por conversa,
+quando a faixa típica da Meta é R$ 3,23–13,64.
+
+| Anúncio | Gasto | Impressões | 3 s / impressões | CTR (link) | Conversas |
+|---|---|---|---|---|---|
+| A | R$ 56,96 | 751 | 17% | 0,53% | 1 |
+| B | R$ 1,70 | 22 | 14% | 0% | 0 |
+| C | R$ 11,03 | 102 | 25% | 0% | 0 |
+
+- **Gancho fraco:** só 18% das impressões viram 3 s.
+- **CTR abaixo de 0,8%:** pela skill, sinal para trocar o criativo.
+- **CPM alto:** inventário curto (só Stories e Reels) e objetivo de mensagens.
+- **Idade:** R$ 12,40 foram para 55+, porque a idade 28–55 é só sugestão no Advantage+.
+- **Origem no portal:** a conversa que veio do anúncio ficou como "Não informada"; a origem "anúncio" não está sendo
+  registrada.
+- **Saldo:** R$ 113,65.

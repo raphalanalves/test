@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B0B13;font-family:Inter}
+.glow1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,170,.10),transparent 62%);right:-520px;top:-420px}
+.glow2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.13),transparent 62%);left:-500px;bottom:-380px}
+#chat{position:absolute;left:140px;right:140px;bottom:520px;display:flex;flex-direction:column;gap:26px}
+.b{max-width:640px;padding:24px 30px;border-radius:30px;font:500 40px/1.35 Inter;color:#E9EDEF;opacity:0;transform-origin:bottom left;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.cli{align-self:flex-end;background:#005C4B;border-bottom-right-radius:8px;transform-origin:bottom right}
+.rob{align-self:flex-start;background:#202C33;border-bottom-left-radius:8px;font:500 36px/1.4 'Courier New',monospace;color:#C3CBD0}
+.rob small{display:block;font:700 24px Inter;color:#8696A0;margin-bottom:8px;letter-spacing:1px}
+.dig{align-self:flex-start;background:#202C33;border-radius:30px;border-bottom-left-radius:8px;padding:22px 30px;display:flex;gap:10px;opacity:0}
+.dig i{width:16px;height:16px;border-radius:50%;background:#8696A0;display:block}
+.ilus{position:absolute;left:0;right:0;bottom:300px;text-align:center;font:500 24px Inter;color:#6d7080}
+#dagua{position:absolute;top:84px;right:56px;width:84px;opacity:.45}
+</style></head><body>
+<div class="glow1"></div><div class="glow2"></div>
+<div id="chat"></div>
+<div class="ilus">Cena ilustrativa</div>
+<img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
+<script>
+// cada balão ~1 s depois do anterior; "digitando…" antes das respostas do robô
+const MSG=[
+ {t:0.15,c:'cli',x:'Oi, tô tentando marcar um horário desde ontem 😕'},
+ {t:1.15,c:'rob',x:'Olá! Digite 1 para Agendar, 2 para Preços, 3 para Atendente.',dig:0.75},
+ {t:2.1, c:'cli',x:'3'},
+ {t:3.05,c:'rob',x:'Todos os atendentes estão ocupados. Digite 1, 2 ou 3.',dig:2.65},
+ {t:4.05,c:'cli',x:'Esquece. Vou marcar em outro lugar 😤'},
+];
+window.DUR=5.4; window.POPS=MSG.map(m=>m.t);
+const chat=document.getElementById('chat');
+const els=MSG.map(m=>{const d=document.createElement('div');d.className='b '+m.c;
+ d.innerHTML=(m.c==='rob'?'<small>RESPOSTA AUTOMÁTICA</small>':'')+m.x;return d});
+const digs=MSG.map(m=>{if(m.dig===undefined)return null;const d=document.createElement('div');d.className='dig';d.innerHTML='<i></i><i></i><i></i>';return d});
+const back=x=>{x=Math.min(1,Math.max(0,x));const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+window.render=t=>{
+ chat.innerHTML='';
+ MSG.forEach((m,i)=>{
+  if(digs[i]&&t>=m.dig&&t<m.t){const d=digs[i];d.style.opacity=1;
+   [...d.children].forEach((e,j)=>e.style.transform=`translateY(${-8*Math.max(0,Math.sin((t*6-j*0.8)))}px)`);chat.appendChild(d)}
+  if(t>=m.t){const e=els[i],k=back((t-m.t)/0.28);e.style.opacity=Math.min(1,(t-m.t)/0.12);e.style.transform=`scale(${0.6+0.4*k})`;chat.appendChild(e)}
+ });
+};
+render(0);
+</script></body></html>

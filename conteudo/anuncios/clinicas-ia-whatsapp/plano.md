@@ -157,3 +157,23 @@ quando a faixa típica da Meta é R$ 3,23–13,64.
 - A e B prometem "confirma", e o lembrete não pede confirmação.
 
 O próximo criativo é o v2: narração da Carla + trechos da Villa + preço "puxado" para a tela.
+
+## v2 "Personalidade" (14/12, aprovado pelo Rapha)
+Ideia do Rapha, ajustada:
+- gancho (dois para testar): "Dona de clínica: a IA do seu WhatsApp parece robô?" (D) e "Tá todo mundo colocando IA
+  no WhatsApp. Mas ninguém te conta: cliente não quer falar com robô." (E);
+- a brecha é a personalidade;
+- ponte da Carla, depoimento da Villa e ponte de volta;
+- "Toque no botão… teste grátis";
+- "o preço é justo, tá?", com o cartão de R$ 249,90 puxado para a tela.
+
+Arquivos: `v2-personalidade/anuncio-v2-v1.mp4` (D, 46,5 s) e `anuncio-v2-v3.mp4` (E, 49,6 s). Sobem no mesmo
+conjunto; A, B e C ficam desligados.
+
+Texto novo:
+- **Principal:** "Tá todo mundo colocando IA no WhatsApp, mas cliente não quer falar com robô. A IA da Malvora atende
+  sua clínica 24 h com o nome e o jeito de vocês: responde, agenda e lembra na véspera. Toque em Enviar mensagem: quem
+  te atende é a nossa IA. Teste grátis, sem cartão (150 mensagens da IA ou 24 h). Depois, a partir de R$ 249,90 por
+  mês no plano Essencial (até 2 profissionais), mensalidade recorrente no cartão. Cancela sem multa."
+- **Título:** "Uma IA com o jeito da sua clínica".
+- **Descrição:** "Teste grátis no WhatsApp".

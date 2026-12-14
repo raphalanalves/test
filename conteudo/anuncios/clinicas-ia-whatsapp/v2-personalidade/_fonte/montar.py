@@ -4,13 +4,13 @@ import subprocess,sys
 ORIG="/root/.claude/uploads/83659f5d-752c-53ab-985c-20c71f1c8e89/fafc60b1-WhatsApp_Video_2026-12-10_at_17.11.27.mp4"
 LAB="/home/user/test/conteudo/anuncios/clinicas-ia-whatsapp/case-villa/_fonte/lab.png"
 M="/home/user/test/conteudo/visao-2027/reel-duvida-1/_fonte/trilha.mp3"
-DUR={'h1':4.3,'h3':7.4,'corpo':10.6,'cta':6.8,'fecho':6.4}
-VOZ={'h1':(0.0,4.05),'h3':(4.10,11.30),'corpo':(11.30,21.78),'cta':(21.78,28.45),'fecho':(28.45,31.71)}
+DUR={'h1':4.3,'h3':7.4,'corpo':10.6,'ponte1':3.6,'ponte2':6.0,'cta2':3.3,'fecho':6.0}
+VOZ={'ponte1':('p',0.0,3.35),'ponte2':('p',3.48,9.2),'cta2':('c',25.45,28.45),'h1':(0.0,4.05),'h3':(4.10,11.30),'corpo':(11.30,21.78),'cta':(21.78,28.45),'fecho':(28.45,31.71)}
 VILLA=[(32.6,39.12),(78.3,84.12)]
 v=sys.argv[1]; G='h1' if v=='v1' else 'h3'
-ordem=[G,'corpo','villa','cta','fecho']
-ins=["-i",ORIG,"-i","carla.mp3","-loop","1","-t","3.0","-i",LAB,"-stream_loop","-1","-i",M]
-f=[];vs=[];as_=[];k=4;t=0;vilA=vilB=0
+ordem=[G,'corpo','ponte1','villa','ponte2','cta2','fecho']
+ins=["-i",ORIG,"-i","carla.mp3","-loop","1","-t","3.0","-i",LAB,"-stream_loop","-1","-i",M,"-i","carla-ponte.mp3"]
+f=[];vs=[];as_=[];k=5;t=0;vilA=vilB=0
 for s in ordem:
   if s=='villa':
     vilA=t
@@ -24,9 +24,9 @@ for s in ordem:
     vs.append('[vvil]');as_.append('[avil]');vilB=t
   else:
     ins+=["-framerate","30","-i",f"quadros-{s}/%04d.jpg"]
-    a,b=VOZ[s];d=DUR[s]
+    x=VOZ[s]; fonte,a,b=(4,x[1],x[2]) if x[0]=='p' else ((1,x[1],x[2]) if x[0]=='c' else (1,x[0],x[1])); d=DUR[s]
     f.append(f"[{k}:v]fps=30,setsar=1[v{s}]")
-    f.append(f"[1:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,apad=pad_dur={d},atrim=0:{d}[a{s}]")
+    f.append(f"[{fonte}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=out:st={b-a-0.06:.3f}:d=0.06,aresample=48000,aformat=channel_layouts=stereo,apad=pad_dur={d},atrim=0:{d}[a{s}]")
     vs.append(f'[v{s}]');as_.append(f'[a{s}]');k+=1;t+=d
 n=len(ordem)
 f.append(''.join(x+y for x,y in zip(vs,as_))+f"concat=n={n}:v=1:a=1[vout][voz]")

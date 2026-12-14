@@ -2,7 +2,7 @@
 const { chromium } = require('playwright'); const path=require('path'); const fs=require('fs');
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
  p.on('pageerror',e=>console.log('ERR',e.message));
- for(const s of ['h1','h3','corpo','cta','fecho']){
+ for(const s of ['h1','h3','corpo','ponte1','ponte2','cta2','fecho']){
   const d=path.join(__dirname,'quadros-'+s);fs.rmSync(d,{recursive:true,force:true});fs.mkdirSync(d);
   await p.goto('file://'+path.join(__dirname,'cenas.html')+'?s='+s);await p.waitForTimeout(1500);
   const n=Math.round(await p.evaluate(()=>window.DUR)*30);

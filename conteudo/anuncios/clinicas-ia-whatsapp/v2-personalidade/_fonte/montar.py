@@ -13,7 +13,8 @@ VILLA=[(32.5,39.05)]  # só "Até ganhou nome, é a Carol… passa informações
 XIN,XOUT=0.3,0.5                  # fusões na entrada e na saída do depoimento
 v=sys.argv[1]; G='h1' if v=='v1' else 'h3'
 ordem=['intro',G,'corpo','ponte1','villa','ponte2','cta2','fecho']
-INTRO='../intro-conversa.mp4'; I0=0.17; XI=0.25   # abertura sem narração, começando no "digitando"
+import os
+INTRO='../intro-conversa-dona.mp4' if os.environ.get('DONA') else '../intro-conversa.mp4'; I0=0.17; XI=0.25   # abertura sem narração, começando no "digitando"
 ins=["-i",ORIG,"-i","carla.mp3","-loop","1","-t","3.0","-i",LAB,"-stream_loop","-1","-i",M,"-i","carla-ponte.mp3","-i","carla-beleza.mp3"]
 F=[];k=6;segs=[]
 VF="fps=30,format=yuv420p,setsar=1,settb=AVTB"
@@ -59,5 +60,5 @@ F.append("[mu][vz1]sidechaincompress=threshold=0.03:ratio=6:attack=50:release=40
 F.append("[md][vz2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
 subprocess.run(["ffmpeg","-v","error","-y",*ins,"-filter_complex",";".join(F),"-map",cv,"-map","[aout]",
  "-c:v","libx264","-pix_fmt","yuv420p","-crf","20","-preset","medium","-c:a","aac","-b:a","192k","-t",f"{T:.3f}",
- "-movflags","+faststart",f"../anuncio-v2-{v}.mp4"],check=True)
+ "-movflags","+faststart",(f"../anuncio-v3-{v}.mp4" if os.environ.get("DONA") else f"../anuncio-v2-{v}.mp4")],check=True)
 print(v,round(T,2),'abertura até',round(iEnd,2),'villa',round(vilA,2),round(vilB,2))

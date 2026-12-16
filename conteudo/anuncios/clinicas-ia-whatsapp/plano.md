@@ -192,3 +192,27 @@ Texto novo:
 - **Mensagem pronta:** "Oi! Tenho salão, estética ou clínica e quero testar a IA do WhatsApp."
 - **Malu:** `malu/instrucoes-v3.txt`, que só troca "sua clínica" por "seu negócio" na abertura. Falta aplicar no
   portal, com o ok do Rapha.
+
+## Leitura 2 (16/12, v2 com D e E, de 14 a 16/12)
+| | D · Tem salão | E · Ninguém te conta | Rodada 1 (A, B, C) |
+|---|---|---|---|
+| Gasto | R$ 43,34 | R$ 23,33 | R$ 72,57 |
+| Gancho (3 s ÷ impressões) | 26,9% | 26,7% | 18% |
+| CTR (link) | 0,84% | 0,80% | 0,46% |
+| Conversas | 4 | 2 | 1 |
+| Custo por conversa | R$ 10,84 | R$ 11,67 | R$ 72,57 |
+
+- **v2 contra v1:** a v2 é cerca de 6 vezes mais barata por conversa. Em 15/12, cada conversa custou R$ 7,96.
+- **Retenção:** cai muito entre 25% e 50% do vídeo, ou seja, logo depois da abertura (por volta de 11,5 s), quando
+  entra o gancho da Carla.
+- **Posicionamentos:**
+  - IG Reels gastou R$ 38,69 com CTR de 0,14% e nenhuma conversa;
+  - FB Reels: R$ 9,48 por conversa;
+  - IG Stories: R$ 8,85 por conversa.
+- **Idade:** a faixa de 45–54 foi a melhor (R$ 8,21 por conversa).
+- **Saldo:** R$ 36,73, cerca de 1 dia.
+- **Recomendações da Meta:**
+  - posicionamentos Advantage+: não (o Feed oculta o 9:16, e o IG Reels já vai mal);
+  - API de Conversões com o CRM: sim, depois (entra no pedido ao Jão);
+  - atribuição incremental: não agora;
+  - SMS no formulário: só vale para a campanha antiga, que já terminou.

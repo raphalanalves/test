@@ -216,3 +216,15 @@ Texto novo:
   - API de Conversões com o CRM: sim, depois (entra no pedido ao Jão);
   - atribuição incremental: não agora;
   - SMS no formulário: só vale para a campanha antiga, que já terminou.
+
+**Estado em 16/12, 17h15 (T1):**
+- **Campanha antiga:** desativada. Gastou R$ 123,27 em 7 dias.
+- **Campanha nova "Beleza · Formulário com filtro · Dez":** em rascunho, com início em 18/12 00:00.
+  - Formulário "Beleza · teste grátis · filtro dona": publicado, tipo "Maior volume". O "Maior intenção" não é aceito
+    em Stories e Reels.
+  - O formulário tem lógica condicional: quem responde "Sim" vê o botão nativo para o WhatsApp da Malu, sem mensagem
+    pronta; quem responde "Não" recebe um agradecimento.
+  - O formulário está ligado aos anúncios D3 e E3 (vídeos v3, botão "Inscrever-se agora").
+  - Política de privacidade: portal.malvora.com.br/privacidade.
+- **Saldo:** R$ 31,34. O Rapha recarrega R$ 300 na sexta, 18/12.
+- **Aviso de lead por e-mail:** ainda sem e-mail cadastrado no portfólio.

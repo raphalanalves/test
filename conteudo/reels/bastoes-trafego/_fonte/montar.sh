@@ -6,7 +6,7 @@ set -e; cd "$(dirname "$0")"
 M=/home/user/test/conteudo/visao-2027/reel-duvida-1/_fonte/trilha.mp3; SW=/home/user/test/conteudo/marca/sfx-swell-transicao.wav; CH=/home/user/test/conteudo/marca/sfx-chime.mp3
 T=37.1
 mkdir -p q-video && rm -f q-video/*; i=0
-for f in quadros-proc/*.jpg quadros-cong/*.jpg; do ln -s "../$f" "q-video/$(printf %04d $i).jpg"; i=$((i+1)); done
+for f in quadros-base/*.jpg quadros-cong/*.jpg; do ln -s "../$f" "q-video/$(printf %04d $i).jpg"; i=$((i+1)); done
 ffmpeg -v error -y -framerate 30 -i q-video/%04d.jpg -framerate 30 -i quadros-sobre/%04d.png -framerate 30 -i quadros-fim/%04d.jpg -filter_complex \
  "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p,setsar=1,settb=AVTB[v0];[2:v]fps=30,format=yuv420p,setsar=1,settb=AVTB[v1];[v0][v1]xfade=transition=fade:duration=0.3:offset=32.1[vout]" \
  -map "[vout]" -c:v libx264 -pix_fmt yuv420p -crf 20 -preset medium -t $T video.mp4

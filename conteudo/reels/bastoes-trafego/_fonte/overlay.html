@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:Inter}
+body.fim{background:#0B0B13}
+#topo{position:absolute;left:90px;right:90px;top:210px;text-align:center;font-family:'Bebas Neue';font-size:88px;line-height:.95;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.85),0 0 4px rgba(0,0,0,.9)}
+#topo span{color:#00D4AA}
+.chip{position:absolute;left:120px;font:800 46px Inter;padding:16px 30px;border-radius:60px;background:rgba(11,11,19,.86);border:3px solid #00D4AA;color:#C9F5E6;opacity:0;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.chip.x{border-color:#FF4D5E;color:#FFC2C8}
+.rec{position:absolute;font:800 36px Inter;padding:12px 24px;border-radius:40px;background:rgba(11,11,19,.88);border:3px solid #00D4AA;color:#C9F5E6;opacity:0;box-shadow:0 0 40px rgba(0,212,170,.45)}
+#painel{position:absolute;left:120px;right:120px;top:1290px;min-height:240px;box-sizing:border-box;border-radius:30px;background:rgba(11,11,19,.92);border:3px solid transparent;
+ background-image:linear-gradient(rgba(11,11,19,.92),rgba(11,11,19,.92)),linear-gradient(90deg,#00D4AA,#7B68EE);background-origin:border-box;background-clip:padding-box,border-box;opacity:0}
+.fr{position:absolute;left:36px;right:36px;top:50%;transform:translateY(-50%);text-align:center;font:800 50px/1.22 Inter;color:#F2F3F7;opacity:0}
+.fr em{font-style:normal;color:#00D4AA}.fr .r{color:#FF5A6A}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#pausa{position:absolute;left:0;right:0;top:760px;display:flex;flex-direction:column;align-items:center;gap:14px;opacity:0}
+#pausa .ic{display:flex;gap:26px}#pausa .ic i{width:44px;height:150px;border-radius:12px;background:#fff;display:block;box-shadow:0 0 40px rgba(0,0,0,.6)}
+#pausa b{font-family:'Bebas Neue';font-size:120px;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.8)}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 2px,transparent 2px 6px);opacity:0}
+#dagua{position:absolute;top:84px;right:56px;width:84px;opacity:.45}
+#fim{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:40px;padding:240px 140px 460px;box-sizing:border-box;text-align:center}
+.glow1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,170,.13),transparent 62%);right:-520px;top:-420px}
+.glow2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.16),transparent 62%);left:-500px;bottom:-380px}
+.bb{font-family:'Bebas Neue';text-transform:uppercase;line-height:.95;color:#fff}
+.g{background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cond{font:400 28px/1.4 Inter;color:#A9ADB3;max-width:780px}
+.ass{font:600 32px Inter;color:#A9ADB3;letter-spacing:4px}
+.e{opacity:0}
+</style></head><body>
+<div class="scan" id="scan"></div>
+<div id="topo">Seu time recebendo os<br>clientes do <span>tráfego pago</span> 👇</div>
+<div class="chip" id="c1" style="top:560px">✓ 1 cliente</div>
+<div class="chip" id="c2" style="top:660px">✓ 2 clientes</div>
+<div class="chip x" id="c3" style="top:760px">✗ caiu · −1 cliente</div>
+<div class="rec" id="r1" style="left:560px;top:250px">✓ recebido</div>
+<div class="rec" id="r2" style="left:520px;top:360px">✓ recebido</div>
+<div class="rec" id="r3" style="left:600px;top:470px">✓ recebido</div>
+<div id="pausa"><div class="ic"><i></i><i></i></div><b>PAUSA.</b></div>
+<div id="painel">
+ <div class="fr" id="p1">Cada bastão é um cliente que<br>você <span class="r">pagou</span> pra chegar.</div>
+ <div class="fr" id="p2">Com a Malvora,<br><em>nenhum cai.</em></div>
+ <div class="fr" id="p3">A IA responde na hora,<br>no <em>WhatsApp</em> e no <em>Instagram</em>…</div>
+ <div class="fr" id="p4">…e entrega o cliente<br><em>pronto pro seu time ✓</em></div>
+ <div class="fr" id="p5">Tráfego pago sem resposta rápida<br>é <span class="r">dinheiro no chão.</span></div>
+</div>
+<div id="flash"></div>
+<div id="fim"><div class="glow1"></div><div class="glow2"></div>
+ <div class="bb e" id="z1" style="font-size:130px">Nenhum cliente<br><span class="g">no chão</span></div>
+ <div class="bb e" id="z2" style="font-size:140px">Teste grátis</div>
+ <div class="e" id="z3" style="font:700 46px Inter;color:#fff">sem cartão · link na bio</div>
+ <div class="cond e" id="z4">Teste grátis: 150 mensagens da IA ou 24 h, o que vier primeiro. Depois, mensalidade conforme o plano, no cartão. Cancela sem multa.</div>
+ <div class="ass e" id="z5">@MALVORA_HUB</div>
+</div>
+<img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
+<script>
+const M=new URLSearchParams(location.search).get('m')||'video';
+const $=id=>document.getElementById(id);
+const ease=x=>{x=Math.min(1,Math.max(0,x));return 1-Math.pow(1-x,3)};
+const back=x=>{x=Math.min(1,Math.max(0,x));const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const FZ=9.733;   // congelamento
+if(M==='fim'){document.body.classList.add('fim');$('fim').style.display='flex';['topo','painel','pausa','scan','c1','c2','c3','r1','r2','r3','flash'].forEach(i=>$(i).style.display='none');window.DUR=5.0}
+else window.DUR=26.8;
+const PR=[['p1',11.3,15.4],['p2',15.45,17.6],['p3',17.6,20.9],['p4',20.9,23.35],['p5',23.35,99]];
+window.render=t=>{
+ if(M==='fim'){const T={z1:-0.4,z2:0.3,z3:0.6,z4:1.0,z5:1.4};for(const id in T){const k=ease((t-T[id])/0.4);$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`}return}
+ $('topo').style.opacity=1-ease((t-(FZ-0.2))/0.3);
+ [['c1',5.5],['c2',6.66],['c3',9.02]].forEach(([id,a])=>{const k=back((t-a)/0.3),o=Math.min(1,(t-a)/0.12)*(1-ease((t-(FZ+1.3))/0.4));$(id).style.opacity=Math.max(0,o);
+   let sx=0; if(id==='c3'){const q=Math.max(0,1-(t-a)/0.5);sx=Math.sin((t-a)*60)*14*q}
+   $(id).style.transform=`scale(${0.6+0.4*k}) translateX(${sx}px)`;$(id).style.transformOrigin='left center'});
+ const fl=Math.max(0,1-(t-FZ)/0.18)*(t>=FZ?1:0);$('flash').style.opacity=fl*0.85;
+ const pz=t>=FZ?Math.min(ease((t-FZ)/0.15),1-ease((t-11.2)/0.3)):0;$('pausa').style.opacity=pz;$('pausa').style.transform=`scale(${1.15-0.15*ease((t-FZ)/0.25)})`;
+ $('scan').style.opacity=t>=FZ&&t<16.4?0.9:(t>=16.4?Math.max(0,0.9-(t-16.4)/0.8):0);
+ $('painel').style.opacity=ease((t-11.15)/0.3);
+ PR.forEach(([id,a,b])=>{const k=Math.min(ease((t-a)/0.25),1-ease((t-(b-0.2))/0.2));$(id).style.opacity=k});
+ [['r1',16.9],['r2',17.2],['r3',17.5]].forEach(([id,a])=>{const k=back((t-a)/0.3);$(id).style.opacity=Math.min(1,Math.max(0,(t-a)/0.12))*(1-ease((t-23.2)/0.4));$(id).style.transform=`scale(${0.6+0.4*k})`});
+};
+render(0);
+</script></body></html>

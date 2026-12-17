@@ -1,0 +1,6 @@
+original.mp4
+quadros-*/
+*.wav
+q-video/
+*.png
+!overlay.html

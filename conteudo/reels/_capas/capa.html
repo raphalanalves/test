@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter;background:#0B0B13}
+#bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,19,.15) 0%,rgba(11,11,19,.25) 35%,rgba(11,11,19,.82) 58%,rgba(11,11,19,.92) 100%)}
+.bloco{position:absolute;left:110px;right:110px;top:930px;text-align:center}
+body.topo .bloco{top:320px}
+body.topo .sombra{background:linear-gradient(180deg,rgba(11,11,19,.88) 0%,rgba(11,11,19,.75) 30%,rgba(11,11,19,.1) 52%,rgba(11,11,19,0) 75%,rgba(11,11,19,.35) 100%)}
+.bb{font-family:'Bebas Neue';text-transform:uppercase;line-height:.92;color:#fff;text-shadow:0 8px 40px rgba(0,0,0,.6)}
+.g{background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin-top:30px;font:700 44px/1.3 Inter;color:#E9EAEE}
+#dagua{position:absolute;top:84px;right:56px;width:84px;opacity:.45}
+</style></head><body>
+<div id="bg"></div><div class="sombra"></div>
+<div class="bloco" id="txt"></div>
+<img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
+<script>
+const Q=new URLSearchParams(location.search);if(Q.get('pos')==='topo')document.body.classList.add('topo');
+document.getElementById('bg').style.backgroundImage=`url('${Q.get('bg')}')`;
+const C={
+ toldo:`<div class="bb" style="font-size:150px">E no recesso,<br><span class="g">quem segura?</span></div><div class="sub">Equipe de folga, cliente sem resposta.</div>`,
+ bastoes:`<div class="bb" style="font-size:170px">Dinheiro<br><span class="g">no chão?</span></div><div class="sub">Seu time recebendo os clientes<br>do tráfego pago.</div>`
+};
+document.getElementById('txt').innerHTML=C[Q.get('t')];
+</script></body></html>

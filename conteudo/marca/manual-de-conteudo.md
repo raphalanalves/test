@@ -62,3 +62,13 @@ Regra:
 
 Ferramenta: `lancamento-2026-11-10/mosaico/_fonte/mosaico-v2.html` + `render-mosaico.js` (o recorte e a prévia
 estão no script do commit de 02/11).
+
+## Capa de Reel (Rapha, 17/12/2026)
+Todo vídeo aprovado sai com uma **capa pronta para trocar pelo app do Instagram**, porque o Calendário da Malvora
+ainda não tem campo de capa.
+- **Formato:** `capa-instagram.jpg`, 1080x1920, na pasta do vídeo.
+- **Texto:** dentro do recorte 3:4 da grade (y 240 a 1680), com a frase de efeito em Bebas Neue e o degradê
+  verde-água → violeta.
+- **Imagem:** a cena mais forte do vídeo.
+- **Nada de terceiros na capa:** nem legenda nem logo de página.
+- **Ferramenta:** `conteudo/reels/_capas/` (`capa.html` + `render-capa.js`).

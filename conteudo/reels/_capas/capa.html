@@ -20,7 +20,8 @@ const Q=new URLSearchParams(location.search);if(Q.get('pos')==='topo')document.b
 document.getElementById('bg').style.backgroundImage=`url('${Q.get('bg')}')`;
 const C={
  toldo:`<div class="bb" style="font-size:150px">E no recesso,<br><span class="g">quem segura?</span></div><div class="sub">Equipe de folga, cliente sem resposta.</div>`,
- bastoes:`<div class="bb" style="font-size:170px">Dinheiro<br><span class="g">no chão?</span></div><div class="sub">Seu time recebendo os clientes<br>do tráfego pago.</div>`
+ bastoes:`<div class="bb" style="font-size:170px">Dinheiro<br><span class="g">no chão?</span></div><div class="sub">Seu time recebendo os clientes<br>do tráfego pago.</div>`,
+ queda:`<div class="bb" style="font-size:160px">Parece<br><span class="g">difícil?</span></div><div class="sub">Colocar IA na operação é mais simples<br>do que você imagina.</div>`,
 };
 document.getElementById('txt').innerHTML=C[Q.get('t')];
 </script></body></html>

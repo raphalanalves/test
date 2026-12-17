@@ -2,7 +2,7 @@
 # ./montar.sh → ../reel-queda-imagina.mp4 (~41 s): 0–9,3 vídeo com som original · 9,3 congela na queda (Carla) ·
 # 33,95 o vídeo volta de trás para frente ("imagina") · 34,95 pulo em câmera lenta · 36,6 tela final.
 # Moldura da página original trocada pela da Malvora (só a filmagem é usada, recortada). Som do início: trilha
-# própria (ElevenLabs Music) com a Carla cantarolando; o áudio do vídeo original não é usado.
+# só com a Carla cantarolando (sem trilha, pedido do Rapha 17/12); o áudio do vídeo original não é usado.
 set -e; cd "$(dirname "$0")"
 M=/home/user/test/conteudo/visao-2027/reel-duvida-1/_fonte/trilha.mp3; SW=/home/user/test/conteudo/marca/sfx-swell-transicao.wav; CH=/home/user/test/conteudo/marca/sfx-chime.mp3
 T=41.05
@@ -11,8 +11,8 @@ ffmpeg -v error -y -i seg-1.mp4 -i seg-2.mp4 -i seg-3.mp4 -i seg-4.mp4 -framerat
  "[0:v][1:v][2:v][3:v]concat=n=4:v=1:a=0,setpts=PTS-STARTPTS[f];color=c=#0B0B13:s=1080x1920:r=30:d=36.87[bg];[bg][f]overlay=0:392:shortest=1[b];[b][4:v]overlay=0:0:format=auto,format=yuv420p,setsar=1,settb=AVTB[v0];\
  [5:v]fps=30,format=yuv420p,setsar=1,settb=AVTB[v1];[v0][v1]xfade=transition=fade:duration=0.3:offset=36.55[vout]" -map "[vout]" -c:v libx264 -pix_fmt yuv420p -crf 20 -preset medium -t $T video.mp4
 ffmpeg -v error -y -i carla.mp3 -af "aresample=48000,aformat=channel_layouts=stereo,highpass=f=80,acompressor=threshold=0.12:ratio=3:attack=8:release=180,loudnorm=I=-14:TP=-2:LRA=7,aresample=48000" voz.wav
-# início: trilha nossa (gerada) + a Carla cantarolando ao fundo, no lugar do som do vídeo original
-ffmpeg -v error -y -i trilha-inicio.mp3 -i cantarola.mp3 -filter_complex "[0:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-20:TP=-3,aresample=48000,atrim=0:9.3,asetpts=PTS-STARTPTS[m];[1:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=120,loudnorm=I=-22:TP=-4,aresample=48000,atrim=0:9.25,asetpts=PTS-STARTPTS,adelay=150:all=1,volume=0.9[h];[m][h]amix=inputs=2:normalize=0,afade=t=in:d=0.15,afade=t=out:st=9.05:d=0.25" orig.wav
+# início: só a Carla cantarolando, no lugar do som do vídeo original (a trilha gerada saiu)
+ffmpeg -v error -y -i cantarola.mp3 -filter_complex "[0:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=120,loudnorm=I=-18:TP=-3,aresample=48000,atrim=0:9.25,asetpts=PTS-STARTPTS,adelay=150:all=1,apad=whole_dur=9.3,afade=t=in:d=0.15,afade=t=out:st=9.05:d=0.25" orig.wav
 ffmpeg -v error -y -f lavfi -i "aevalsrc='0.6*sin(2*PI*(260*exp(-5*t))*t)*exp(-2.5*t)':s=48000:d=0.6" -ac 2 fita.wav
 ffmpeg -v error -y -i orig.wav -i voz.wav -i fita.wav -i $SW -i $CH -stream_loop -1 -i $M -filter_complex \
  "[0:a]volume=1.25,apad=whole_dur=$T[o];[1:a]adelay=9450:all=1,apad=whole_dur=$T,asplit=2[k][vz];\

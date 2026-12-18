@@ -1,4 +1,4 @@
-# Google Ads · IA do WhatsApp para salão, estética e clínica (rascunho, 15/12/2026)
+# Google Ads · IA do WhatsApp para salão, estética e clínica (rascunho, 15/12/2026; revisão de 18/12 no fim)
 
 **Nada aprovado para subir.** Este plano depende de três coisas:
 - a conta nova no malvorahub@gmail.com, com pagamento no CNPJ, criada pelo Rapha;
@@ -89,3 +89,75 @@ whatsapp business download, gpt, chatgpt grátis, como fazer, como criar, tutori
 - **Com a tag:** "Começou o teste" e "Clicou no WhatsApp".
 - Leitura com R$ 50 gastos, olhando CTR (bom acima de 5% na Pesquisa), CPC, termos de pesquisa (novos negativos) e
   testes iniciados.
+
+---
+
+# Revisão de 18/12/2026: R$ 20/dia, janela de horário e página com formulário (proposta, nada aprovado)
+
+## Orçamento e janela
+- **R$ 20 por dia** (cerca de R$ 600 por mês). O Google pode gastar até 2x num dia, mas não passa de ~30,4x o diário
+  no mês.
+- **Estimativa, não promessa:** com CPC de R$ 2,50 a R$ 3,50, são de 170 a 240 cliques por mês. Com uma página que
+  converte de 5% a 10%, dá de 8 a 24 leads por mês. A conta é nova e não tem histórico.
+- **Uma campanha com um grupo só** no começo: o Grupo 1 (IA no WhatsApp), em frase e exata. O Grupo 2 (Agendamento)
+  entra depois, se sobrar verba. Com R$ 20, dividir verba atrasa o aprendizado.
+- **Janela proposta:** seg a sex, das 10h às 14h e das 19h às 22h; sáb, das 10h às 14h.
+  - Base: os horários de pico do nosso público no Instagram (11h–14h e 20h–23h, levantamento de 08/12).
+  - A janela concentra a verba em vez de espalhá-la pelo dia.
+  - Revisar depois de 2 semanas pelo relatório de horários do Google.
+
+## Página de destino (no lugar da home do portal)
+**O formulário aparece já na primeira tela, dentro da página, e não em pop-up.** Pop-up que cobre o conteúdo ao abrir
+piora a "experiência na página de destino" do Google, o que sobe o CPC e derruba a posição do anúncio. Com o formulário
+na primeira tela, a pessoa vê o formulário assim que abre o site, sem esse custo.
+
+Estrutura (pensada primeiro para o celular):
+1. **Primeira tela:** título "A IA que atende o WhatsApp do seu salão", uma linha de apoio e o **formulário**:
+   - nome;
+   - WhatsApp;
+   - tipo de negócio (salão, estética, clínica, outro);
+   - quantos profissionais (só eu, 2 a 5, 6 ou mais);
+   - caixa de consentimento (desmarcada) com o link da privacidade;
+   - botão "Quero ver funcionando" e, embaixo, "A Malu, nossa IA, te chama no WhatsApp em 1 minuto".
+2. **Demonstração:** a animação da conversa no WhatsApp (já temos, `clinicas-ia-whatsapp`), em versão sem som.
+3. **Como funciona, em 3 passos:** "Entendemos a sua operação", "Configuramos a IA do seu jeito" e "Ela atende, com a
+   gente do lado".
+4. **Prova:** um trecho do depoimento da Villa (com a autorização dela).
+5. **Preço e condições:** a partir de R$ 249,90/mês (conferir o valor vigente). Teste grátis: 150 mensagens da IA ou
+   24 h, o que vier primeiro. Depois, mensalidade conforme o plano, no cartão. Cancela sem multa.
+6. **Perguntas frequentes:** "Preciso trocar de número?", "Funciona com a minha agenda?", "E se a IA não souber
+   responder?".
+7. **Formulário de novo e rodapé** com CNPJ, privacidade e termos.
+
+**Depois de enviar:**
+- A pessoa vai para a página `/obrigado`, com "A Malu já te chamou no WhatsApp", o botão do WhatsApp e "ou comece o
+  teste grátis agora" (`/assinar`).
+- A conversão do Google dispara nessa página.
+- A Malu manda a primeira mensagem com o nome, o tipo de negócio e o tamanho (mesmo padrão do fluxo de leads da Meta).
+- O time recebe aviso de lead quente quando forem 2 ou mais profissionais.
+- O lead é guardado com a origem "google", a palavra pesquisada (UTM) e o gclid.
+
+## Medição (depende do pedido ao Jão sobre as tags de conversão)
+| Conversão | Onde | Principal? |
+|---|---|---|
+| Lead do formulário | `/obrigado` | Sim |
+| Clique no WhatsApp | botão da página | Não (só observação) |
+| Começou o teste | fim do `/assinar` | Sim, quando existir |
+- Leitura com R$ 100 gastos (5 dias). Olhar CTR, CPC, termos pesquisados (para negativar), taxa da página e quantos
+  leads têm 2 ou mais profissionais.
+- Lance: "maximizar cliques" com CPC máximo de R$ 3,00 até ~30 conversões. Depois, "maximizar conversões".
+
+## Quem faz o quê (ordem)
+1. **Rapha:** criar a conta do Google Ads no malvorahub@gmail.com, com pagamento no CNPJ (pendente desde 15/12).
+2. **Rapha:** aprovar a janela, a estrutura da página e o lab visual.
+3. **Página no portal:** rota pública nova, feita pelo Claude do Rapha, do Jão ou da Ny, na arquitetura do portal.
+   Precisa de claim, e de decisão se criar tabela de leads (ver
+   `backlog/2026-12-01-rapha-leads-de-anuncio-pelo-portal.md` no vault, endpoint `POST /api/core/leads/formulario`).
+4. **Jão:** tag do Google e conversões (pedido aberto de 15/12).
+5. **n8n:** lead da página → primeira mensagem da Malu → aviso ao time.
+6. **T1:** montar a campanha como rascunho. Publicar só com o "aprovado" do Rapha.
+
+## Conformidade
+- Preço sempre com as condições do teste e "mensalidade conforme o plano, no cartão".
+- Consentimento não vem marcado. A privacidade diz para que serve o WhatsApp (contato sobre a Malvora).
+- O texto de preço e cancelamento da página passa pela skill `conformidade-consumidor-assinatura` antes de subir.

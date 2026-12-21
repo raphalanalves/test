@@ -1,0 +1,8 @@
+quadros-*/
+thumbs/
+*.wav
+!pop.wav
+!clique.wav
+!tique.wav
+video.mp4
+mix.wav

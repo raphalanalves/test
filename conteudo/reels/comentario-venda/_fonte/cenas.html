@@ -42,14 +42,14 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;fo
 .chat .hdr small{display:block;font:500 24px Inter}
 .chat .msgs{position:absolute;left:36px;right:36px;bottom:660px;display:flex;flex-direction:column;gap:18px}
 .chat .janela{position:absolute;left:0;right:0;top:470px;height:950px;overflow:hidden}
-.m{max-width:720px;padding:22px 28px;border-radius:34px;font:400 38px/1.35 Inter;color:#fff;transform-origin:bottom left;opacity:0}
+.m{max-width:760px;padding:24px 30px;border-radius:34px;font:400 44px/1.32 Inter;color:#fff;transform-origin:bottom left;opacity:0}
 .m.eu{align-self:flex-end;transform-origin:bottom right}
 .dm{background:#000}.dm .hdr{background:#000;border-bottom:1px solid #222}.dm .hdr small{color:#a8a8a8}
 .dm .m.loja{align-self:flex-start;background:#262626}
 .dm .m.eu{background:linear-gradient(135deg,#7A3FF0,#3D6BF5)}
-.dm .m.foto{padding:0;overflow:hidden;width:330px;height:440px;background:url(bolsa.jpg) center/cover;border-radius:30px}
+.dm .m.foto{padding:0;overflow:hidden;width:420px;height:560px;background:url(bolsa.jpg) center/cover;border-radius:30px}
 .wa{background:#0B141A}.wa .hdr{background:#1F2C34}.wa .hdr small{color:#8696A0}
-.wa .m{border-radius:22px;font-size:37px;padding:18px 24px 14px}
+.wa .m{border-radius:22px;font-size:44px;padding:18px 24px 14px}
 .wa .m.loja{align-self:flex-start;background:#202C33;border-top-left-radius:6px}
 .wa .m.eu{background:#005C4B;border-top-right-radius:6px}
 .wa .m i{display:block;text-align:right;font:400 22px Inter;color:rgba(233,237,239,.6);font-style:normal;margin-top:4px}
@@ -82,15 +82,23 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;fo
 #fim .cta{font:800 48px Inter;color:#0B0B13;background:#00D4AA;padding:24px 50px;border-radius:999px;position:relative}
 #fim .cond{font:400 28px/1.4 Inter;color:#A9ADB3;max-width:780px;position:relative}
 #fim .ass{font:400 50px 'Bebas Neue';letter-spacing:4px;color:#fff;position:relative}
+
+#pausa{position:absolute;left:100px;right:100px;top:640px;text-align:center;font:900 84px/1.12 Inter;color:#fff;z-index:44;display:none}
+#pausa em{font-style:normal;background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cartao{position:absolute;left:70px;right:70px;background:rgba(28,28,30,.97);border-radius:34px;padding:26px 30px;box-shadow:0 24px 70px rgba(0,0,0,.6);display:none;gap:22px;align-items:flex-start;color:#fff;font:400 44px/1.3 Inter;transform-origin:50% 100%}
+.cartao .av{width:76px;height:76px;font-size:30px;box-shadow:none}
+.cartao .u{font:700 32px Inter}.cartao .u span{font-weight:500;color:#8e8e93;margin-left:12px}
+#cor{position:absolute;left:0;right:0;top:620px;text-align:center;font-size:300px;display:none;filter:drop-shadow(0 10px 40px rgba(0,0,0,.4))}
+.pg.flash{background:#00C389}.pg.flash .ok,.pg.flash h2,.pg.flash p{display:none}
+.link.toque{box-shadow:0 0 0 6px rgba(83,189,235,.8);background:#20313a}
+.wa .msgs{transition:none}
 </style></head><body>
 
 <!-- S1 e S2: post + comentários -->
 <div class="cena ig" id="s1"><div class="foto"></div>
  <div class="hdr"><div class="av">AL</div><div>atelie.lume<small>Bolsa Lume · nova coleção</small></div></div>
- <div class="folha" id="folha"><div class="puxa"></div><h4>Comentários</h4>
-  <div class="com" id="c1"><div class="av">B</div><div><div class="u">bia.santos<span>agora</span></div>Amei! Quanto tá essa? 😍</div></div>
-  <div class="com resp" id="c2"><div class="av">AL</div><div><div class="u">atelie.lume<span>agora</span></div>Oi, Bia! Te mandei tudo no direct 💌<div class="sub">Responder</div></div></div>
- </div>
+ <div class="cartao" id="c1" style="top:1010px"><div class="av">B</div><div><div class="u">bia.santos<span>agora</span></div>Quanto tá essa? 😍</div></div>
+ <div class="cartao" id="c2" style="top:1190px;left:150px"><div class="av">AL</div><div><div class="u">atelie.lume<span>agora</span></div>Oi, Bia! Te chamei no direct 💌</div></div>
  <div class="notif" id="notif"><div class="av" style="width:64px;height:64px;font-size:26px">AL</div><div><b>atelie.lume</b>Oi, Bia! 😊 A Bolsa Lume preta sai por…</div></div>
 </div>
 
@@ -110,10 +118,10 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;fo
 <div class="cena pg" id="s7"><div class="ok">✓</div><h2>Pagamento aprovado</h2><p>R$ 2.890,00 · em 10x</p></div>
 <div class="cena portal" id="s8"><div class="g1"></div><div class="card"><div class="top">Malvora · Conversas</div><h3>Nova venda ✅</h3>
  <div class="l">Cliente<b>Bia S.</b></div><div class="l">Produto<b>Bolsa Lume preta</b></div><div class="l">Origem<b>Comentário no Instagram</b></div><div class="l">Atendimento<b>IA + Juliana</b></div></div></div>
-<div class="cena vend" id="s9"><div class="selo">VENDIDA!</div></div>
+<div class="cena vend" id="s9"><div class="selo">VENDIDA!</div><div id="cor">🤍</div></div>
 
 <div class="ilus" id="ilus">Cena ilustrativa · loja fictícia</div>
-<div id="leg"></div>
+<div id="leg"></div><div id="pausa"></div>
 <div id="tl"><div class="rot" id="rot">1,0 s</div><div class="trilho"><div class="fita" id="fita"></div></div><div class="cab"></div></div>
 <img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
 
@@ -126,79 +134,63 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;fo
 </div>
 
 <script>
-const Q=new URLSearchParams(location.search), THUMB=Q.get('thumb'), B=60/110; // batida (110 BPM)
+const Q=new URLSearchParams(location.search), THUMB=Q.get('thumb'), MUDO=Q.get('mudo');
 const $=id=>document.getElementById(id);
-// segmentos em batidas: [inicio, fim, cena, legenda]
-const SEG=[
- [0,4,'s1',1],[4,5,null,2],[5,8,'s2',2],[8,9,null,3],[9,14,'s3',3],[14,15,null,4],[15,20,'s4',4],[20,21,null,5],
- [21,26,'s5',5],[26,27,null,6],[27,31,'s6',6],[31,32,'s7',7],[32,33,'s8',7],[33,34,'s9',7]];
-const FIM=34; window.DUR=40*B;
-const LEG={1:['Do comentário <em>à venda</em> 👇','1','Ela comentou no post'],2:[0,'2','A IA respondeu na hora'],3:[0,'3','E chamou no direct'],
- 4:[0,'4','Tirou as dúvidas'],5:[0,'5','Levou pro WhatsApp'],6:[0,'6','Sua vendedora fechou'],7:[0,'','Vendido. 🖤']};
-// mensagens: tempo local (s) na cena
-const DM=[ // S3 (direct)
- {t:0.25,c:'loja',x:'Oi, Bia! 😊 A Bolsa Lume preta sai por R$ 2.890, em até 10x.'},
- {t:0.95,c:'foto'},
- {t:1.85,c:'eu',x:'Que linda! Tem pronta entrega?'}];
-const DM2=[ // S4
- {t:0.3,c:'loja',x:'Tem sim! Entrega em SP em até 24 h. 🚚'},
- {t:1.1,c:'loja',x:'Quer finalizar com a nossa consultora no WhatsApp?'},
- {t:2.0,c:'eu',x:'Quero! 🙌'}];
-const WA=[ // S5
- {t:0.25,c:'loja',x:'Oi, Bia! Aqui é do Ateliê Lume 💚 É a Bolsa Lume preta, né?',h:'14:32'},
- {t:1.1,c:'eu',x:'Isso! Dá pra parcelar?',h:'14:32 ✓✓'},
- {t:1.9,c:'loja',x:'Dá sim: até 10x sem juros no cartão.',h:'14:33'}];
-const WA2=[ // S6
- {t:0.1,c:'sis',x:'Juliana (consultora) entrou na conversa'},
- {t:0.5,c:'loja',q:'Juliana',x:'Bia, separei a sua! ✨ Segue o link pra pagar 👇',h:'14:34'},
- {t:1.2,c:'loja',q:'Juliana',x:'<div class="link"><div class="ic"></div><div><b>Pagamento · Ateliê Lume</b><span>R$ 2.890,00 · até 10x</span></div></div>',h:'14:34'}];
+// grade do modelo (medida nos dois Reels de referência): [inicio, fim, cena]; cena null = pausa preta
+const SEG=[[0,1.07,'s1'],[1.07,2.07,null],[2.07,3.17,'s2'],[3.17,3.5,null],[3.5,4.03,'s3a'],[4.03,5.43,'s3b'],[5.43,6.43,null],
+ [6.43,7.57,'s4'],[7.57,8.57,null],[8.57,9.7,'s5'],[9.7,10.7,null],[10.7,11.83,'s6'],[11.83,12.43,null],
+ [12.43,12.73,'m1'],[12.73,12.97,'m2'],[12.97,14.13,'s7'],[14.13,15.17,'s8'],[15.17,15.7,'m3'],[15.7,16.23,'s9'],[16.23,16.7,'m4'],
+ [16.7,17.07,'m5'],[17.07,17.37,'m6'],[17.37,18.37,null]];
+const FIM=18.37; window.DUR=22.5; window.SEG=SEG;
+// frase de suspense nas pausas (tela preta)
+const PAUSA={1.07:'A IA respondeu<br>em segundos…',5.43:'Ela ficou com<br>uma dúvida…',7.57:'Aí foi pro<br>WhatsApp…',9.7:'E a vendedora<br>assumiu…',11.83:'E aí? 👀',17.37:'Tudo começou com<br><em>um comentário.</em>'};
 const back=x=>{x=Math.min(1,Math.max(0,x));const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const ease=x=>{x=Math.min(1,Math.max(0,x));return 1-Math.pow(1-x,3)};
-function bolha(m,cls){const d=document.createElement('div');
+function bolha(m){const d=document.createElement('div');
  if(m.c==='sis'){d.className='sis';d.textContent=m.x;return d}
  d.className='m '+(m.c==='foto'?'loja foto':m.c);
  d.innerHTML=(m.q?`<span class="quem">${m.q}</span>`:'')+(m.x||'')+(m.h?`<i>${m.h}</i>`:'');return d}
-function poe(box,list,tl,base){ // base: mensagens já visíveis (cena anterior)
- base.forEach(m=>{const d=bolha(m);d.style.opacity=1;box.appendChild(d)});
- list.forEach(m=>{if(tl<m.t)return;const d=bolha(m),k=back((tl-m.t)/0.22);d.style.opacity=Math.min(1,(tl-m.t)/0.08);d.style.transform=`scale(${0.75+0.25*k})`;box.appendChild(d)})}
-// sons: [tempo global, tipo]
-window.SONS=[];
-const T0=s=>SEG.find(g=>g[2]===s)[0]*B;
-[[DM,'s3'],[DM2,'s4'],[WA,'s5'],[WA2,'s6']].forEach(([L,s])=>L.forEach(m=>SONS.push([T0(s)+m.t,m.c==='eu'?'tique':'pop'])));
-SONS.push([T0('s1')+0.55,'pop'],[T0('s2')+0.35,'pop'],[T0('s2')+1.0,'pop']);
-SEG.forEach(g=>{if(!g[2])SONS.push([g[0]*B,'clique'])});
+function poe(box,list,tl){list.forEach(m=>{if(tl<m.t)return;const d=bolha(m);
+ const k=back((tl-m.t)/0.2);d.style.opacity=m.velha?0.55:Math.min(1,(tl-m.t)/0.06);if(!m.velha)d.style.transform=`scale(${0.75+0.25*k})`;box.appendChild(d)})}
+const C={ // conteúdo de cada clipe (tempo local)
+ s3a:[{t:0.02,c:'loja',x:'A Bolsa Lume preta sai por <b>R$ 2.890</b>, em até 10x 😊'}],
+ s3b:[{t:0,c:'loja',x:'A Bolsa Lume preta sai por <b>R$ 2.890</b>, em até 10x 😊',velha:1},{t:0.1,c:'foto'}],
+ s4:[{t:0,c:'loja',x:'A Bolsa Lume preta sai por R$ 2.890, em até 10x 😊',velha:1},{t:0,c:'eu',x:'Tem pronta entrega?'},{t:0.35,c:'loja',x:'Tem sim! Chega amanhã 🚚'}],
+ s5:[{t:0,c:'loja',x:'Oi, Bia! Aqui é do Ateliê Lume 💚',h:'14:32',velha:1},{t:0,c:'eu',x:'Dá pra parcelar?',h:'14:32 ✓✓'},{t:0.35,c:'loja',x:'Dá sim: até <b>10x sem juros</b> 💚',h:'14:33'}],
+ s6:[{t:0,c:'sis',x:'Juliana (consultora) entrou na conversa'},{t:0.25,c:'loja',q:'Juliana',x:'Separei a sua! ✨ Segue o link 👇',h:'14:34'},
+     {t:0.45,c:'loja',q:'Juliana',x:'<div class="link"><div class="ic"></div><div><b>Pagamento · Ateliê Lume</b><span>R$ 2.890,00 · até 10x</span></div></div>',h:'14:34'}],
+ m1:[{t:0,c:'loja',q:'Juliana',x:'<div class="link toque"><div class="ic"></div><div><b>Pagamento · Ateliê Lume</b><span>R$ 2.890,00 · até 10x</span></div></div>',h:'14:34'}],
+ m5:[{t:0,c:'eu',x:'Chegou! Amei 😍',h:'10:12 ✓✓'}]};
+// sons: [tempo, tipo]
+window.SONS=[[0.25,'pop'],[2.22,'pop'],[2.62,'pop'],[3.52,'pop'],[4.13,'pop'],[6.78,'pop'],[8.92,'pop'],[10.95,'pop'],[11.15,'pop'],[12.43,'tique'],[16.7,'tique']];
 // linha do tempo
 const PX=300, fita=$('fita');
-SEG.forEach((g,i)=>{const w=(g[1]-g[0])*B*PX,x=g[0]*B*PX;
- if(g[2]){const c=document.createElement('div');c.className='clip';c.style.left=x+'px';c.style.width=(w-4)+'px';
-  c.style.backgroundImage=`url(thumbs/${g[2]}.png)`;
-  if(g[1]-g[0]>1)c.innerHTML=`<div class="alca" style="left:-2px"></div><div class="alca" style="right:-2px"></div>`;fita.appendChild(c)}});
+SEG.forEach(g=>{if(!g[2])return;const x=g[0]*PX,w=(g[1]-g[0])*PX;const c=document.createElement('div');c.className='clip';c.style.left=x+'px';c.style.width=(w-4)+'px';
+ c.style.backgroundImage=`url(thumbs/${g[2]}.png)`;if(g[1]-g[0]>0.6)c.innerHTML=`<div class="alca" style="left:-2px"></div><div class="alca" style="right:-2px"></div>`;fita.appendChild(c)});
 const fmt=s=>s.toFixed(1).replace('.',',')+' s';
-function legenda(n){const L=LEG[n];$('leg').innerHTML=(L[0]?`<div class="gancho">${L[0]}</div>`:'')+`<div class="passo">${L[1]?`<b>${L[1]}</b>`:''}${L[2]}</div>`}
 function mostra(id){document.querySelectorAll('.cena').forEach(c=>c.style.display='none');if(id)$(id).style.display='block'}
+const VIS={s1:'s1',s2:'s1',s3a:'dm',s3b:'dm',s4:'dm',s5:'wa',s6:'wa',m1:'wa',m5:'wa',s7:'s7',m2:'s7',s8:'s8',m3:'s9',s9:'s9',m4:'s9',m6:'s9'};
 window.render=t=>{
- const bt=t/B;
- if(THUMB){ // quadro para a miniatura da linha do tempo
-  ['leg','tl','dagua','ilus'].forEach(i=>$(i).style.display='none');
- }
- if(bt>=FIM&&!THUMB){mostra(null);$('fim').style.display='flex';['leg','tl','ilus'].forEach(i=>$(i).style.display='none');
-  const tf=t-FIM*B,T={z1:0,z2:0.35,z3:0.7,z4:1.0,z5:1.3};for(const id in T){const k=ease((tf-T[id])/0.4);$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`}return}
- const g=SEG.find(s=>bt>=s[0]&&bt<s[1])||SEG[SEG.length-1], tl=t-g[0]*B, dur=(g[1]-g[0])*B;
- legenda(g[3]); $('rot').textContent=fmt(dur);
- fita.style.transform=`translateX(${360-t*PX}px)`;
- const sc=g[2]; let vis=sc;
- if(sc==='s1'||sc==='s2'){vis='s1'}
- if(sc==='s3'||sc==='s4')vis='dm'; if(sc==='s5'||sc==='s6')vis='wa';
- mostra(vis); $('ilus').style.display=vis&&!THUMB?'block':'none';
- if(vis==='s1'){const f=$('folha');
-  const up=sc==='s1'?ease((tl-0.15)/0.35):1; f.style.top=(1920-860*up)+'px';
-  const c1=sc==='s1'?Math.min(1,Math.max(0,(tl-0.55)/0.15)):1; $('c1').style.opacity=c1;
-  const c2=sc==='s2'?Math.min(1,Math.max(0,(tl-0.35)/0.15)):0; $('c2').style.opacity=c2;
-  const n=sc==='s2'?ease((tl-1.0)/0.3):0; $('notif').style.top=(-200+560*n)+'px';
-  $('s1').querySelector('.foto').style.transform=`scale(${1+0.03*Math.min(1,(t)/(8*B))})`}
- if(vis==='dm'){const b=$('dmm');b.innerHTML='';if(sc==='s3')poe(b,DM,tl,[]);else poe(b,DM2,tl,DM)}
- if(vis==='wa'){const b=$('wam');b.innerHTML='';if(sc==='s5')poe(b,WA,tl,[]);else poe(b,WA2,tl,WA)}
- if(['s7','s8','s9'].includes(vis)){const e=$(vis);e.style.transform=`scale(${1.06-0.06*ease(tl/0.3)})`}
+ if(THUMB)['leg','tl','dagua','ilus','pausa'].forEach(i=>$(i).style.display='none');
+ if(t>=FIM&&!THUMB){mostra(null);$('fim').style.display='flex';['leg','tl','ilus','pausa'].forEach(i=>$(i).style.display='none');
+  const tf=t-FIM,T={z1:0,z2:0.5,z3:1.0,z4:1.5,z5:1.9};for(const id in T){const k=ease((tf-T[id])/0.4);$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`}return}
+ const g=SEG.find(s=>t>=s[0]&&t<s[1])||SEG[SEG.length-1], tl=t-g[0], dur=g[1]-g[0], sc=g[2];
+ $('rot').textContent=fmt(dur); fita.style.transform=`translateX(${360-t*PX}px)`;
+ // frase da pausa
+ const pz=$('pausa'); if(!sc&&PAUSA[g[0]]&&!THUMB){pz.style.display='block';pz.innerHTML=PAUSA[g[0]];const k=ease(tl/0.25);pz.style.opacity=k;pz.style.transform=`translateY(${(1-k)*24}px)`}else pz.style.display='none';
+ // gancho só no 1º clipe
+ $('leg').innerHTML=sc==='s1'&&!THUMB?'<div class="gancho">Ela só comentou… 👀</div>':'';
+ const vis=sc?VIS[sc]:null; mostra(vis); $('ilus').style.display=vis&&!THUMB?'block':'none';
+ if(vis==='s1'){const c1=$('c1'),c2=$('c2');
+  if(sc==='s1'){c1.style.display='flex';c2.style.display='none';const k=back((tl-0.25)/0.2);c1.style.opacity=Math.min(1,Math.max(0,(tl-0.25)/0.06));c1.style.transform=`scale(${0.8+0.2*k})`;$('notif').style.top='-200px'}
+  else{c1.style.display='flex';c1.style.opacity=0.55;c1.style.transform='none';c2.style.display='flex';const k=back((tl-0.15)/0.2);c2.style.opacity=Math.min(1,Math.max(0,(tl-0.15)/0.06));c2.style.transform=`scale(${0.8+0.2*k})`;
+   const n=ease((tl-0.55)/0.25);$('notif').style.top=(-200+560*n)+'px'}}
+ if(vis==='dm'){const b=$('dmm');b.innerHTML='';poe(b,C[sc],tl)}
+ if(vis==='wa'){const b=$('wam');b.innerHTML='';poe(b,C[sc],tl);if(sc==='m1'||sc==='m5'){b.style.transform='scale(1.25)';b.style.transformOrigin=(sc==='m1'?'0%':'100%')+' 100%'}else b.style.transform='none'}
+ if(vis==='s7'){$('s7').classList.toggle('flash',sc==='m2');$('s7').style.transform=`scale(${1.06-0.06*ease(tl/0.3)})`}
+ if(vis==='s8'){$('s8').style.transform=`scale(${1.04-0.04*ease(tl/0.3)})`}
+ if(vis==='s9'){$('s9').querySelector('.selo').style.display=sc==='s9'?'block':'none';$('cor').style.display=sc==='m6'?'block':'none';
+  $('s9').style.transform=sc==='m4'?`scale(${1.25+0.05*tl})`:`scale(${1.04-0.04*ease(tl/0.2)})`}
 };
 render(0);
 </script></body></html>

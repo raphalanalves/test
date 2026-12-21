@@ -1,3 +1,4 @@
+quadros/
 quadros-*/
 thumbs/
 *.wav
@@ -5,4 +6,4 @@ thumbs/
 !clique.wav
 !tique.wav
 video.mp4
-mix.wav
+prova.jpg

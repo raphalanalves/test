@@ -41,7 +41,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;fo
 .chat .hdr{position:absolute;left:0;right:0;top:350px;height:110px;display:flex;align-items:center;gap:22px;padding:0 30px;color:#fff;font:700 34px Inter;z-index:5}
 .chat .hdr small{display:block;font:500 24px Inter}
 .chat .msgs{position:absolute;left:36px;right:36px;bottom:660px;display:flex;flex-direction:column;gap:18px}
-.chat .janela{position:absolute;left:0;right:0;top:470px;height:950px;overflow:hidden}
+.chat .janela{position:absolute;left:0;right:0;top:470px;height:800px;overflow:hidden}
 .m{max-width:760px;padding:24px 30px;border-radius:34px;font:400 44px/1.32 Inter;color:#fff;transform-origin:bottom left;opacity:0}
 .m.eu{align-self:flex-end;transform-origin:bottom right}
 .dm{background:#000}.dm .hdr{background:#000;border-bottom:1px solid #222}.dm .hdr small{color:#a8a8a8}
@@ -97,8 +97,8 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;fo
 <!-- S1 e S2: post + comentários -->
 <div class="cena ig" id="s1"><div class="foto"></div>
  <div class="hdr"><div class="av">AL</div><div>atelie.lume<small>Bolsa Lume · nova coleção</small></div></div>
- <div class="cartao" id="c1" style="top:1010px"><div class="av">B</div><div><div class="u">bia.santos<span>agora</span></div>Quanto tá essa? 😍</div></div>
- <div class="cartao" id="c2" style="top:1190px;left:150px"><div class="av">AL</div><div><div class="u">atelie.lume<span>agora</span></div>Oi, Bia! Te chamei no direct 💌</div></div>
+ <div class="cartao" id="c1" style="top:880px"><div class="av">B</div><div><div class="u">bia.santos<span>agora</span></div>Quanto tá essa? 😍</div></div>
+ <div class="cartao" id="c2" style="top:1050px;left:150px"><div class="av">AL</div><div><div class="u">atelie.lume<span>agora</span></div>Oi, Bia! Te chamei no direct 💌</div></div>
  <div class="notif" id="notif"><div class="av" style="width:64px;height:64px;font-size:26px">AL</div><div><b>atelie.lume</b>Oi, Bia! 😊 A Bolsa Lume preta sai por…</div></div>
 </div>
 
@@ -172,9 +172,10 @@ function mostra(id){document.querySelectorAll('.cena').forEach(c=>c.style.displa
 const VIS={s1:'s1',s2:'s1',s3a:'dm',s3b:'dm',s4:'dm',s5:'wa',s6:'wa',m1:'wa',m5:'wa',s7:'s7',m2:'s7',s8:'s8',m3:'s9',s9:'s9',m4:'s9',m6:'s9'};
 window.render=t=>{
  if(THUMB)['leg','tl','dagua','ilus','pausa'].forEach(i=>$(i).style.display='none');
+ if(Q.get('limpo'))$('tl').style.display='none';
  if(t>=FIM&&!THUMB){mostra(null);$('fim').style.display='flex';['leg','tl','ilus','pausa'].forEach(i=>$(i).style.display='none');
-  const tf=t-FIM,T={z1:0,z2:0.5,z3:1.0,z4:1.5,z5:1.9};for(const id in T){const k=ease((tf-T[id])/0.4);$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`}return}
- const g=SEG.find(s=>t>=s[0]&&t<s[1])||SEG[SEG.length-1], tl=t-g[0], dur=g[1]-g[0], sc=g[2];
+  const tf=t-FIM,T=Q.get('fimcurto')?{z1:-0.3,z5:0.1}:{z1:0,z2:0.5,z3:1.0,z4:1.5,z5:1.9};if(Q.get('fimcurto'))['z2','z3','z4'].forEach(i=>$(i).style.display='none');for(const id in T){const k=ease((tf-T[id])/0.4);$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`}return}
+ const g=window.FORCE||SEG.find(s=>t>=s[0]&&t<s[1])||SEG[SEG.length-1], tl=t-g[0], dur=g[1]-g[0], sc=g[2];
  $('rot').textContent=fmt(dur); fita.style.transform=`translateX(${360-t*PX}px)`;
  // frase da pausa
  const pz=$('pausa'); if(!sc&&PAUSA[g[0]]&&!THUMB){pz.style.display='block';pz.innerHTML=PAUSA[g[0]];const k=ease(tl/0.25);pz.style.opacity=k;pz.style.transform=`translateY(${(1-k)*24}px)`}else pz.style.display='none';

@@ -5,7 +5,7 @@ from PIL import Image
 FPS=30
 SEG=[(0,6.0,'play',0,6.0),(6.0,7.2,'out',6.0,6.6),(7.2,8.5,'freeze',6.6,None),(8.5,10.2,'inout',6.6,4.2),
  (10.2,17.67,'freeze',4.2,'dono'),(17.67,20.3,'inout',4.2,13.5),(20.3,22.9,'freeze',13.5,'sec'),(22.9,23.4,'inout',13.5,15.0),(23.4,25.7,'freeze',15.0,'time'),(25.7,28.9,'inout',15.0,24.0),(28.9,33.6,'play',24.0,31.05)]
-ALVO={'dono':(165,684,70),'sec':(556,591,60),'time':(497,513,110)}
+ALVO={'dono':(165,684,70),'sec':(849,606,62),'time':(497,513,110)}
 ZMAX={'dono':1.22,'sec':1.30,'time':1.22}
 if not os.path.isdir('src'):
     os.makedirs('src'); subprocess.run(['ffmpeg','-v','error','-i','original.mp4','-t','31.5','-vf','fps=30,crop=1080:1260:0:660','-q:v','2','src/%05d.jpg'],check=True)

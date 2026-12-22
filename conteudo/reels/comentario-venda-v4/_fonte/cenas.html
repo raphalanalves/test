@@ -1,0 +1,188 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Inter,Roboto,Arial,sans-serif}
+.cena{position:absolute;inset:0;display:none;overflow:hidden;background:#fff;color:#000}
+/* barra de status (comum a todas as telas) */
+.status{position:absolute;left:0;right:0;top:0;height:96px;display:flex;align-items:center;justify-content:space-between;padding:0 54px;font:600 40px Inter;z-index:5}
+.status .ic{display:flex;gap:16px;align-items:center;font-size:30px}
+.bat{width:58px;height:28px;border:3px solid currentColor;border-radius:8px;position:relative;opacity:.9}
+.bat:after{content:'';position:absolute;left:3px;top:3px;bottom:3px;width:70%;background:currentColor;border-radius:3px}
+.sinal{display:flex;gap:4px;align-items:flex-end;height:28px}.sinal i{width:7px;background:currentColor;border-radius:2px}
+/* ---------- Instagram (claro) ---------- */
+.ig .top{position:absolute;left:0;right:0;top:96px;height:110px;display:flex;align-items:center;padding:0 36px;gap:30px;font:700 44px Inter}
+.ig .top small{display:block;font:400 30px Inter;color:#737373}
+.ig .phd{position:absolute;left:0;right:0;top:206px;height:120px;display:flex;align-items:center;gap:24px;padding:0 32px}
+.av{width:84px;height:84px;border-radius:50%;background:#F3E9DC;display:flex;align-items:center;justify-content:center;font:700 30px Inter;color:#3a2f22;flex:none;box-shadow:0 0 0 3px #fff,0 0 0 6px #d62976}
+.phd b{font:700 36px Inter}.phd small{display:block;font:400 30px Inter;color:#262626}
+.ig .img{position:absolute;left:0;top:326px;width:1080px;height:1350px;background:#EEE6DA url(bolsa.jpg) center 40%/cover}
+.acoes{position:absolute;left:32px;right:32px;top:1690px;display:flex;gap:40px;font-size:62px;line-height:1}
+.folha{position:absolute;left:0;right:0;top:880px;bottom:0;background:#fff;border-radius:34px 34px 0 0;box-shadow:0 -8px 40px rgba(0,0,0,.18)}
+.folha .puxa{width:110px;height:10px;border-radius:5px;background:#cfcfcf;margin:22px auto 18px}
+.folha h4{margin:0;text-align:center;font:700 38px Inter;padding-bottom:26px;border-bottom:1px solid #dbdbdb}
+.cm{display:flex;gap:26px;padding:30px 36px 0}
+.cm .av{width:76px;height:76px;box-shadow:none;font-size:28px}
+.cm .u{font:700 33px Inter}.cm .u span{font-weight:400;color:#737373;margin-left:12px}
+.cm .x{font:400 40px/1.3 Inter;margin-top:4px}
+.cm .r{font:600 30px Inter;color:#737373;margin-top:10px}
+.cm.novo{background:#f5f8ff}
+.emoji{position:absolute;left:0;right:0;bottom:0;height:150px;border-top:1px solid #dbdbdb;display:flex;align-items:center;gap:28px;padding:0 36px;background:#fff}
+.emoji .campo{flex:1;height:84px;border:2px solid #dbdbdb;border-radius:42px;display:flex;align-items:center;padding:0 30px;font:400 36px Inter;color:#8e8e8e}
+/* Direct */
+.dm .top{position:absolute;left:0;right:0;top:96px;height:140px;display:flex;align-items:center;gap:26px;padding:0 30px;border-bottom:1px solid #efefef}
+.dm .top b{font:700 40px Inter}.dm .top small{display:block;font:400 30px Inter;color:#737373}
+.dm .msgs{position:absolute;left:30px;right:30px;bottom:180px;display:flex;flex-direction:column;gap:12px}
+.b{max-width:780px;padding:26px 34px;border-radius:44px;font:400 42px/1.32 Inter}
+.b.loja{align-self:flex-start;background:#EFEFEF;color:#000}
+.b.eu{align-self:flex-end;background:#3797F0;color:#fff}
+.b.foto{padding:0;width:330px;height:410px;border-radius:36px;background:url(bolsa.jpg) center/cover}
+.b a{color:#00376B;text-decoration:underline}
+.hora{align-self:center;font:500 30px Inter;color:#8e8e8e;margin:10px 0}
+.dm .campo2{position:absolute;left:30px;right:30px;bottom:40px;height:110px;border-radius:55px;background:#EFEFEF;display:flex;align-items:center;padding:0 40px;font:400 38px Inter;color:#8e8e8e}
+/* ---------- WhatsApp (claro) ---------- */
+.wa{background:#EFEAE2}
+.wa .status{background:#008069;color:#fff}
+.wa .top{position:absolute;left:0;right:0;top:96px;height:150px;background:#008069;color:#fff;display:flex;align-items:center;gap:24px;padding:0 26px}
+.wa .top b{font:600 42px Inter}.wa .top small{display:block;font:400 30px Inter;color:#d7f2ea}
+.wa .top .av{box-shadow:none}
+.wa .msgs{position:absolute;left:28px;right:28px;bottom:190px;display:flex;flex-direction:column;gap:12px}
+.w{max-width:800px;padding:18px 26px 12px;border-radius:20px;font:400 42px/1.3 Inter;box-shadow:0 2px 2px rgba(0,0,0,.08)}
+.w.loja{align-self:flex-start;background:#fff;border-top-left-radius:6px}
+.w.eu{align-self:flex-end;background:#D9FDD3;border-top-right-radius:6px}
+.w i{display:block;text-align:right;font:400 26px Inter;color:#667781;font-style:normal;margin-top:4px}
+.w i b{color:#53BDEB;font-weight:400}
+.w .quem{display:block;font:600 32px Inter;color:#1FA855;margin-bottom:4px}
+.lk{background:#f0f2f5;border-radius:14px;overflow:hidden;margin:6px 0 8px;display:flex}
+.lk .ic{width:180px;min-height:180px;background:url(bolsa.jpg) center/cover;flex:none}
+.lk div{padding:18px 22px}.lk b{display:block;font:600 36px Inter}.lk span{font:400 30px Inter;color:#667781}
+.dia{align-self:center;background:#fff;color:#54656F;font:500 28px Inter;padding:10px 22px;border-radius:14px;margin:8px 0}
+.wa .campo2{position:absolute;left:24px;right:150px;bottom:36px;height:116px;border-radius:58px;background:#fff;display:flex;align-items:center;padding:0 40px;font:400 40px Inter;color:#8696A0}
+.wa .mic{position:absolute;right:24px;bottom:36px;width:116px;height:116px;border-radius:50%;background:#00A884;display:flex;align-items:center;justify-content:center;font-size:50px}
+/* ---------- comprovante (sem marca de banco) ---------- */
+.cp{background:#F2F2F2}
+.cp .status{background:#0F9D58;color:#fff}
+.cp .barra{position:absolute;left:0;right:0;top:96px;height:130px;background:#0F9D58;color:#fff;display:flex;align-items:center;padding:0 50px;font:300 70px Inter}
+.cp .verde{position:absolute;left:0;right:0;top:226px;height:560px;background:#11A85F;color:#fff;padding:240px 300px 0 78px;box-sizing:border-box;font:600 70px/1.25 Inter}
+.cp .selo{position:absolute;right:80px;top:470px;width:220px;height:220px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:110px}
+.cp .selo:after{content:'✓';position:absolute;right:4px;bottom:8px;width:66px;height:66px;border-radius:50%;background:#0B7A43;color:#fff;font:700 40px/66px Inter;text-align:center;box-shadow:0 0 0 6px #11A85F}
+.cp .card{position:absolute;left:78px;right:78px;top:840px;background:#fff;border-radius:22px;box-shadow:0 4px 18px rgba(0,0,0,.08);padding:30px 70px 50px 240px}
+.cp .l{padding:26px 0;font:400 50px Inter;color:#333}.cp .l small{display:block;font:400 46px Inter;color:#8a8a8a;margin-top:8px}
+.cp .bt{margin:40px -70px 0 -168px;height:150px;border-radius:16px;background:#E3EDFB;color:#1976D2;display:flex;align-items:center;justify-content:center;font:600 52px Inter}
+/* ---------- sequência final ---------- */
+.lock{background:linear-gradient(160deg,#2b3a4a,#11161d)}
+.lock .h{position:absolute;left:0;right:0;top:560px;text-align:center;color:#fff;font:200 230px Inter}
+.lock .d{position:absolute;left:0;right:0;top:520px;text-align:center;color:#fff;font:500 46px Inter}
+.nt{position:absolute;left:50px;right:50px;top:1000px;background:rgba(245,245,247,.92);border-radius:40px;padding:32px 36px;display:flex;gap:28px;align-items:center}
+.nt .bk{width:96px;height:96px;border-radius:22px;background:#11A85F;display:flex;align-items:center;justify-content:center;font:800 40px Inter;color:#fff;flex:none}
+.nt b{display:block;font:700 40px Inter}.nt span{font:400 40px Inter;color:#222}
+.prt{background:#F5F6FA}
+.prt .side{position:absolute;left:0;right:0;top:96px;height:140px;background:#0B0B13;color:#fff;display:flex;align-items:center;padding:0 46px;font:800 46px Inter;gap:18px}
+.prt .side em{font-style:normal;color:#00D4AA}
+.prt .k{position:absolute;left:46px;right:46px;top:500px;background:#fff;border-radius:28px;padding:44px;box-shadow:0 6px 24px rgba(0,0,0,.07)}
+.prt .k h3{margin:0 0 24px;font:800 56px Inter}
+.prt .row{display:flex;justify-content:space-between;font:400 42px Inter;padding:22px 0;border-top:1px solid #eee;color:#555}.prt .row b{color:#111}
+.prt .tag{display:inline-block;background:#E3FBF5;color:#00866E;font:700 34px Inter;padding:8px 18px;border-radius:12px}
+.foto{background:#EEE6DA url(bolsa.jpg) center 42%/cover}
+.marca{background:#0B0B13;color:#fff}
+.marca .g1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,170,.16),transparent 62%);right:-520px;top:-300px}
+.marca .g2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.2),transparent 62%);left:-500px;bottom:-300px}
+.marca .t{position:absolute;left:80px;right:80px;top:760px;text-align:center;font:900 120px/1.04 Inter}
+.marca .t em{font-style:normal;background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.marca .a{position:absolute;left:0;right:0;top:1130px;text-align:center;font:400 64px 'Bebas Neue';letter-spacing:5px}
+/* linha do tempo pequena no alto */
+#tl{position:absolute;left:0;right:0;top:250px;height:190px;z-index:40}
+#tl .rot{position:absolute;left:50%;top:0;transform:translateX(-50%);font:700 34px Inter;color:#fff;background:#E0283C;padding:6px 16px;border-radius:10px}
+#tl .trilho{position:absolute;left:150px;width:780px;top:70px;height:110px;background:rgba(10,10,12,.9);border-radius:12px;overflow:hidden}
+#tl .fita{position:absolute;top:8px;height:94px;left:0}
+#tl .clip{position:absolute;top:0;height:94px;border-radius:10px;background-size:53px 94px;background-repeat:repeat-x}
+#tl .alca{position:absolute;top:26px;width:30px;height:42px;background:#fff;border-radius:9px;display:flex;align-items:center;justify-content:center}
+#tl .alca:after{content:'';width:5px;height:20px;background:#111;border-radius:3px}
+#tl .cab{position:absolute;left:538px;width:4px;top:56px;height:138px;background:#fff;border-radius:2px;box-shadow:0 0 6px rgba(0,0,0,.4)}
+#dagua{position:absolute;top:110px;right:56px;width:96px;opacity:.8;z-index:50}
+</style></head><body>
+<template id="st"><div class="status"><span>14:32</span><span class="ic"><span class="sinal"><i style="height:9px"></i><i style="height:15px"></i><i style="height:21px"></i><i style="height:28px"></i></span><svg width="38" height="30" viewBox="0 0 24 18"><path d="M12 17.5l3.2-3.6a4.6 4.6 0 0 0-6.4 0z" fill="currentColor"/><path d="M5.6 10.6a9 9 0 0 1 12.8 0l1.8-2a11.7 11.7 0 0 0-16.4 0z" fill="currentColor" opacity=".95"/><path d="M1.4 6.2a15 15 0 0 1 21.2 0l1.4-1.6a17 17 0 0 0-24 0z" fill="currentColor" opacity=".9"/></svg><span class="bat"></span></span></div></template>
+
+<!-- 1) comentário chegando no post -->
+<div class="cena ig" id="c1"><div class="st"></div>
+ <div class="top"><span style="font-size:56px;font-weight:300">‹</span><div>atelie.lume<small>Publicações</small></div></div>
+ <div class="phd"><div class="av">AL</div><div><b>atelie.lume</b><small>São Paulo</small></div><span style="margin-left:auto;font-size:44px">•••</span></div>
+ <div class="img"></div>
+ <div class="folha"><div class="puxa"></div><h4>Comentários</h4>
+  <div class="cm"><div class="av">LM</div><div><div class="u">lu.martins<span>2 h</span></div><div class="x">Que linda 😍😍</div><div class="r">Responder</div></div></div>
+  <div class="cm"><div class="av">CA</div><div><div class="u">carol.andrade<span>1 h</span></div><div class="x">Tem na cor caramelo?</div><div class="r">Responder</div></div></div>
+  <div class="cm novo" id="novo"><div class="av">BS</div><div><div class="u">bia.santos<span>agora</span></div><div class="x">Quanto custa? 😍</div><div class="r">Responder</div></div></div>
+  <div class="emoji"><div class="av" style="width:70px;height:70px;box-shadow:none;font-size:24px">AL</div><div class="campo">Adicione um comentário…</div></div>
+ </div></div>
+
+<!-- 2) direct com os detalhes -->
+<div class="cena dm" id="c2"><div class="st"></div>
+ <div class="top"><span style="font-size:56px;font-weight:300">‹</span><div class="av" style="width:90px;height:90px">AL</div><div><b>Ateliê Lume</b><small>atelie.lume</small></div><span style="margin-left:auto;display:flex;gap:44px;color:#000"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><svg width="56" height="40" viewBox="0 0 26 18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="2" width="16" height="14" rx="3"/><path d="M17 7l7-4v12l-7-4z"/></svg></span></div>
+ <div class="msgs">
+  <div class="b loja">Oi, Bia! 😊 Seguem mais detalhes sobre a Bolsa Lume preta:</div>
+  <div class="b loja foto"></div>
+  <div class="b loja">💰 R$ 2.890 em até 10x sem juros<br>📦 Pronta entrega, chega amanhã em SP</div>
+  <div class="b loja" style="padding:0;overflow:hidden;width:680px"><div style="display:flex;gap:24px;align-items:center;background:#E4E4E4;padding:22px 26px"><img src="whatsapp.svg" style="width:96px;height:96px"><div><b style="font:700 36px Inter;display:block">WhatsApp</b><span style="font:400 32px Inter;color:#555">Converse com Ateliê Lume</span></div></div><div style="padding:22px 34px 26px">Finaliza com a nossa vendedora? 👉 <a>wa.me/atelielume</a></div></div>
+  <div class="b eu">Quero! 🙌</div>
+ </div><div class="campo2"><span style="width:76px;height:76px;border-radius:50%;background:#3797F0;display:flex;align-items:center;justify-content:center;margin:0 22px 0 -24px"><svg width="40" height="40" viewBox="0 0 24 24" fill="#fff"><path d="M9 4l-1.8 2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3.2L15 4zm3 4.5A4.5 4.5 0 1 1 7.5 13 4.5 4.5 0 0 1 12 8.5z"/></svg></span>Mensagem…</div></div>
+
+<!-- 3) WhatsApp com a vendedora -->
+<div class="cena wa" id="c3"><div class="st"></div>
+ <div class="top"><span style="font-size:56px;font-weight:300">‹</span><div class="av" style="width:90px;height:90px">AL</div><div><b>Ateliê Lume</b><small>online</small></div><span style="margin-left:auto;display:flex;gap:46px;align-items:center"><svg width="56" height="40" viewBox="0 0 26 18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="2" width="16" height="14" rx="3"/><path d="M17 7l7-4v12l-7-4z"/></svg><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><svg width="14" height="44" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></span></div>
+ <div class="msgs">
+  <div class="dia">HOJE</div>
+  <div class="w eu">Oi! Vim pelo Instagram, quero a Bolsa Lume preta 😍<i>14:31 <b>✓✓</b></i></div>
+  <div class="w loja"><span class="quem">Juliana · Ateliê Lume</span>Oi, Bia! Separei a sua 💚 Segue o link pra pagamento:<i>14:32</i></div>
+  <div class="w loja"><div class="lk"><div class="ic"></div><div><b>Pagamento · Ateliê Lume</b><span>R$ 2.890,00 · Pix ou cartão</span></div></div><i>14:32</i></div>
+  <div class="w eu">Paguei! 🙌<i>14:35 <b>✓✓</b></i></div>
+ </div><div class="campo2">Mensagem</div><div class="mic"><svg width="54" height="54" viewBox="0 0 24 24" fill="#fff"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12z"/></svg></div></div>
+
+<!-- 4) comprovante de pagamento recebido (genérico, sem marca de banco) -->
+<div class="cena cp" id="c4"><div class="st"></div>
+ <div class="barra">✕</div>
+ <div class="verde">Pronto! Você recebeu um Pix de Bianca S.</div>
+ <div class="selo">🛍️</div>
+ <div class="card">
+  <div class="l">R$ 2.890,00<small>Pix recebido</small></div>
+  <div class="l">De<small>Bianca S.</small></div>
+  <div class="l">Para<small>Ateliê Lume</small></div>
+  <div class="l">Data<small>22/12 · 14:35</small></div>
+  <div class="bt">Voltar ao início</div>
+ </div></div>
+
+<!-- sequência rápida -->
+<div class="cena lock" id="m1"><div class="d">segunda-feira, 22 de dezembro</div><div class="h">14:35</div>
+ <div class="nt"><div class="bk">Pix</div><div><b>Pix recebido · agora</b><span>Você recebeu R$ 2.890,00 de Bianca S.</span></div></div><div class="nt" style="top:1210px;opacity:.9"><img src="instagram-glyph.svg" style="width:96px;height:96px;border-radius:22px;flex:none"><div><b>Instagram · 14:28</b><span>bia.santos comentou: Quanto custa? 😍</span></div></div></div>
+<div class="cena prt" id="m2"><div class="st"></div><div class="side">Malvora <em>· Conversas</em></div>
+ <div class="k"><h3>Venda fechada ✅</h3><div class="row">Cliente<b>Bianca S.</b></div><div class="row">Produto<b>Bolsa Lume preta</b></div><div class="row">Valor<b>R$ 2.890,00</b></div><div class="row">Origem<span class="tag">Comentário no Instagram</span></div></div></div>
+<div class="cena foto" id="m3"></div>
+<div class="cena foto" id="m4"></div>
+<div class="cena wa" id="m5"><div class="st"></div>
+ <div class="top"><span style="font-size:56px;font-weight:300">‹</span><div class="av" style="width:90px;height:90px">AL</div><div><b>Ateliê Lume</b><small>online</small></div><span style="margin-left:auto;display:flex;gap:46px;align-items:center"><svg width="56" height="40" viewBox="0 0 26 18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="2" width="16" height="14" rx="3"/><path d="M17 7l7-4v12l-7-4z"/></svg><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><svg width="14" height="44" viewBox="0 0 4 16" fill="currentColor"><circle cx="2" cy="2" r="1.6"/><circle cx="2" cy="8" r="1.6"/><circle cx="2" cy="14" r="1.6"/></svg></span></div>
+ <div class="msgs"><div class="dia">AMANHÃ</div><div class="w eu">Chegou! Amei 😍😍<i>10:12 <b>✓✓</b></i></div><div class="w loja"><span class="quem">Juliana · Ateliê Lume</span>Que bom, Bia! Aproveite 💚<i>10:13</i></div></div>
+ <div class="campo2">Mensagem</div><div class="mic"><svg width="54" height="54" viewBox="0 0 24 24" fill="#fff"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12z"/></svg></div></div>
+<div class="cena marca" id="m6"><div class="g1"></div><div class="g2"></div><div class="t">Do comentário…</div></div>
+<div class="cena marca" id="m7"><div class="g1"></div><div class="g2"></div><div class="t"><em>…à venda.</em></div><div class="a">@MALVORA_HUB</div></div>
+
+<div id="tl"><div class="rot" id="rot">1.07</div><div class="trilho"><div class="fita" id="fita"></div></div><div class="cab"></div></div>
+<img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
+<script>
+document.querySelectorAll('.st').forEach(e=>e.replaceWith(document.getElementById('st').content.cloneNode(true)));
+const Q=new URLSearchParams(location.search), THUMB=Q.get('thumb'), $=id=>document.getElementById(id);
+// grade medida no Reel de referência do áudio (@jokoosu_)
+const SEG=[[0,1.07,'c1'],[1.07,2.17,null],[2.17,3.33,'c2'],[3.33,4.53,null],[4.53,5.67,'c3'],[5.67,6.83,null],[6.83,8.07,'c4'],[8.07,9.2,null],
+ [9.2,9.83,'m1'],[9.83,10.43,'m2'],[10.43,11.0,'m3'],[11.0,11.63,'m4'],[11.63,12.23,'m5'],[12.23,12.83,'m6'],[12.83,13.6,'m7']];
+window.SEG=SEG; window.DUR=13.6;
+const PX=300, fita=$('fita');
+SEG.forEach(g=>{if(!g[2])return;const c=document.createElement('div');c.className='clip';c.style.left=(g[0]*PX)+'px';c.style.width=((g[1]-g[0])*PX-4)+'px';
+ c.style.backgroundImage=`url(thumbs/${g[2]}.png)`;c.innerHTML='<div class="alca" style="left:-2px"></div><div class="alca" style="right:-2px"></div>';fita.appendChild(c)});
+window.render=t=>{
+ if(THUMB){$('tl').style.display='none';$('dagua').style.display='none'}
+ const g=SEG.find(s=>t>=s[0]&&t<s[1])||SEG[SEG.length-1], tl=t-g[0];
+ document.querySelectorAll('.cena').forEach(c=>c.style.display='none'); if(g[2])$(g[2]).style.display='block';
+ $('rot').textContent=(g[1]-g[0]).toFixed(2); fita.style.transform=`translateX(${390-t*PX}px)`;
+ // sem animação "desenhada": o comentário novo só aparece (como no app) e a foto tem um leve movimento de câmera
+ if(g[2]==='c1')$('novo').style.display=(THUMB||tl>=0.25)?'flex':'none';
+ if(g[2]==='m4')$('m4').style.backgroundSize=`${(1.25+0.15*tl)*100}% auto`;
+};
+render(0);
+</script></body></html>

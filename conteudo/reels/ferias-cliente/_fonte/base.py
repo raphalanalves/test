@@ -3,22 +3,27 @@
 import os, json, math, subprocess, shutil
 from PIL import Image
 FPS=30
-SEG=[(0,6.6,'play',0,6.6),(6.6,7.45,'freeze',6.6,None),(7.45,9.05,'rev',6.6,4.2),
- (9.05,16.52,'freeze',4.2,'dono'),(16.52,19.15,'play',4.2,13.5),(19.15,21.75,'freeze',13.5,'sec'),(21.75,22.25,'play',13.5,15.0),(22.25,24.55,'freeze',15.0,'time'),(24.55,27.75,'play',15.0,24.0),(27.75,32.45,'play',24.0,31.05)]
+SEG=[(0,6.0,'play',0,6.0),(6.0,7.2,'out',6.0,6.6),(7.2,8.5,'freeze',6.6,None),(8.5,10.2,'inout',6.6,4.2),
+ (10.2,17.67,'freeze',4.2,'dono'),(17.67,20.3,'inout',4.2,13.5),(20.3,22.9,'freeze',13.5,'sec'),(22.9,23.4,'inout',13.5,15.0),(23.4,25.7,'freeze',15.0,'time'),(25.7,28.9,'inout',15.0,24.0),(28.9,33.6,'play',24.0,31.05)]
 ALVO={'dono':(165,684,70),'sec':(556,591,60),'time':(497,513,110)}
 ZMAX={'dono':1.22,'sec':1.30,'time':1.22}
 if not os.path.isdir('src'):
     os.makedirs('src'); subprocess.run(['ffmpeg','-v','error','-i','original.mp4','-t','31.5','-vf','fps=30,crop=1080:1260:0:660','-q:v','2','src/%05d.jpg'],check=True)
 N=len(os.listdir('src'))
 shutil.rmtree('quadros-base',ignore_errors=True); os.makedirs('quadros-base')
-fr=lambda t: Image.open(f"src/{min(N,max(1,int(round(t*FPS))+1)):05d}.jpg")
+def fr(t):
+    x=t*FPS; a=int(math.floor(x)); w=x-a
+    A=Image.open(f"src/{min(N,max(1,a+1)):05d}.jpg")
+    if w<0.05: return A
+    B=Image.open(f"src/{min(N,max(1,a+2)):05d}.jpg"); return Image.blend(A,B,w)
 ease=lambda x: 0.5-0.5*math.cos(math.pi*min(1,max(0,x)))
 pos={}
 total=int(round(SEG[-1][1]*FPS))
 for i in range(total):
     t=i/FPS; g=next(s for s in SEG if s[0]<=t<s[1]); a,b,m=g[0],g[1],g[2]; k=(t-a)/(b-a)
     if m=='play': im=fr(g[3]+(g[4]-g[3])*k)
-    elif m=='rev': im=fr(g[3]+(g[4]-g[3])*k)
+    elif m=='out': im=fr(g[3]+(g[4]-g[3])*(1-(1-k)**2))      # desacelera até parar
+    elif m=='inout': im=fr(g[3]+(g[4]-g[3])*ease(k))         # sai e chega devagar
     else: im=fr(g[3])
     if m=='freeze' and g[4]:
         tx,ty,r=ALVO[g[4]]; s=1+(ZMAX[g[4]]-1)*ease(min(1,(t-a)/1.6))

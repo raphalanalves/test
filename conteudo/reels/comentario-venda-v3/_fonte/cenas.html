@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Inter}
+.cena{position:absolute;inset:0;display:none;overflow:hidden}
+.foto{position:absolute;inset:0;background:#EEE6DA url(bolsa.jpg) center 42%/cover no-repeat}
+.escurece{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.05) 40%,rgba(0,0,0,.55))}
+/* etiqueta do canal (onde a conversa está) */
+.canal{position:absolute;left:0;right:0;top:700px;text-align:center}
+.canal span{display:inline-flex;align-items:center;gap:14px;font:800 38px Inter;color:#fff;background:rgba(0,0,0,.55);padding:12px 28px;border-radius:999px;backdrop-filter:blur(6px)}
+.canal img{width:44px;height:44px}
+/* cartão de comentário grande */
+.com{position:absolute;left:80px;right:80px;top:800px;background:#fff;border-radius:40px;padding:34px 38px;display:flex;gap:26px;align-items:center;box-shadow:0 30px 90px rgba(0,0,0,.45);transform-origin:50% 100%}
+.av{width:96px;height:96px;border-radius:50%;background:#F3E9DC;display:flex;align-items:center;justify-content:center;font:800 38px Inter;color:#1a1a1a;flex:none;box-shadow:0 0 0 5px #fff,0 0 0 9px #C9A86A}
+.com .u{font:700 32px Inter;color:#8a8a8f}
+.com .x{font:800 66px/1.1 Inter;color:#111}
+/* bolhas grandes */
+.fundo-dm{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,#2a1d4a,#0a0812 70%)}
+.fundo-wa{position:absolute;inset:0;background:#0B141A}
+.fundo-wa:after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(0,168,132,.22),transparent 60%)}
+.big{position:absolute;left:90px;right:90px;top:820px;border-radius:44px;padding:36px 42px;font:800 70px/1.12 Inter;color:#fff;box-shadow:0 30px 90px rgba(0,0,0,.5);transform-origin:0 100%}
+.big.dm{background:#262626;border-bottom-left-radius:12px}
+.big.wa{background:#202C33;border-top-left-radius:12px}
+.big small{display:block;font:700 30px Inter;color:#53BDEB;margin-bottom:10px}
+.link{margin-top:22px;background:#1a262d;border-radius:24px;padding:22px;display:flex;gap:22px;align-items:center}
+.link .ic{width:120px;height:120px;border-radius:18px;background:url(bolsa.jpg) center/cover;flex:none}
+.link b{display:block;font:700 38px Inter}.link span{font:500 32px Inter;color:#8696A0}
+.mini{position:absolute;left:90px;top:1270px;width:300px;height:400px;border-radius:30px;background:url(bolsa.jpg) center/cover;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+/* sequência rápida */
+.pg{background:radial-gradient(circle at 50% 42%,#0f5a45,#03130d 72%)}
+.pg .ok{position:absolute;left:340px;top:640px;width:400px;height:400px;border-radius:50%;background:#00C389;display:flex;align-items:center;justify-content:center;font:900 250px Inter;color:#fff;box-shadow:0 0 160px rgba(0,195,137,.6)}
+.pg h2{position:absolute;left:0;right:0;top:1110px;margin:0;text-align:center;font:900 84px Inter;color:#fff}
+.portal{background:#0B0B13}
+.portal .card{position:absolute;left:90px;right:90px;top:700px;background:#151623;border:3px solid rgba(0,212,170,.55);border-radius:44px;padding:50px 56px;color:#fff;box-shadow:0 30px 90px rgba(0,0,0,.6)}
+.portal .top{font:700 30px Inter;color:#8e91a0;letter-spacing:3px}
+.portal h3{margin:14px 0 20px;font:900 96px Inter}
+.portal .l{font:600 44px Inter;color:#C9CBD6;border-top:1px solid #262838;padding-top:20px}
+.portal .l b{color:#00D4AA}
+.selo{position:absolute;left:0;right:0;top:780px;text-align:center;font:400 250px/1 'Bebas Neue';color:#fff;letter-spacing:6px;text-shadow:0 10px 50px rgba(0,0,0,.6);transform:rotate(-7deg)}
+.marca{background:#0B0B13}
+.marca .g1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,170,.16),transparent 62%);right:-520px;top:-300px}
+.marca .g2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.2),transparent 62%);left:-500px;bottom:-300px}
+.marca .t{position:absolute;left:80px;right:80px;top:760px;text-align:center;font:900 120px/1.04 Inter;color:#fff}
+.marca .t em{font-style:normal;background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.marca .a{position:absolute;left:0;right:0;top:1130px;text-align:center;font:400 64px 'Bebas Neue';letter-spacing:5px;color:#fff}
+/* linha do tempo pequena no alto (estilo do exemplo) */
+#tl{position:absolute;left:0;right:0;top:330px;height:190px;z-index:40}
+#tl .rot{position:absolute;left:50%;top:0;transform:translateX(-50%);font:700 34px Inter;color:#fff;background:#E0283C;padding:6px 16px;border-radius:10px}
+#tl .trilho{position:absolute;left:150px;width:780px;top:70px;height:110px;background:rgba(10,10,12,.9);border-radius:12px;overflow:hidden}
+#tl .fita{position:absolute;top:8px;height:94px;left:0}
+#tl .clip{position:absolute;top:0;height:94px;border-radius:10px;background-size:53px 94px;background-repeat:repeat-x}
+#tl .alca{position:absolute;top:26px;width:30px;height:42px;background:#fff;border-radius:9px;display:flex;align-items:center;justify-content:center}
+#tl .alca:after{content:'';width:5px;height:20px;background:#111;border-radius:3px}
+#tl .cab{position:absolute;left:538px;width:4px;top:56px;height:138px;background:#fff;border-radius:2px}
+#dagua{position:absolute;top:84px;right:56px;width:96px;opacity:.75;z-index:50}
+</style></head><body>
+<div class="cena" id="c1"><div class="foto"></div><div class="escurece"></div>
+ <div class="canal"><span>💬 Comentário</span></div>
+ <div class="com" id="c1b"><div class="av">B</div><div><div class="u">bia.santos</div><div class="x">Quanto tá? 😍</div></div></div></div>
+<div class="cena" id="c2"><div class="foto" style="filter:brightness(.75)"></div><div class="escurece"></div>
+ <div class="canal"><span>💬 Resposta na hora</span></div>
+ <div class="com" id="c2b"><div class="av">AL</div><div><div class="u">atelie.lume</div><div class="x" style="font-size:56px">Te chamei no direct 💌</div></div></div></div>
+<div class="cena" id="c3"><div class="fundo-dm"></div>
+ <div class="canal"><span>📩 Direct</span></div>
+ <div class="big dm" id="c3b">R$ 2.890<br>em até 10x 😊</div></div>
+<div class="cena" id="c4"><div class="fundo-wa"></div>
+ <div class="canal"><span><img src="whatsapp.svg">WhatsApp</span></div>
+ <div class="big wa" id="c4b"><small>Juliana · vendedora</small>Separei a sua! 👇<div class="link"><div class="ic"></div><div><b>Pagamento</b><span>R$ 2.890,00</span></div></div></div></div>
+<div class="cena pg" id="m1"><div class="ok">✓</div><h2>Pago!</h2></div>
+<div class="cena portal" id="m2"><div class="card"><div class="top">MALVORA · CONVERSAS</div><h3>Nova venda ✅</h3><div class="l">Origem: <b>comentário</b></div></div></div>
+<div class="cena" id="m3"><div class="foto"></div><div class="selo">VENDIDA!</div></div>
+<div class="cena" id="m4"><div class="foto" id="m4f"></div></div>
+<div class="cena" id="m5"><div class="fundo-wa"></div><div class="big wa" style="left:auto;right:90px;background:#005C4B;border-radius:44px;border-top-right-radius:12px;transform-origin:100% 100%">Chegou! Amei 😍</div></div>
+<div class="cena marca" id="m6"><div class="g1"></div><div class="g2"></div><div class="t">Do comentário…</div></div>
+<div class="cena marca" id="m7"><div class="g1"></div><div class="g2"></div><div class="t"><em>…à venda.</em></div><div class="a">@MALVORA_HUB</div></div>
+<div id="tl"><div class="rot" id="rot">1.07</div><div class="trilho"><div class="fita" id="fita"></div></div><div class="cab"></div></div>
+<img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
+<script>
+const Q=new URLSearchParams(location.search), THUMB=Q.get('thumb'), $=id=>document.getElementById(id);
+// grade medida no Reel de referência (@jokoosu_): conteúdo / preto / ... / sequência rápida
+const SEG=[[0,1.07,'c1'],[1.07,2.17,null],[2.17,3.33,'c2'],[3.33,4.53,null],[4.53,5.67,'c3'],[5.67,6.83,null],[6.83,8.07,'c4'],[8.07,9.2,null],
+ [9.2,9.83,'m1'],[9.83,10.43,'m2'],[10.43,11.0,'m3'],[11.0,11.63,'m4'],[11.63,12.23,'m5'],[12.23,12.83,'m6'],[12.83,13.6,'m7']];
+window.SEG=SEG; window.DUR=13.6;
+const back=x=>{x=Math.min(1,Math.max(0,x));const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const PX=300, fita=$('fita');
+SEG.forEach(g=>{if(!g[2])return;const c=document.createElement('div');c.className='clip';c.style.left=(g[0]*PX)+'px';c.style.width=((g[1]-g[0])*PX-4)+'px';
+ c.style.backgroundImage=`url(thumbs/${g[2]}.png)`;c.innerHTML='<div class="alca" style="left:-2px"></div><div class="alca" style="right:-2px"></div>';fita.appendChild(c)});
+window.render=t=>{
+ if(THUMB){$('tl').style.display='none';$('dagua').style.display='none'}
+ const g=SEG.find(s=>t>=s[0]&&t<s[1])||SEG[SEG.length-1], tl=t-g[0];
+ document.querySelectorAll('.cena').forEach(c=>c.style.display='none'); if(g[2])$(g[2]).style.display='block';
+ $('rot').textContent=(g[1]-g[0]).toFixed(2); fita.style.transform=`translateX(${390-t*PX}px)`;
+ const pop=(id,t0)=>{const e=$(id);if(!e)return;const k=back((tl-t0)/0.18);e.style.opacity=Math.min(1,Math.max(0,(tl-t0)/0.05));e.style.transform=`scale(${0.7+0.3*k})`};
+ if(g[2]==='c1')pop('c1b',0.08); if(g[2]==='c2')pop('c2b',0.06); if(g[2]==='c3')pop('c3b',0.06); if(g[2]==='c4')pop('c4b',0.06);
+ if(g[2]==='m4')$('m4f').style.transform=`scale(${1.2+0.25*tl})`;
+ if(g[2]==='m1'||g[2]==='m2'||g[2]==='m3'||g[2]==='m6'||g[2]==='m7'){const e=$(g[2]);e.style.transform=`scale(${1.05-0.05*Math.min(1,tl/0.2)})`}
+};
+render(0);
+</script></body></html>

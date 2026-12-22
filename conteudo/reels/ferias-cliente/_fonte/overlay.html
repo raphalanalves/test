@@ -23,7 +23,7 @@ body.fim{background:#0B0B13}
 #icone{position:absolute;left:0;right:0;top:820px;text-align:center;font-size:220px;color:#fff;display:none;text-shadow:0 10px 40px rgba(0,0,0,.6)}
 #flash{position:absolute;left:0;right:0;top:var(--y0);height:1260px;background:#fff;opacity:0}
 #cred{position:absolute;left:0;right:0;top:1604px;text-align:center;font:500 24px Inter;color:rgba(255,255,255,.55)}
-#dagua{position:absolute;top:84px;right:56px;width:84px;opacity:.45}
+#dagua{position:absolute;top:84px;right:56px;width:96px;opacity:.75}
 #fim{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:40px;padding:240px 140px 460px;box-sizing:border-box;text-align:center}
 .glow1{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(0,212,170,.13),transparent 62%);right:-520px;top:-420px}
 .glow2{position:absolute;width:1100px;height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.16),transparent 62%);left:-500px;bottom:-380px}
@@ -40,7 +40,6 @@ body.fim{background:#0B0B13}
 <div id="bolhas"></div>
 <div id="cont"></div>
 <div id="icone"></div>
-<div id="cred">Imagens: @rrdronefloripa · papéis ilustrativos</div>
 <img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
 <div id="fim"><div class="glow1"></div><div class="glow2"></div>
  <div class="t" id="z1">Férias pra você.</div>
@@ -54,21 +53,24 @@ const $=id=>document.getElementById(id), Y0=330, M=new URLSearchParams(location.
 const ease=x=>{x=Math.min(1,Math.max(0,x));return 1-Math.pow(1-x,3)};
 const back=x=>{x=Math.min(1,Math.max(0,x));const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 // legendas de cima [ini, fim, html]
-const CAP=[[0.3,4.6,'Férias da empresa 🏖️'],[8.28,13.77,'O dono? De férias. 😎'],[13.85,16.4,'Mas tem a secretária, né? 🤔'],
+const SH=2.75;
+const CAP=[[0.3,6.6,'Férias da empresa 🏖️'],[8.28,13.77,'O dono? De férias. 😎'],[13.85,16.4,'Mas tem a secretária, né? 🤔'],
  [16.6,19.5,'A secretária? Também. 🍹'],[19.6,21.8,'O time comercial? Idem. 🏐'],[22.0,25.0,'Só que o cliente<br><em>não tira férias.</em> 📲'],[25.2,29.7,'Com a Malvora,<br><em>a IA atende.</em> ✅']];
 // alvos [ini anel, ini rótulo, fim, nome, rótulo, ini notif, texto notif, lado da notif]
 const ALV=[[6.6,8.28,13.77,'dono','O DONO 😎',11.4,'Oi! Vocês estão abertos amanhã?','baixo'],
  [16.5,17.2,19.0,'sec','A SECRETÁRIA 🍹',18.0,'Quero remarcar meu horário 🙏','baixo'],
  [19.6,19.95,21.8,'time','O TIME COMERCIAL 🏐',20.6,'Me passa o orçamento?','baixo']];
 // enxurrada de mensagens (21.8–25)
+CAP.slice(1).forEach(c=>{c[0]+=SH;c[1]+=SH});ALV.forEach(a=>{a[0]+=SH;a[1]+=SH;a[2]+=SH;a[5]+=SH});
 const ENX=['Tem horário amanhã?','Qual o valor? 💸','Vocês entregam?','Oi??','Alguém aí? 😕','Ainda tem disponível?','Aceita Pix?','Abre no sábado?','Quero fechar hoje!','Me responde por favor 🙏'];
 const ENXP=[[60,420],[470,520],[120,640],[600,700],[80,820],[430,900],[150,1020],[560,1080],[60,1180],[380,1240]];
 // respostas da IA (25–29.7): [t pergunta, t resposta, pergunta, resposta, y]
-const RES=[[25.4,25.9,'Oi! Vocês estão abertos amanhã?','Oi! Estamos de recesso até 05/01, mas já consigo agendar pra você 😊',420],
+const RES0=[[25.4,25.9,'Oi! Vocês estão abertos amanhã?','Oi! Estamos de recesso até 05/01, mas já consigo agendar pra você 😊',420],
  [26.7,27.2,'Me passa o orçamento?','Claro! Te mando agora. Qual serviço você quer? ✨',780],
  [27.9,28.4,'Quero remarcar meu horário 🙏','Pronto! Remarquei pra 06/01 às 10h. Até lá! 📅',1110]];
-window.SONS=[[11.4,'notif'],[18.0,'notif'],[20.6,'notif'],...ENX.map((_,i)=>[22.0+i*0.28,'pop']),...RES.flatMap(r=>[[r[0],'pop'],[r[1],'tique']])];
-if(M==='fim'){document.body.classList.add('fim');$('fim').style.display='flex';['cap','anel','rot','notif','bolhas','cont','icone','cred','flash'].forEach(i=>$(i).style.display='none');window.DUR=5.0}
+const RES=RES0.map(r=>[r[0]+SH,r[1]+SH,r[2],r[3],r[4]]);
+window.SONS=[[11.4,'notif'],[18.0,'notif'],[20.6,'notif'],...ENX.map((_,i)=>[22.0+SH+i*0.28,'pop']),...RES.flatMap(r=>[[r[0],'pop'],[r[1],'tique']])];
+if(M==='fim'){document.body.classList.add('fim');$('fim').style.display='flex';['cap','anel','rot','notif','bolhas','cont','icone','flash'].forEach(i=>$(i).style.display='none');window.DUR=5.0}
 else window.DUR=window.DURV;
 const bolhas=$('bolhas');
 window.render=t=>{
@@ -76,8 +78,8 @@ window.render=t=>{
  const f=Math.round(t*30), P=window.POS[f];
  const c=CAP.find(c=>t>=c[0]&&t<c[1]); $('cap').innerHTML=c?'<div>'+c[2]+'</div>':''; if(c){const k=ease((t-c[0])/0.25);$('cap').style.opacity=k;$('cap').style.transform=`translateY(${(1-k)*20}px)`}
  // pausa e volta
- $('icone').style.display=(t>=4.6&&t<6.3)?'block':'none'; $('icone').textContent=t<5.45?'⏸':'⏪';
- $('flash').style.opacity=t>=4.6&&t<4.75?0.5*(1-(t-4.6)/0.15):0;
+ $('icone').style.display=(t>=6.6&&t<9.05)?'block':'none'; $('icone').textContent=t<7.45?'⏸':'⏪';
+ $('flash').style.opacity=t>=6.6&&t<6.75?0.5*(1-(t-6.6)/0.15):0;
  // alvo atual
  const a=ALV.find(a=>t>=a[0]&&t<a[2]); const an=$('anel'),ro=$('rot'),no=$('notif');
  if(a&&P&&P[3]===a[3]){const [x,y,r]=P, k=back((t-a[0])/0.3), pul=1+0.05*Math.sin((t-a[0])*7);
@@ -88,10 +90,10 @@ window.render=t=>{
  }else{an.style.display='none';ro.style.display='none';no.style.display='none'}
  // enxurrada + contador
  bolhas.innerHTML=''; const co=$('cont');
- if(t>=21.8&&t<25.0){ENX.forEach((x,i)=>{const t0=22.0+i*0.28;if(t<t0)return;const d=document.createElement('div');d.className='bol';d.style.display='block';
+ if(t>=21.8+SH&&t<25.0+SH){ENX.forEach((x,i)=>{const t0=22.0+SH+i*0.28;if(t<t0)return;const d=document.createElement('div');d.className='bol';d.style.display='block';
    d.innerHTML=x+'<span class="ponto"></span>';d.style.left=ENXP[i][0]+'px';d.style.top=ENXP[i][1]+'px';const k=back((t-t0)/0.2);d.style.transform=`scale(${0.6+0.4*k})`;bolhas.appendChild(d)});
-  const n=Math.min(37,3+Math.floor(Math.max(0,t-22.0)*12));co.style.display='block';co.classList.remove('ok');co.textContent=`📲 ${n} sem resposta`}
- else if(t>=25.0&&t<29.7){RES.forEach(r=>{if(t<r[0])return;const q=document.createElement('div');q.className='bol';q.style.display='block';q.textContent=r[2];q.style.left='60px';q.style.top=r[4]+'px';
+  const n=Math.min(37,3+Math.floor(Math.max(0,t-22.0-SH)*12));co.style.display='block';co.classList.remove('ok');co.textContent=`📲 ${n} sem resposta`}
+ else if(t>=25.0+SH&&t<29.7+SH){RES.forEach(r=>{if(t<r[0])return;const q=document.createElement('div');q.className='bol';q.style.display='block';q.textContent=r[2];q.style.left='60px';q.style.top=r[4]+'px';
    q.style.transform=`scale(${0.6+0.4*back((t-r[0])/0.2)})`;bolhas.appendChild(q);
    if(t>=r[1]){const s=document.createElement('div');s.className='resp';s.style.display='block';s.innerHTML=`<small>IA DA EMPRESA</small>${r[3]}<i>agora ✓✓</i>`;s.style.right='60px';s.style.top=(r[4]+110)+'px';
     s.style.transform=`scale(${0.6+0.4*back((t-r[1])/0.22)})`;bolhas.appendChild(s)}});

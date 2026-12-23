@@ -161,3 +161,19 @@ Estrutura (pensada primeiro para o celular):
 - Preço sempre com as condições do teste e "mensalidade conforme o plano, no cartão".
 - Consentimento não vem marcado. A privacidade diz para que serve o WhatsApp (contato sobre a Malvora).
 - O texto de preço e cancelamento da página passa pela skill `conformidade-consumidor-assinatura` antes de subir.
+
+---
+
+## Estado em 23/12/2026 (conta criada)
+- **Conta:** "Malvora Hub" (705-009-5486), perfil de pagamento **Empresa (CNPJ)**, pré-pago por Pix. O primeiro Pix foi
+  de R$ 50 e aparece como pagamento de R$ 40 (diferença a confirmar). Saldo disponível R$ 0,00 em 23/12 (processando?).
+- **Campanha:** "Pesquisa · IA WhatsApp · Beleza · Jan", **PAUSADA**, R$ 0,00 gastos.
+  - Configuração: só Pesquisa; SP 40 km e Campinas 25 km com "Presença"; 18 palavras (frase e exata); 13 títulos e 3
+    descrições sem preço; Maximizar cliques com CPC máximo de R$ 3; R$ 20/dia; horários seg a sex 10–14 e 19–22, sáb 10–14;
+    24 negativas; recursos automáticos desligados; recurso de telefone removido.
+  - A data de início ficou 23/12, porque o Google trava o campo depois do envio. A campanha começa quando for **ativada
+    em 05/01/2027**.
+  - Idioma: o campo não aparece na campanha (provavelmente automático).
+  - Meta "Leads de chamada": veio do telefone e deve sair.
+- **Acesso:** malvorahub@gmail.com convidado como administrador (pendente de aceite).
+- **Recusado:** termos de gravação de chamadas.

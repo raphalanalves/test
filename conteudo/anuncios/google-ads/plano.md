@@ -174,6 +174,9 @@ Estrutura (pensada primeiro para o celular):
   - A data de início ficou 23/12, porque o Google trava o campo depois do envio. A campanha começa quando for **ativada
     em 05/01/2027**.
   - Idioma: o campo não aparece na campanha (provavelmente automático).
-  - Meta "Leads de chamada": veio do telefone e deve sair.
+  - Meta "Leads de chamada": o Google exige ao menos uma meta, então ela fica até existir a conversão real ("Começou o
+    teste" ou "Clicou no WhatsApp"). Com "Maximizar cliques", ela não muda os lances.
+- **Regra automática "Ativar Pesquisa 05/01":** ativa só esta campanha, uma vez, em 05/01/2027, entre 10h e 11h. Antes disso
+  é preciso haver saldo (Pix de janeiro, cerca de R$ 600 para o mês).
 - **Acesso:** malvorahub@gmail.com convidado como administrador (pendente de aceite).
 - **Recusado:** termos de gravação de chamadas.

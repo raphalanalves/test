@@ -1,23 +1,57 @@
-# Retrospectiva Malvora 2026 · roteiro v1 (rascunho para aprovação)
+# Retrospectiva Malvora 2026 · roteiro v2 (rascunho para aprovação)
+
+**Pedido do Rapha (31/12):**
+- usar o material sortido de todos os clientes, sem ordem por cliente;
+- mostrar o entrosamento e o atendimento da Malvora;
+- contar o ano todo: a criação da empresa em janeiro, as portas abertas em outubro e os laços com os clientes desde o
+  início;
+- é um vídeo de fechamento.
 
 **Duração:** cerca de 60 s, vertical 1080×1920.
-**Áudio:** só a narração da Carla (ElevenLabs) e a trilha própria (ElevenLabs), sem áudio original dos vídeos. A trilha
+**Áudio:** só a narração da Carla (ElevenLabs) e uma trilha própria (ElevenLabs), sem nenhum áudio original. A trilha
 é gerada depois da narração, no tamanho e nas viradas dela.
 **Brutos:** em `_brutos/`, fora do git, porque mostram rostos de clientes e do time.
 
-| Tempo | Bloco | Imagem | Carla (narração) | Música |
+## O que as retrospectivas que engajam têm em comum (pesquisa de 31/12) e como entra aqui
+1. **Abrir com o melhor momento, não com a logo.** Entra assim: o vendedor da AM3 com o carro de laço e o sorriso da
+   Roseli, em câmera lenta, logo no primeiro segundo.
+2. **Uma linha do tempo visível dá a sensação de caminho e segura a atenção até o fim.** Entra assim: o selo
+   "JAN → OUT → DEZ" no canto, avançando com a história, inspirado no contador "0X / 08" da referência analisada em
+   24/12.
+3. **Uma voz humana conduzindo** (a agência iD/TBWA fez a retrospectiva com a voz da CEO). Entra assim: a voz da Carla,
+   com pausas.
+4. **Bastidores junto com o resultado,** com pessoas e não com gráficos. Entra assim: o time gravando e rindo com os
+   clientes, intercalado com os espaços deles.
+5. **Câmera lenta nos rostos e corte rápido no refrão.** Entra assim: cortes na batida na montagem e câmera lenta nos
+   sorrisos.
+6. **Fechar agradecendo e dizendo uma coisa só sobre o ano seguinte.** Na legenda, uma pergunta simples.
+7. **Postar entre o Natal e o Ano Novo, ou na primeira semana de janeiro.** Entra assim: 01/01 ou 02/01, à noite.
+
+## Roteiro
+| Tempo | Selo | Imagem (sortida) | Carla | Música |
 |---|---|---|---|---|
-| 0–4 s | Gancho | v09: escada e pista de LED acendendo | "Esse foi o nosso 2026." | Batida seca e silêncio |
-| 4–16 s | O time | f04 (evento), f02 (trabalho em campo), v05 e v06 (gravando com o estabilizador), v07 (risada no tripé), f03 (chocolate) | "Um time pequeno, que aprendeu junto, gravou em salão, barbearia e loja, e acreditou que atender bem não tem hora pra acabar." | Crescendo |
-| 16–34 s | Os clientes | Um corte por batida: v01 (barbearia de Natal), v02 (KJ Beauty), v03 (recepção e sala de espera), v08 e v10 (espaço com jardim e pista), v11 (entrada da AM3 Veículos com o neon) | "E do outro lado, gente que abriu as portas pra gente. Barbearias, salões, clínicas, coworking, loja de carro. Cada um confiou o seu WhatsApp, e o seu cliente, à Malvora." | Refrão animado |
-| 34–38 s | A prova | v11: vendedor da AM3 com o carro de laço vermelho (zoom tira a legenda deles) | "E cliente bem atendido… volta. E compra." | Batida forte |
-| 38–45 s | Depoimento | v12: Roseli (Villa) falando, em plano limpo, sem som, com legenda: "Ganhei um presente: tempo." | (Carla em silêncio) | A música recua |
-| 45–48 s | Respiro | f05: risada na poltrona de massagem | "Teve muito trabalho… e um pouco de descanso também." | Pausa e volta |
-| 48–60 s | Fecho | f01 (foto de Natal com 5 pessoas) → símbolo da Malvora | "Obrigado a cada cliente e a cada pessoa desse time. Em 2027, a gente continua do seu lado." | Final cheio e fim suave |
+| 0–3 s | 2026 | Câmera lenta: AM3, o carro de laço vermelho (zoom tira a legenda deles), e a Roseli sorrindo (v12) | "Tem coisa que não cabe em relatório." | Nota longa e respiração |
+| 3–14 s | JAN | f04 (evento), f03 (chocolate), f02 (notebooks em campo), telas do portal e do WhatsApp sendo construídas | "Em janeiro, era só uma ideia e um time pequeno, acreditando que nenhum cliente deveria ficar sem resposta." | Crescendo suave |
+| 14–18 s | OUT | v09: escada e pista de LED acendendo (as portas se abrindo) | "Em outubro… a gente abriu as portas." | Virada para o refrão |
+| 18–40 s | OUT → DEZ | Montagem sortida, um corte por batida, alternando bastidor e cliente: v05 (estabilizador), v02 (KJ Beauty), v07 (risada no tripé), v01 (barbearia de Natal), v11 (neon da AM3), v06 (gravação na barbearia), v03 (recepção e sala de espera), v08 e v10 (espaço com jardim), v04 (conversa na barbearia, sem som) | "E aí tudo ganhou rosto. Barbearia, salão, clínica, coworking, loja de carro… Cada visita, cada gravação, cada conversa virou parceria." | Refrão animado |
+| 40–46 s | DEZ | v12: a Roseli falando, plano limpo, sem som, com a legenda "Ganhei um presente: tempo." | (silêncio) | A música recua, só piano e batida |
+| 46–49 s | DEZ | f05: risada na poltrona de massagem | "Teve muito trabalho… e um pouco de descanso também." | Pausa e volta |
+| 49–60 s | 2027 | f01 (foto de Natal com 5 pessoas), depois o símbolo da Malvora | "A cada cliente que confiou na gente, e a cada pessoa desse time: obrigado. Em 2027, seguimos juntos." | Final cheio e fim suave |
 
-**Contagem:** cerca de 85 palavras, com pausas, para caber nos 60 s sem pressa.
+**Contagem:** cerca de 90 palavras, com pausas.
+**Legenda (rascunho):** "De uma ideia em janeiro às portas abertas em outubro. Obrigado a cada cliente que virou
+parceiro. Qual foi o seu momento com a Malvora em 2026? 💚💜"
 
-## A confirmar com o Rapha
-- O nome do estabelecimento de v01, v03, v08 e v10. Se v03 e f01 são da Villa (mesma decoração de Natal).
-- Se v04 (homem falando na barbearia) entra: sem áudio, só com uma frase dele em legenda.
-- A autorização de cada cliente e de cada pessoa do time para aparecer. AM3 e Villa já autorizaram.
+## Material
+**Já temos:**
+- AM3 Veículos: post de 16/11, autorizado;
+- Villa: depoimento bruto da Roseli, autorizado;
+- KJ Beauty, as barbearias e os espaços de v01 a v10;
+- 5 fotos do time.
+
+**Seria bom ter (opcional):** alguma coisa do começo do ano, como o primeiro protótipo, a primeira logo, uma foto de
+reunião, um print antigo. Sem isso, o bloco de janeiro usa as fotos do time e telas do portal recriadas.
+
+## A confirmar
+- A autorização de cada pessoa do time e dos clientes que aparecem, além da AM3 e da Villa.
+- Se v03 e f01 são da Villa (mesma decoração de Natal), para o fecho não citar errado.

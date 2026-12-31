@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Monta a base visual da retrospectiva 2026 (sem áudio), com cortes na batida da trilha A.
 
-Batida da trilha A: 120 BPM, tempos em 0,04 + 0,5·k s. Saída: base.mp4 (1080x1920, 30 fps, 61 s).
+Batida da trilha A: 120 BPM, tempos em 0,04 + 0,5·k s. Saída: base.mp4 (1080x1920, 30 fps, 62 s).
 Uso: python3 base.py
 """
 import os
@@ -56,7 +56,7 @@ EDL = [
     (3.50, 'fotos/p05.jpg', 0, 1, None, ''),
     # 2027 · fecho
     (7.20, 'fotos/p01.jpg', 0, 1, None, 'branco'),
-    (4.76, 'cor', 0, 1, None, ''),  # fundo do cartão final
+    (5.76, 'cor', 0, 1, None, ''),  # a cena dos fogos (final.html) entra por cima em 55,54 s
 ]
 
 

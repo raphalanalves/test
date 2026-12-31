@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#05060B}canvas{position:absolute;inset:0}
+#v{position:absolute;left:0;right:0;top:1060px;height:460px;background:radial-gradient(60% 50% at 50% 50%,rgba(6,7,13,.6),rgba(6,7,13,0))}
+.t{position:absolute;left:0;right:0;text-align:center}
+.g{background:linear-gradient(90deg,#1FE0B8,#9484FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+#pr{position:absolute;inset:0;background:#05060B;opacity:0}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas><div id="v"></div>
+<div class="t" id="t1" style="top:1186px;font:400 142px/1 'Bebas Neue';letter-spacing:4px;color:#fff">Obrigado, <span class="g">2026</span></div>
+<div class="t" id="t2" style="top:1342px;font:600 42px Inter;color:#F0F1F7;text-shadow:0 2px 14px rgba(0,0,0,.8)">Em 2027, seguimos juntos.</div>
+<div class="t" id="t3" style="top:1420px;font:600 32px Inter;color:#C6CAD8;text-shadow:0 2px 14px rgba(0,0,0,.9)">@malvora_hub</div><div id="pr"></div>
+<script>
+// Cena final: tempo local 0 = 55,54 s do vídeo. Batidas a cada 0,5 s (0,5 = 56,04 s).
+window.DUR=6.46;
+const x=document.getElementById('c').getContext('2d'),W=1080,H=1920;
+const cheio=new Image(),vazio=new Image();cheio.src='ceu-final.jpg';vazio.src='ceu-vazio.jpg';window.PRONTO=Promise.all([cheio.decode(),vazio.decode()]);
+const mk=document.createElement('canvas');mk.width=W/2;mk.height=H/2;const m=mk.getContext('2d');
+const of=document.createElement('canvas');of.width=W;of.height=H;const o=of.getContext('2d');
+let S;const R=()=>{S=(S*1664525+1013904223)>>>0;return S/4294967296},rr=(a,b)=>a+(b-a)*R(),ng=()=>(R()+R()+R()-1.5)/1.5;
+const cl=v=>Math.max(0,Math.min(1,v)),lin=(t,a,b)=>cl((t-a)/(b-a)),sv=v=>v*v*(3-2*v);
+const TE=[70,235,195],VI=[165,120,255],OU=[255,226,176];
+// estouros: x, y, raio, cor, instante, origem do foguete (null = sem foguete)
+const T=[545,348],E=[250,867],D=[831,868],C=[546,686];
+const EST=[[...T,335,TE,.5,560],[...E,300,TE,1.0,330],[...D,300,VI,1.5,760],[...C,125,VI,2.0,null],
+ [160,296,140,OU,2.5,null],[957,278,135,OU,2.75,null],[108,1196,115,OU,3.0,null],[1008,1218,115,OU,3.25,null]];
+// linhas do símbolo: pontos, início, fim, largura da revelação
+const arc=[[903,492],[868,430],[800,372],[705,342],[600,333],[480,356],[375,412],[300,510],[258,630],[258,757],[285,825],[322,890],[390,968],[495,1032],[615,1054],[735,1035],[818,997],[866,964]];
+const LN=[[[T,E],1.1,2.0,44],[[T,D],1.6,2.3,44],[[E,D],1.75,2.5,44],[[[428,582],C],2.0,2.4,34],[[[669,585],C],2.0,2.4,34],[arc,2.1,3.3,46]];
+function ao(p,u){let L=[0];for(let i=1;i<p.length;i++)L.push(L[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]));const d=u*L[L.length-1];let i=1;while(i<p.length-1&&L[i]<d)i++;const k=(d-L[i-1])/(L[i]-L[i-1]);return[p[i-1][0]+(p[i][0]-p[i-1][0])*k,p[i-1][1]+(p[i][1]-p[i-1][1])*k]}
+const ponto=(a,b,r,c,al)=>{if(al<=.01)return;const g=x.createRadialGradient(a,b,0,a,b,r*3.4);g.addColorStop(0,`rgba(255,250,240,${al})`);g.addColorStop(.3,`rgba(${c},${al*.65})`);g.addColorStop(1,`rgba(${c},0)`);x.fillStyle=g;x.beginPath();x.arc(a,b,r*3.4,0,7);x.fill()};
+function render(t){
+ const z=1.0+.045*sv(t/DUR);x.setTransform(1,0,0,1,0,0);x.globalCompositeOperation='source-over';x.globalAlpha=1;
+ x.setTransform(z,0,0,z,540*(1-z),900*(1-z));x.drawImage(vazio,0,0,W,H);
+ // máscara: círculos dos estouros + linhas que se desenham; no fim, a cena inteira
+ m.setTransform(1,0,0,1,0,0);m.clearRect(0,0,W/2,H/2);m.setTransform(.5,0,0,.5,0,0);m.globalCompositeOperation='source-over';
+ for(const [a,b,r,,t0] of EST){const p=lin(t,t0,t0+.95);if(p<=0)continue;const q=r*(1-Math.pow(1-p,3))*1.12+1,g=m.createRadialGradient(a,b,0,a,b,q);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(.8,'rgba(0,0,0,1)');g.addColorStop(1,'rgba(0,0,0,0)');m.fillStyle=g;m.beginPath();m.arc(a,b,q,0,7);m.fill()}
+ // enquanto a linha não foi desenhada, ela some da área já aberta pelos estouros
+ for(const [p,a,b,w] of LN){const u=lin(t,a,b);if(u<1){m.globalCompositeOperation='destination-out';m.lineCap='butt';m.lineJoin='round';m.lineWidth=w*.3;m.strokeStyle='rgba(0,0,0,.5)';m.filter='blur(4px)';m.beginPath();let on=false;for(let i=0;i<=60;i++){const s=u+(1-u)*i/60,q=ao(p,s);if([T,E,D].some(n=>Math.hypot(q[0]-n[0],q[1]-n[1])<56)){on=false;continue}on?m.lineTo(...q):m.moveTo(...q);on=true}m.stroke();m.filter='none';m.globalCompositeOperation='source-over'}}
+ for(const [p,a,b,w] of LN){const u=lin(t,a,b);if(u<=0)continue;m.strokeStyle='#000';m.lineCap='round';m.lineJoin='round';m.lineWidth=w;m.filter='blur(5px)';m.beginPath();for(let i=0;i<=50;i++){const q=ao(p,u*i/50);i?m.lineTo(...q):m.moveTo(...q)}m.stroke();m.filter='none'}
+ const tudo=sv(lin(t,3.1,4.1));if(tudo>0){m.fillStyle=`rgba(0,0,0,${tudo})`;m.fillRect(0,0,W,H)}
+ o.setTransform(1,0,0,1,0,0);o.globalCompositeOperation='source-over';o.clearRect(0,0,W,H);o.drawImage(mk,0,0,W,H);o.globalCompositeOperation='source-in';o.drawImage(cheio,0,0,W,H);x.drawImage(of,0,0);
+ x.globalCompositeOperation='lighter';
+ // foguetes subindo
+ EST.forEach(([a,b,,c,t0,ox],i)=>{if(ox==null)return;const ini=t0-.62;if(t<ini||t>t0+.35)return;S=900+i;const fx=u=>ox+(a-ox)*u+Math.sin(u*9)*5*(1-u),fy=u=>1420+(b-1420)*(1-Math.pow(1-u,1.7));const u=lin(t,ini,t0),fim=1-lin(t,t0,t0+.35);
+  for(let k=0;k<70;k++){const v=u-k*.0065;if(v<0)break;const al=Math.pow(1-k/70,1.6)*fim;ponto(fx(v)+ng()*k*.09,fy(v)+k*.25,2.6*(1-k/85),OU,al*.8)}if(u<1)ponto(fx(u),fy(u),5.5,OU,1)});
+ // clarão e faíscas de cada estouro
+ let luz=0;EST.forEach(([a,b,r,c,t0],i)=>{const d=t-t0;if(d<0||d>1.5)return;const f=Math.exp(-d*6);if(i<4)luz=Math.max(luz,f*(i<3?1:.4));
+  const g=x.createRadialGradient(a,b,0,a,b,r*1.7);g.addColorStop(0,`rgba(255,250,238,${f*.9})`);g.addColorStop(.12,`rgba(${c},${f*.55})`);g.addColorStop(1,`rgba(${c},0)`);x.fillStyle=g;x.fillRect(a-r*1.7,b-r*1.7,r*3.4,r*3.4);
+  S=40+i*17;const n=i<3?110:44;for(let k=0;k<n;k++){const an=k/n*6.283+rr(-.05,.05),L=r*rr(.72,1.06),p=1-Math.pow(1-cl(d/.95),3),al=(1-lin(d,.45,1.25))*.95,X=a+Math.cos(an)*L*p,Y=b+Math.sin(an)*L*p+34*d*d;if(al<=0)continue;const p2=1-Math.pow(1-cl((d-.09)/.95),3);x.strokeStyle=`rgba(${c},${al*.55})`;x.lineWidth=1.7;x.beginPath();x.moveTo(a+Math.cos(an)*L*p2,b+Math.sin(an)*L*p2+34*d*d);x.lineTo(X,Y);x.stroke();ponto(X,Y,2.3,c,al)}});
+ // ponta acesa das linhas e brasas que caem delas
+ LN.forEach(([p,a,b],i)=>{const u=lin(t,a,b);if(u>0&&u<1){const q=ao(p,u);ponto(q[0],q[1],8,OU,1);S=Math.round(t*30)*31+i;for(let k=0;k<16;k++)ponto(q[0]+ng()*30,q[1]+ng()*30+6,rr(.8,2),OU,rr(.3,.95))}
+  S=300+i*7;const n=i==5?70:i<3?42:12;for(let k=0;k<n;k++){const s=R(),q=ao(p,s),nasce=a+(b-a)*s+rr(0,2.6),vx=ng()*16,v=rr(.8,1.5),d=t-nasce;if(d<0||d>v)continue;ponto(q[0]+vx*d,q[1]+16*d+34*d*d,rr(.8,1.6),OU,(1-d/v)*.85)}
+  // cintilação
+  if(u>=1){S=Math.floor(t*15)*97+i;for(let k=0;k<(i==5?16:9);k++){const q=ao(p,R());ponto(q[0]+ng()*5,q[1]+ng()*5,rr(.9,2),OU,rr(.25,.9))}}});
+ // luz dos fogos na multidão
+ if(luz>.02){o.globalCompositeOperation='source-over';o.clearRect(0,0,W,H);const g=o.createLinearGradient(0,1330,0,1560);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'#000');o.fillStyle=g;o.fillRect(0,1330,W,H-1330);o.globalCompositeOperation='source-in';o.drawImage(cheio,0,0,W,H);x.globalAlpha=luz*.38;x.drawImage(of,0,0);x.globalAlpha=1}
+ x.setTransform(1,0,0,1,0,0);
+ const a1=sv(lin(t,.62,1.1)),a2=sv(lin(t,1.75,2.2)),a3=sv(lin(t,3.6,4.1));
+ v.style.opacity=a1;t1.style.opacity=a1;t1.style.transform=`translateY(${(1-a1)*24}px)`;t2.style.opacity=a2;t2.style.transform=`translateY(${(1-a2)*18}px)`;t3.style.opacity=a3;
+ pr.style.opacity=lin(t,DUR-.5,DUR-.03);
+}
+</script></body></html>

@@ -35,7 +35,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:transpa
 <div id="fim"><img src="file:///home/user/test/conteudo/portal-por-dentro/_fonte/marca/simbolo-principal.png">
  <h1>Obrigado, 2026.</h1><p id="f2">Em 2027, seguimos juntos.</p><span id="f3">@malvora_hub</span></div>
 <script>
-window.DUR=61;
+window.DUR=62;
 // frases da Carla: [posição no vídeo, início da frase no take] e os trechos [início, fim, texto] em tempo do take
 const FR=[[0.4,0.00,[[0.08,1.62,'Tem coisa que não cabe'],[1.62,2.68,'em relatório.']]],
  [3.6,2.98,[[3.02,3.9,'Em janeiro,'],[3.9,5.54,'era só uma ideia…'],[5.54,6.76,'e um time pequeno,'],[6.76,8.6,'acreditando que nenhum cliente'],[8.6,10.32,'deveria ficar sem resposta.']]],
@@ -65,7 +65,7 @@ function render(t){
  // cartão opaco do 1º ao último quadro do depoimento: cobre a legenda gravada
  const ci=(t>=38.02&&t<45.53)?1:0; $('cit').style.opacity=ci; $('cit').style.transform=`scale(${1.03-0.03*suave(lin(t,38.04,38.3))})`;
  $('tp').style.opacity=lin(t,43.04,43.2);
- $('fim').style.opacity=suave(lin(t,FIM,FIM+0.6));
+ $('fim').style.opacity=0; // o final agora é a cena dos fogos (final.html)
  $('f2').style.opacity=suave(lin(t,56.2,56.7)); $('f3').style.opacity=suave(lin(t,57.8,58.3));
 }
 render(0);

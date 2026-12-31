@@ -1,29 +1,57 @@
 <!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
 <style>
-html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter;background:#0B0B13}
-.luz{position:absolute;border-radius:50%;filter:blur(120px)}
-svg{position:absolute;inset:0}
-.f{position:absolute;width:446px;height:566px;background:#FAFAFC;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.6);transform-origin:50% 0}
-.f div{position:absolute;left:20px;right:20px;top:20px;height:392px;background-repeat:no-repeat}
-.f b{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font:400 176px/1 'Bebas Neue';height:160px;background:linear-gradient(90deg,#00A98A 30%,#6A55E8 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.f i{position:absolute;left:50%;top:-34px;width:26px;height:66px;margin-left:-13px;border-radius:5px;background:linear-gradient(90deg,#00D4AA,#7B68EE);box-shadow:0 4px 10px rgba(0,0,0,.45)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#07070D;font-family:Inter}
+canvas{position:absolute;inset:0;width:1080px;height:1920px}
 .t{position:absolute;left:0;right:0;text-align:center}
-.bb{font:400 124px/.94 'Bebas Neue';letter-spacing:1px;color:#fff}
 .g{background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
-</style></head><body>
-<div class="luz" style="left:-240px;top:120px;width:800px;height:800px;background:rgba(0,212,170,.34)"></div>
-<div class="luz" style="right:-260px;top:820px;width:860px;height:860px;background:rgba(123,104,238,.40)"></div>
-<svg width="1080" height="1920"><defs><linearGradient id="gr"><stop offset="0" stop-color="#00D4AA"/><stop offset="1" stop-color="#7B68EE"/></linearGradient>
-<filter id="gl" x="-10%" y="-400%" width="120%" height="900%"><feGaussianBlur stdDeviation="9"/></filter></defs>
-<g fill="none" stroke="url(#gr)"><g id="v1"><path d="M-20 215 Q290 300 540 268 T1100 215"/><path d="M-20 835 Q290 918 540 886 T1100 835"/></g></g>
-<use href="#v1" stroke-width="12" filter="url(#gl)" fill="none" stroke="url(#gr)" opacity=".9"/><use href="#v1" stroke-width="5" fill="none" stroke="url(#gr)"/></svg>
-<div id="fs"></div>
-<div class="t bb" style="top:1492px">O ano que <span class="g">ganhou rosto</span></div>
-<div class="t" style="top:1624px;font:700 38px Inter;color:#D9DBE6">Retrospectiva Malvora Hub</div>
+</style></head><body><canvas id="c" width="2160" height="3840"></canvas>
+<div class="t" style="top:1392px;font:400 138px/1 'Bebas Neue';letter-spacing:4px;color:#fff">Obrigado, <span class="g">2026</span></div>
+<div class="t" style="top:1548px;font:500 42px Inter;color:#DADCE8">Em 2027, seguimos juntos.</div>
 <script>
-// [algarismo, x, y, giro, foto, tamanho do fundo, posição]
-const N=[['2',66,272,-3,'am3.png','560px auto','-100px -232px'],['0',568,268,2.4,'time.jpg','406px auto','0 -4px'],
- ['2',72,890,2.6,'roseli.png','460px auto','-22px -230px'],['6',564,888,-2.4,'barbearia.png','620px auto','-120px -225px']];
-document.getElementById('fs').innerHTML=N.map(([c,x,y,r,f,s,p])=>`<div class="f" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)"><div style="background-image:url(../_brutos/capa/${f});background-size:${s};background-position:${p}"></div><b>${c}</b><i></i></div>`).join('');
+// Símbolo da Malvora desenhado com fogos de artifício em traços finos (geometria medida no simbolo-principal.png)
+let S=20261231;const R=()=>{S=(S*1664525+1013904223)>>>0;return S/4294967296},rr=(a,b)=>a+(b-a)*R(),ng=()=>(R()+R()+R()-1.5)/1.5;
+const x=document.getElementById('c').getContext('2d');x.scale(2,2);
+const TE=[0,212,170],TC=[120,245,225],VI=[123,104,238],AZ=[96,150,240],BR=[235,250,255];
+const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t),rgba=(c,a)=>`rgba(${c.map(Math.round)},${a})`;
+const K=1.04,OX=540-341*K,OY=330,P=(a,b)=>[OX+a*K,OY+b*K];
+// céu
+x.fillStyle='#07070D';x.fillRect(0,0,1080,1920);
+for(const [a,b,r,c,o] of [[540,760,760,VI,.17],[250,930,520,TE,.11],[830,930,520,VI,.12],[540,400,460,TE,.10]]){const g=x.createRadialGradient(a,b,0,a,b,r);g.addColorStop(0,rgba(c,o));g.addColorStop(1,rgba(c,0));x.fillStyle=g;x.fillRect(0,0,1080,1920)}
+x.globalCompositeOperation='lighter';x.lineCap='round';
+const ponto=(a,b,r,c,o)=>{const g=x.createRadialGradient(a,b,0,a,b,r*4);g.addColorStop(0,rgba(BR,o));g.addColorStop(.22,rgba(c,o*.75));g.addColorStop(1,rgba(c,0));x.fillStyle=g;x.beginPath();x.arc(a,b,r*4,0,7);x.fill()};
+for(let i=0;i<260;i++)ponto(rr(0,1080),rr(0,1900),rr(.25,.7),mix(TC,VI,R()),rr(.12,.5));
+// estouro: fios finos que nascem do centro, abrem e caem de leve
+function estouro(cx,cy,raio,n,c1,c2,o,q=.16,r0=0){for(let i=0;i<n;i++){
+  const an=i/n*6.283+rr(-.04,.04),L=raio*(R()<.3?rr(.5,.75):rr(.82,1.05)),c=mix(c1,c2,R()),w=rr(.5,1.25);let px,py;
+  const N=34,ini=r0/L;
+  for(let k=0;k<=N;k++){const t=ini+(1-ini)*k/N,e=1-Math.pow(1-t,1.7),X=cx+Math.cos(an)*L*e,Y=cy+Math.sin(an)*L*e+raio*q*t*t;
+   if(k){const a=o*(.16+.84*Math.pow(t,1.3));x.strokeStyle=rgba(mix(c,BR,t>.8?.35:0),a);x.lineWidth=w*(1-.45*t);x.beginPath();x.moveTo(px,py);x.lineTo(X,Y);x.stroke()}
+   px=X;py=Y}
+  ponto(px,py,rr(.7,1.5),c,o*rr(.7,1));
+  if(R()<.4)for(let s=0;s<3;s++)ponto(px+ng()*13,py+ng()*13+4,rr(.3,.6),c,o*.6)}}
+// fundo: estouros distantes e bem apagados
+estouro(150,330,150,50,VI,[190,170,255],.5);estouro(945,300,120,44,TE,TC,.45);estouro(985,1235,110,36,VI,AZ,.34);estouro(95,1210,100,32,TE,AZ,.32);
+// linha do símbolo: fio contínuo + faíscas que se soltam dele
+function fio(f,len,c1,c2,w,o,dens){let p;const N=Math.round(len/3);
+ x.lineCap='butt';const nf=w>2.5?5:w>1.7?3:2; // número de fios do feixe
+ for(let k=-1;k<nf;k++){const des=k<0?0:(k-(nf-1)/2)*1.15,fa=rr(0,6),fr=rr(1.5,3);p=null;
+  for(let i=0;i<=N;i++){const t=i/N,q0=f(t),q1=f(Math.min(1,t+.002)),qa=f(Math.max(0,t-.002)),dx=q1[0]-qa[0],dy=q1[1]-qa[1],m=Math.hypot(dx,dy)||1,o2=des+(k<0?0:Math.sin(t*6.283*fr+fa)*1.3),q=[q0[0]-dy/m*o2,q0[1]+dx/m*o2];
+   if(p){const c=mix(c1,c2,Math.sin(t*3.1416));x.strokeStyle=k<0?rgba(c,o*.13):rgba(mix(c,BR,.35),o*(.55+.35*Math.sin(t*40+fa)));x.lineWidth=k<0?w*3.6:.85;x.beginPath();x.moveTo(...p);x.lineTo(...q);x.stroke()}p=q}}
+ x.lineCap='round';
+ for(let i=0;i<len*dens;i++){const t=R(),[a,b]=f(t),c=mix(c1,c2,Math.sin(t*3.1416)),an=rr(0,6.283),d=Math.pow(R(),2.2)*46+4,X=a+Math.cos(an)*d,Y=b+Math.sin(an)*d+d*.25;
+  const g=x.createLinearGradient(a,b,X,Y);g.addColorStop(0,rgba(BR,o*.5));g.addColorStop(1,rgba(c,0));x.strokeStyle=g;x.lineWidth=rr(.35,.8);x.beginPath();x.moveTo(a,b);x.lineTo(X,Y);x.stroke();
+  if(R()<.5)ponto(X,Y,rr(.25,.7),c,o*.8)}}
+const reta=(A,B)=>t=>[A[0]+(B[0]-A[0])*t,A[1]+(B[1]-A[1])*t];
+const enc=(A,B,r)=>{const d=Math.hypot(B[0]-A[0],B[1]-A[1]),u=[(B[0]-A[0])/d,(B[1]-A[1])/d];return [[A[0]+u[0]*r,A[1]+u[1]*r],[B[0]-u[0]*r,B[1]-u[1]*r],d-2*r]};
+const T=P(341,56),E=P(55,560),D=P(627,560),C=P(341,382),RN=40*K;
+// estouros nos três nós e no núcleo
+estouro(...T,300,130,TE,TC,.95,.13,RN);estouro(...E,240,112,TE,AZ,.9,.13,RN);estouro(...D,240,112,VI,[190,170,255],1,.13,RN);estouro(...C,104,56,VI,[190,170,255],.8,.1,12);estouro(...T,170,60,TC,BR,.45,.1,RN);estouro(...E,140,50,TC,BR,.4,.1,RN);estouro(...D,140,50,[190,170,255],BR,.4,.1,RN);
+{const [cx,cy]=P(430,378),r=352*K,a0=46*Math.PI/180,a1=(360-44)*Math.PI/180;fio(t=>{const a=a0+(a1-a0)*t;return[cx+Math.cos(a)*r,cy+Math.sin(a)*r]},r*(a1-a0),TE,AZ,1.9,.85,.5)}
+for(const [A,B,c,d] of [[T,E,TC,AZ],[T,D,TC,AZ],[E,D,TE,TC]]){const [a,b,l]=enc(A,B,RN);fio(reta(a,b),l,c,d,3.4,1,.95)}
+fio(reta(P(218,288),C),155*K,VI,AZ,1.6,.9,.5);fio(reta(P(465,288),C),155*K,VI,AZ,1.6,.9,.5);
+for(const n of [T,E,D]){fio(t=>[n[0]+Math.cos(t*6.2832)*RN,n[1]+Math.sin(t*6.2832)*RN],RN*6.283,TE,TC,3.2,1,.7);ponto(...n,5.5,TE,.95)}
+ponto(...C,5.5,VI,1);
+// brilhos em cruz
+for(const [n,l] of [[T,58],[E,44],[D,44],[C,34]])for(const [u,v] of [[1,0],[0,1]]){const g=x.createLinearGradient(n[0]-u*l,n[1]-v*l,n[0]+u*l,n[1]+v*l);g.addColorStop(0,rgba(BR,0));g.addColorStop(.5,rgba(BR,.8));g.addColorStop(1,rgba(BR,0));x.strokeStyle=g;x.lineWidth=1;x.beginPath();x.moveTo(n[0]-u*l,n[1]-v*l);x.lineTo(n[0]+u*l,n[1]+v*l);x.stroke()}
 </script></body></html>

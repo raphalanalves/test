@@ -71,3 +71,9 @@ reunião, um print antigo. Sem isso, o bloco de janeiro usa as fotos do time e t
   O título e o trecho que completa o arco são aplicados em `capa-real.html`. A multidão é gerada, não são pessoas reais.
 - **Refazer:** ampliar `ceu-real-v1.png` para `ceu-real-1080.png` (1080x1920) e rodar `node capa.js capa-real.html`.
 - **Versões descartadas:** varal de fotos (`capa-varal.html`) e fogos desenhados (`capa.html`).
+
+## Montagem v2 (31/12): final com fogos
+- **Duração:** 62 s. A partir de 55,5 s entra a cena da capa animada (`final.html`): foguetes sobem, estouram na batida e
+  as faíscas desenham o símbolo.
+- **Música:** o refrão da trilha volta em 56,04 s, junto com o primeiro estouro, e some aos poucos no fim.
+- **Refazer só o áudio:** `./montar.sh audio`.

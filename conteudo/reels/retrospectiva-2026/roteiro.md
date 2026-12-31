@@ -65,3 +65,9 @@ reunião, um print antigo. Sem isso, o bloco de janeiro usa as fotos do time e t
   empresa e o QR dos crachás do evento, apagados.
 - **Citação da Roseli:** é um resumo da fala dela ("ganhei um presente… que todo mundo gostaria de ganhar… tempo").
 - **Refazer:** em `_fonte/`: `fotos.py`, `base.py`, `node render.js`, `montar.sh`.
+
+## Capa (31/12)
+- `capa-instagram.jpg`: cena realista gerada por IA (ElevenLabs, gpt-image-2.5), com `capa-guia.png` como guia do símbolo.
+  O título e o trecho que completa o arco são aplicados em `capa-real.html`. A multidão é gerada, não são pessoas reais.
+- **Refazer:** ampliar `ceu-real-v1.png` para `ceu-real-1080.png` (1080x1920) e rodar `node capa.js capa-real.html`.
+- **Versões descartadas:** varal de fotos (`capa-varal.html`) e fogos desenhados (`capa.html`).

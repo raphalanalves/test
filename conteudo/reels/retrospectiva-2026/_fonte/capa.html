@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter;background:#0B0B13}
+.luz{position:absolute;border-radius:50%;filter:blur(120px)}
+svg{position:absolute;inset:0}
+.f{position:absolute;width:446px;height:566px;background:#FAFAFC;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.6);transform-origin:50% 0}
+.f div{position:absolute;left:20px;right:20px;top:20px;height:392px;background-repeat:no-repeat}
+.f b{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font:400 176px/1 'Bebas Neue';height:160px;background:linear-gradient(90deg,#00A98A 30%,#6A55E8 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.f i{position:absolute;left:50%;top:-34px;width:26px;height:66px;margin-left:-13px;border-radius:5px;background:linear-gradient(90deg,#00D4AA,#7B68EE);box-shadow:0 4px 10px rgba(0,0,0,.45)}
+.t{position:absolute;left:0;right:0;text-align:center}
+.bb{font:400 124px/.94 'Bebas Neue';letter-spacing:1px;color:#fff}
+.g{background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+</style></head><body>
+<div class="luz" style="left:-240px;top:120px;width:800px;height:800px;background:rgba(0,212,170,.34)"></div>
+<div class="luz" style="right:-260px;top:820px;width:860px;height:860px;background:rgba(123,104,238,.40)"></div>
+<svg width="1080" height="1920"><defs><linearGradient id="gr"><stop offset="0" stop-color="#00D4AA"/><stop offset="1" stop-color="#7B68EE"/></linearGradient>
+<filter id="gl" x="-10%" y="-400%" width="120%" height="900%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<g fill="none" stroke="url(#gr)"><g id="v1"><path d="M-20 215 Q290 300 540 268 T1100 215"/><path d="M-20 835 Q290 918 540 886 T1100 835"/></g></g>
+<use href="#v1" stroke-width="12" filter="url(#gl)" fill="none" stroke="url(#gr)" opacity=".9"/><use href="#v1" stroke-width="5" fill="none" stroke="url(#gr)"/></svg>
+<div id="fs"></div>
+<div class="t bb" style="top:1492px">O ano que <span class="g">ganhou rosto</span></div>
+<div class="t" style="top:1624px;font:700 38px Inter;color:#D9DBE6">Retrospectiva Malvora Hub</div>
+<script>
+// [algarismo, x, y, giro, foto, tamanho do fundo, posição]
+const N=[['2',66,272,-3,'am3.png','560px auto','-100px -232px'],['0',568,268,2.4,'time.jpg','406px auto','0 -4px'],
+ ['2',72,890,2.6,'roseli.png','460px auto','-22px -230px'],['6',564,888,-2.4,'barbearia.png','620px auto','-120px -225px']];
+document.getElementById('fs').innerHTML=N.map(([c,x,y,r,f,s,p])=>`<div class="f" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)"><div style="background-image:url(../_brutos/capa/${f});background-size:${s};background-position:${p}"></div><b>${c}</b><i></i></div>`).join('');
+</script></body></html>

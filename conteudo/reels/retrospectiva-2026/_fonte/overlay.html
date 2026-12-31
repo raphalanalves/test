@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file:///home/user/test/conteudo/2026-10-semana-12-18/_fonte/base.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:Inter}
+#dagua{position:absolute;top:84px;right:56px;width:96px;opacity:.75}
+#linha{position:absolute;left:96px;right:220px;top:128px;height:80px;opacity:0}
+#linha .trilho{position:absolute;left:0;right:0;top:24px;height:6px;border-radius:3px;background:rgba(255,255,255,.35)}
+#linha .cheio{position:absolute;left:0;top:24px;height:6px;border-radius:3px;background:linear-gradient(90deg,#00D4AA,#7B68EE);width:0}
+#linha .pt{position:absolute;top:15px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:rgba(255,255,255,.55);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+#linha .pt.on{background:#00D4AA}
+#linha .rot{position:absolute;top:46px;transform:translateX(-50%);font:400 34px/1 'Bebas Neue';letter-spacing:2px;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+#ano{position:absolute;left:96px;top:110px;font:400 64px/1 'Bebas Neue';letter-spacing:4px;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.6);opacity:0}
+#sombra{position:absolute;left:0;right:0;bottom:0;height:760px;background:linear-gradient(180deg,rgba(11,11,19,0),rgba(11,11,19,.7));opacity:0}
+#topo{position:absolute;left:0;right:0;top:0;height:340px;background:linear-gradient(0deg,rgba(11,11,19,0),rgba(11,11,19,.55));opacity:0}
+#leg{position:absolute;left:70px;right:70px;top:1385px;height:200px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 58px/1.18 Inter;color:#fff;text-shadow:0 3px 16px rgba(0,0,0,.75),0 0 2px rgba(0,0,0,.9);opacity:0}
+#cit{position:absolute;left:56px;right:56px;top:1390px;height:270px;border-radius:40px;background:#F6F7FB;box-shadow:0 24px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;justify-content:center;padding:0 64px;box-sizing:border-box;opacity:0}
+#cit .q{font:800 58px/1.12 Inter;color:#0B0B13;white-space:nowrap;letter-spacing:-1px}#cit #tp{color:#00806A}
+#cit small{margin-top:22px;font:600 34px Inter;color:#5B5F73}
+#cit small b{color:#00806A}
+#fim{position:absolute;inset:0;background:#0B0B13;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#fim img{width:230px;margin-bottom:46px}
+#fim h1{margin:0;font:400 128px/1 'Bebas Neue';letter-spacing:4px;background:linear-gradient(90deg,#00D4AA,#7B68EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+#fim p{margin:34px 0 0;font:600 50px Inter;color:#fff;opacity:0}
+#fim span{margin-top:80px;font:600 34px Inter;color:#8E92A6;letter-spacing:1px;opacity:0}
+</style></head><body>
+<div id="topo"></div>
+<img id="dagua" src="file:///home/user/test/conteudo/marca/marca-dagua-video.png">
+<div id="ano">2026</div>
+<div id="linha"><div class="trilho"></div><div class="cheio" id="cheio"></div>
+ <div class="pt" id="p1" style="left:0"></div><div class="pt" id="p2" style="left:72%"></div><div class="pt" id="p3" style="left:100%"></div>
+ <div class="rot" style="left:0">JAN</div><div class="rot" style="left:72%">OUT</div><div class="rot" style="left:100%">DEZ</div></div>
+<div id="sombra"></div>
+<div id="leg"></div>
+<div id="cit"><div class="q">“Ganhei um presente<span id="tp">: tempo.”</span></div><small>Roseli · <b>Coworking da Villa</b></small></div>
+<div id="fim"><img src="file:///home/user/test/conteudo/portal-por-dentro/_fonte/marca/simbolo-principal.png">
+ <h1>Obrigado, 2026.</h1><p id="f2">Em 2027, seguimos juntos.</p><span id="f3">@malvora_hub</span></div>
+<script>
+window.DUR=61;
+// frases da Carla: [posição no vídeo, início da frase no take] e os trechos [início, fim, texto] em tempo do take
+const FR=[[0.4,0.00,[[0.08,1.62,'Tem coisa que não cabe'],[1.62,2.68,'em relatório.']]],
+ [3.6,2.98,[[3.02,3.9,'Em janeiro,'],[3.9,5.54,'era só uma ideia…'],[5.54,6.76,'e um time pequeno,'],[6.76,8.6,'acreditando que nenhum cliente'],[8.6,10.32,'deveria ficar sem resposta.']]],
+ [14.4,10.60,[[10.64,11.86,'Em outubro…'],[11.86,13.4,'a gente abriu as portas.']]],
+ [19.9,13.72,[[13.76,15.62,'E aí tudo ganhou rosto.'],[15.62,17.48,'Barbearia, salão,'],[17.48,19.16,'clínica, coworking,'],[19.16,20.5,'loja de carro…'],[20.5,22.84,'Cada visita, cada gravação,'],[22.84,25.12,'cada conversa virou parceria.']]],
+ [45.6,25.18,[[25.2,27.16,'Teve muito trabalho…'],[27.16,29.2,'e um pouco de descanso também.']]],
+ [49.9,29.26,[[29.28,31.78,'A cada cliente que confiou na gente…'],[31.78,34.1,'e a cada pessoa desse time:'],[34.1,35.0,'obrigado.']]]];
+const LEG=[];FR.forEach(([pos,ini,tr])=>tr.forEach(([a,b,tx])=>LEG.push([pos+a-ini,pos+b-ini+0.22,tx])));
+const SONS=[];
+const $=id=>document.getElementById(id);
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x)), lin=(t,a,b)=>cl((t-a)/(b-a),0,1), suave=x=>x*x*(3-2*x);
+const FIM=55.54;
+function render(t){
+ $('dagua').style.opacity=t<FIM?.75:0;
+ $('ano').style.opacity=t<3.04?suave(lin(t,0.3,0.9)):Math.max(0,1-lin(t,3.04,3.4));
+ const lv=t<FIM?suave(lin(t,3.2,3.8)):Math.max(0,1-lin(t,FIM,FIM+0.3));
+ $('linha').style.opacity=lv;
+ // progresso: JAN (3,04 s) → OUT (14,4 s, 72%) → DEZ (45,5 s, 100%)
+ let pr=t<14.4?72*suave(lin(t,3.6,14.4)):72+28*suave(lin(t,20,45.5));
+ $('cheio').style.width=pr+'%';
+ $('p1').className='pt'+(t>=3.6?' on':''); $('p2').className='pt'+(pr>=71.9?' on':''); $('p3').className='pt'+(pr>=99.9?' on':'');
+ let txt='',op=0;
+ for(const [a,b,tx] of LEG){ if(t>=a-0.05&&t<b&&t<FIM){txt=tx;op=Math.min(1,lin(t,a-0.05,a+0.1));} }
+ if($('leg').textContent!==txt)$('leg').textContent=txt; $('leg').style.opacity=op;
+ $('sombra').style.opacity=t<FIM&&!(t>=3.04&&t<11.04)&&!(t>=49.04)?.9:0;
+ $('topo').style.opacity=$('sombra').style.opacity;
+ // cartão opaco do 1º ao último quadro do depoimento: cobre a legenda gravada
+ const ci=(t>=38.02&&t<45.53)?1:0; $('cit').style.opacity=ci; $('cit').style.transform=`scale(${1.03-0.03*suave(lin(t,38.04,38.3))})`;
+ $('tp').style.opacity=lin(t,43.04,43.2);
+ $('fim').style.opacity=suave(lin(t,FIM,FIM+0.6));
+ $('f2').style.opacity=suave(lin(t,56.2,56.7)); $('f3').style.opacity=suave(lin(t,57.8,58.3));
+}
+render(0);
+</script></body></html>

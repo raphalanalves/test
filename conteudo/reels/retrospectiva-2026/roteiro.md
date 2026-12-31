@@ -1,4 +1,4 @@
-# Retrospectiva Malvora 2026 · roteiro v2 (rascunho para aprovação)
+# Retrospectiva Malvora 2026 · roteiro v2 (aprovado em 31/12)
 
 **Pedido do Rapha (31/12):**
 - usar o material sortido de todos os clientes, sem ordem por cliente;
@@ -55,3 +55,13 @@ reunião, um print antigo. Sem isso, o bloco de janeiro usa as fotos do time e t
 ## A confirmar
 - A autorização de cada pessoa do time e dos clientes que aparecem, além da AM3 e da Villa.
 - Se v03 e f01 são da Villa (mesma decoração de Natal), para o fecho não citar errado.
+
+## Montagem v1 (31/12)
+- **Duração:** 61 s. Trilha A (cinemática), escolhida pelo Rapha. Cortes na batida (120 BPM).
+- **Diferenças para o roteiro:** a abertura usa o v04 no lugar da Roseli, que fica só no depoimento; o v10 e o v09 fazem
+  as portas se abrindo; as imagens da montagem acompanham as palavras da Carla; não há telas do portal no bloco de
+  janeiro.
+- **Fotos:** montadas como foto impressa, para ninguém ficar cortado. As selfies foram desespelhadas e os nomes, a
+  empresa e o QR dos crachás do evento, apagados.
+- **Citação da Roseli:** é um resumo da fala dela ("ganhei um presente… que todo mundo gostaria de ganhar… tempo").
+- **Refazer:** em `_fonte/`: `fotos.py`, `base.py`, `node render.js`, `montar.sh`.
